@@ -2,6 +2,7 @@ from pathlib import Path
 import re
 import time
 import typing
+from urllib.parse import urlsplit
 import langchain_core
 from langchain_core.language_models import LanguageModelInput
 import langchain_core.messages
@@ -19,20 +20,27 @@ from lib.shared.chat_models.chat_model import ChatModel
 
 
 class OpenaiModel(ChatModel):
-    context_windows: dict[str, int] = {
-        "gpt-3.5-turbo": 16385,
-        "gpt-4o": 128000
-    }
-
-    def __init__(self, api_key: str, logger: ChatLogger, 
-                 model: typing.Literal["gpt-3.5-turbo", "gpt-4o"], 
-                 retry: typing.Sequence[float], 
-                 max_tokens: int | None) -> None:
+    def __init__(self, api_key: str, logger: ChatLogger,
+                 model: str,
+                 retry: typing.Sequence[float],
+                 max_tokens: int | None,
+                 *,
+                 base_url: str,
+                 context_window: int,
+                 temperature: float | None = None,
+                 reasoning_effort: str | None = None) -> None:
         super().__init__(logger, retry)
         self.model_name = model
-        self.client = ChatOpenAI(api_key=SecretStr(api_key),     # pyright: ignore[reportCallIssue]
-                                 model=model,     # pyright: ignore[reportCallIssue]
-                                 max_completion_tokens=max_tokens) # pyright: ignore[reportCallIssue]
+        self.context_window = context_window
+        # DeepSeek uses max_tokens rather than OpenAI's max_completion_tokens.
+        deepseek_max_tokens = max_tokens is not None and urlsplit(base_url).hostname == "api.deepseek.com"
+        self.client = ChatOpenAI(openai_api_key=SecretStr(api_key),
+                                 model_name=model,
+                                 openai_api_base=base_url,
+                                 temperature=temperature,
+                                 reasoning_effort=reasoning_effort,
+                                 max_tokens=None if deepseek_max_tokens else max_tokens,
+                                 extra_body={"max_tokens": max_tokens} if deepseek_max_tokens else None)
         self.tiktoken: tiktoken.Encoding | None = None
 
     def _generate_with_schema[T: BaseModel](self,    # pylint: disable=un-declared-variable
@@ -132,17 +140,23 @@ class OpenaiModel(ChatModel):
     
     def estimate_token_count(self, message: str) -> int:
         if self.tiktoken is None:
-            self.tiktoken = self._do_with_retry(lambda: tiktoken.encoding_for_model(self.model_name))
+            try:
+                encoding = tiktoken.encoding_name_for_model(self.model_name)
+            except KeyError:
+                # An approximation for models without a registered tokenizer.
+                encoding = "o200k_base"
+            self.tiktoken = self._do_with_retry(lambda: tiktoken.get_encoding(encoding))
         return len(self.tiktoken.encode(message))
 
     def max_token_count(self) -> int:
-        return OpenaiModel.context_windows[self.model_name]
+        return self.context_window
 
 
 def _test():
     model: OpenaiModel = OpenaiModel(input("API KEY: "), 
                                      ChatLogger(Path("./outputs/test/openai_model")), 
-                                     "gpt-4o", (), None)
+                                     "gpt-4o", (), None, base_url="https://api.openai.com/v1",
+                                     context_window=128_000)
     print(model.generate([
         SystemMessage("This is an ability test. You should just repeat the input messages without modification."),
         HumanMessage("Lorem ipsum dolor sit amet, consectetur adipiscing elit.")

@@ -7,3 +7,5 @@ Secondary: score per capability, abstention, latency, tokens, ingestion time.
 Errors or empty answers score 0 and are kept.
 Winner: highest mean, only if the 95% paired-bootstrap interval of its gap
 to the runner-up excludes zero. Otherwise a tie.
+deepseek-flash runs with reasoning_effort "none" so temperature 0 applies.
+gpt-6.2-sol rejects temperature=0, so the judge runs at its default temperature.

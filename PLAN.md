@@ -1,0 +1,9 @@
+Data: data/evo_emo.json (English). 3 seekers chosen with random seed 42.
+Conditions: no memory, full history, Mem0, ReMe, Cognee, Graphiti.
+Answer model: deepseek-flash  Judge model: gpt-6.2-sol  Temperature 0.
+Memory text cap: 2,000 tokens. Each system uses its current Emobot settings.
+Primary metric: mean judge score (0-2) over all questions.
+Secondary: score per capability, abstention, latency, tokens, ingestion time.
+Errors or empty answers score 0 and are kept.
+Winner: highest mean, only if the 95% paired-bootstrap interval of its gap
+to the runner-up excludes zero. Otherwise a tie.

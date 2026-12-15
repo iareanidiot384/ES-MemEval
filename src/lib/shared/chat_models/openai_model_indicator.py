@@ -32,7 +32,8 @@ class OpenaiModelIndicator(ChatModelIndicator):
     def retry(self) -> Sequence[float]:
         return self.__retry
 
-    def create_model(self, logger: ChatLogger, max_tokens: int | None = None) -> OpenaiModel:
-        return OpenaiModel(self.api_key(), logger, self.model(), self.retry(), max_tokens,
+    def create_model(self, logger: ChatLogger, max_tokens: int | None = None, *,
+                     retry: bool = True) -> OpenaiModel:
+        return OpenaiModel(self.api_key(), logger, self.model(), self.retry() if retry else (), max_tokens,
                            base_url=self.__base_url, context_window=self.__context_window,
                            temperature=self.__temperature, reasoning_effort=self.__reasoning_effort)

@@ -88,6 +88,23 @@ python ./src/exe/qa/qa_mistral8b_full.py
 
 By default, a directory named by current datetime will be created in `./outputs/qa_mistral8b_full`. Result of each seeker will be saved as a `csv` file in a sub-directory named with the seeker's id. The contents of this file will be updated in real time to show the current progress. After running, you can check `exception.csv` to see if any exceptions occurred in each process; the final results of all seekers are merged into `result.csv`.
 
+### QA scoring for new runs
+
+New QA runners pass a condition label to `QaExperiment.start(seekers, workers, condition=...)`.
+`QaExperimentParameters` configures the output and memory strategy; the answer and judge
+models come from `src/exe/common_configurations.py`. The paper-reproduction scripts
+below are historical and do not use this interface.
+
+Each condition writes `result.csv`. A question ID combines the dataset group ID and
+question index. Latency is wall-clock seconds for answer generation; token counts
+are provider-reported for the answer call and blank if unavailable. An `unknown`
+answer counts as an abstention. Rows with `judge_failed` retain the original answer
+for regrading and have a blank score.
+
+Call `summarize_results(path)` from `lib.qa.qa_experiment` on a single condition's
+CSV. Score means exclude blank scores but include zeros; abstention rate uses
+all rows. The offline QA tests run with `PYTHONPATH=src python -m unittest discover -s tests`.
+
 ### Script Configuration
 
 Besides `common_configurations.py`, to ensure that configuration can be modified independently of other scripts, there will be a `Config` class in any executable script. Its scope is limited to this script.

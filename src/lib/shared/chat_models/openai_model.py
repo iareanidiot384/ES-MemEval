@@ -39,6 +39,7 @@ class OpenaiModel(ChatModel):
                                  openai_api_base=base_url,
                                  temperature=temperature,
                                  reasoning_effort=reasoning_effort,
+                                 max_retries=None if retry else 0,
                                  max_tokens=None if deepseek_max_tokens else max_tokens,
                                  extra_body={"max_tokens": max_tokens} if deepseek_max_tokens else None)
         self.tiktoken: tiktoken.Encoding | None = None
@@ -66,6 +67,8 @@ class OpenaiModel(ChatModel):
         try:
             result: tuple[AIMessage, T] = invoke_and_raise()
         except RateLimitError as error:
+            if not self._retry():
+                raise
             delay: float | None = None
 
             match: re.Match[str] | None = re.search(r"Please try again in (\d+)ms.", error.message)
@@ -94,6 +97,8 @@ class OpenaiModel(ChatModel):
         try:
             result: BaseMessage = self.client.invoke(prompts, **kwargs)
         except RateLimitError as error:
+            if not self._retry():
+                raise
             delay: float | None = None
 
             match: re.Match[str] | None = re.search(r"Please try again in (\d+(\.\d+)?)ms.", error.message)
@@ -111,6 +116,8 @@ class OpenaiModel(ChatModel):
             time.sleep(delay + 0.1)
             result = self.client.invoke(prompts, **kwargs)
         except BadRequestError as error:
+            if not self._retry():
+                raise
             rest: int | None = None
 
             match = re.search(

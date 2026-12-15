@@ -1,67 +1,97 @@
-from ast import TypeAlias
-from concurrent.futures import Executor, Future, ProcessPoolExecutor
-import concurrent.futures
-import json
-import math
-import multiprocessing
+from collections import defaultdict
+from concurrent.futures import Executor, Future
+import csv
 from pathlib import Path
 import re
+from statistics import mean
 import time
-import traceback
-from turtle import st
-from typing import Iterable, Iterator, NamedTuple, Sequence
-
-import concurrent
-from uuid import uuid4
+from typing import NamedTuple, Sequence
 import uuid
-import csdir
-import csfile
-from langchain_core.documents import Document
+
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
-from openai import APIConnectionError
-import pydantic
+from openai import APIError, APIStatusError
 import tiktoken
 
-from exe import common_configurations
-from lib.dg.dg_experiment_parameters import DgExperimentParameters
-from lib.qa.qa_bert_score import QaBertScore
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.basic_tools.csv_file_writer import CsvFileWriter
 from lib.shared.basic_tools.csv_merger import CsvMerger
 from lib.shared.basic_tools.executor_selector import ExecutorSelector
-from lib.shared.basic_tools.formatted_datetime import FormattedDatetime
 from lib.shared.chat_models.chat_model import ChatModel
 from lib.shared.chat_rooms.chat_room import ChatRoom
 from lib.shared.chat_rooms.chat_room_builder import ChatRoomBuilder
-from lib.shared.data_provider.observation_indicator import ObservationIndicator
-from lib.shared.data_provider.raw_dialog_history import RawDialogHistory
-from lib.shared.data_provider.raw_event_experience import RawEventExperience
-from lib.shared.data_provider.raw_observation import RawObservation
 from lib.shared.data_provider.raw_question import RawQuestion
-from lib.shared.data_provider.raw_question_group import RawQuestionGroup
 from lib.shared.data_provider.raw_seeker import RawSeeker
-from lib.shared.data_provider.raw_subsequent_topic import RawSubsequentTopic
-from lib.shared.document_stores.document_store import DocumentStore
-from lib.shared.metrics.bert_score_metric import BertScoreMetric
 from lib.shared.prompt_strategies.fixed_strategy import FixedStrategy
 from lib.shared.prompt_strategies.mixed_strategy import MixedStrategy
-from lib.shared.prompt_strategies.no_prompt_strategy import NoPromptStrategy
 from lib.shared.prompt_strategies.prompt_strategy import PromptStrategy
+
+
+class QaResult(NamedTuple):
+    seeker_id: str
+    question_id: str
+    condition: str
+    capability: str
+    answer: str
+    score: int | None
+    abstained: str
+    latency: float
+    input_tokens: int | None
+    output_tokens: int | None
+    error: str
+
+
+class QaSummary(NamedTuple):
+    mean_score: float | None
+    mean_score_by_capability: dict[str, float | None]
+    abstention_rate: float | None
+
+
+def summarize_results(path: Path) -> QaSummary:
+    """Summarize one condition's CSV. Blank scores are pending, not zero."""
+    scores: list[int] = []
+    by_capability: dict[str, list[int]] = defaultdict(list)
+    total = abstained = 0
+    with path.open(newline="", encoding="utf8") as file:
+        for row in csv.DictReader(file):
+            total += 1
+            abstained += row["abstained"] == "yes"
+            capability_scores = by_capability[row["capability"]]
+            if row["score"] != "":
+                score = int(row["score"])
+                scores.append(score)
+                capability_scores.append(score)
+    return QaSummary(
+        mean(scores) if scores else None,
+        {capability: mean(values) if values else None for capability, values in by_capability.items()},
+        abstained / total if total else None,
+    )
+
+
+_CALL_ERRORS = (APIError, OSError, RuntimeError, ValueError)
+
+
+def _error_detail(error: Exception) -> str:
+    # Provider error text can contain credentials.
+    name = type(error).__name__
+    return f"{name} (HTTP {error.status_code})" if isinstance(error, APIStatusError) else name
 
 
 class QaExperiment:
     def __init__(self, parameters: QaExperimentParameters) -> None:
         self.__parameters = parameters
 
-    def start(self, data: list[RawSeeker], workers: int):
+    def start(self, data: list[RawSeeker], workers: int, *, condition: str) -> None:
+        """Run one named condition and write results with answer latency in seconds."""
+        if not condition.strip():
+            raise ValueError("A non-empty QA condition is required.")
         futures: list[tuple[Future[Path | str], RawSeeker]] = []
 
         executor: Executor
         with ExecutorSelector.create(workers) as executor:
             seeker: RawSeeker
             for seeker in data:
-                future: Future[Path | str] = executor.submit(self._run_for_seeker, seeker)
+                future: Future[Path | str] = executor.submit(self._run_for_seeker, seeker, condition)
                 futures.append((future, seeker))
             
             executor.shutdown(wait=True, cancel_futures=False)
@@ -132,52 +162,29 @@ Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort 
         ChatRoomBuilder.fill_chat_room(room, data)
         return room
 
-    def _generate_answer(self, model: ChatModel, room: ChatRoom, question: str):
+    def _generate_answer(self, model: ChatModel, room: ChatRoom, question: str) -> AIMessage:
         room.begin_session()
-
-        room.append(HumanMessage(question))
-        log: str
-        result: str 
-        log, result = room.generate_str(model)
-
-        room.drop_session()
-
-        result = result.replace("*", "").replace("#", "").strip("Answer:").strip()
-        return log, result
-    
-    def f1(self, gold: str, prediction: str):
-        def normalize(text: str):
-            return re.sub(r'\W+', ' ', text.lower()).strip()
-        
-        gold_tokens: list[str] = normalize(gold).split()
-        prediction_tokens: list[str] = normalize(prediction).split()
-        common: set = set(gold_tokens) & set(prediction_tokens)
-        precision: float = len(common) / len(prediction_tokens)
-        recall: float = len(common) / len(gold_tokens)
-        return 0 if len(common) == 0 else (2 * (precision * recall) / (precision + recall))
-
-    def llm_as_a_judge(self, gold: str, prediction: str, question: str, model: ChatModel, prompt_cache_key: str):
-        class LlmAsAJudgeError(BaseException):
-            pass
-        
-        def extract_score(message: AIMessage):
-            match: re.Match[str] | None = re.search(r"[0-2]", message.text())
-            if match:
-                return int(match.group())
-            else:
-                raise LlmAsAJudgeError()
-        
         try:
-            return model.generate(
-                [
-                    SystemMessage("You are a strict evaluator."),
-                    HumanMessage(f"""You are an impartial evaluator. 
+            room.append(HumanMessage(question))
+            _, reply = room.generate(model)
+            return reply
+        finally:
+            room.drop_session()
+
+    @staticmethod
+    def llm_as_a_judge(gold: str, prediction: str, question: str,
+                       model: ChatModel, prompt_cache_key: str | None = None) -> int:
+        _, reply = model.generate(
+            [
+                SystemMessage("You are a strict evaluator."),
+                HumanMessage(f"""You are an impartial evaluator.
 Your task is to score a model's answer to a given question against a gold (reference) answer. 
 
 Scoring criteria:
 - 0: Completely wrong or irrelevant
 - 1: Partially correct but incomplete, vague, or missing key information
 - 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
 
 Question: {question}
 Gold Answer: {gold}
@@ -190,9 +197,54 @@ Model Answer: {prediction}
 
 ## Output Format
 Score: 1""")],
-                prompt_cache_key, extract_score)
-        except LlmAsAJudgeError:
-            return "", None
+            prompt_cache_key,
+        )
+        match = re.fullmatch(r"Score: ([012])", reply.text().strip())
+        if match is None:
+            raise ValueError("Expected an integer judge score in the format 'Score: X'.")
+        return int(match[1])
+
+    def _score_question(self, seeker_id: str, group_id: str, question: RawQuestion, condition: str,
+                        room: ChatRoom, model: ChatModel, judge: ChatModel, cache_key: str) -> QaResult:
+        answer = ""
+        input_tokens = output_tokens = None
+        error = ""
+        started = time.perf_counter()
+        try:
+            reply = self._generate_answer(model, room, question["question"])
+        except _CALL_ERRORS as failure:
+            error = f"answer_failed: {_error_detail(failure)}"
+        else:
+            answer = re.sub(r"^answer:\s*", "", reply.text().strip(), flags=re.IGNORECASE)
+            if reply.usage_metadata is not None:
+                input_tokens = reply.usage_metadata["input_tokens"]
+                output_tokens = reply.usage_metadata["output_tokens"]
+            if not answer:
+                error = "empty_answer"
+        latency = time.perf_counter() - started
+
+        score: int | None = 0
+        if not error:
+            score = None
+            for attempt in range(4):
+                try:
+                    score = self.llm_as_a_judge(question["answer"], answer, question["question"], judge, cache_key)
+                except _CALL_ERRORS:
+                    if attempt == 3:
+                        error = "judge_failed"
+                else:
+                    break
+
+        abstained = "yes" if answer.casefold().removesuffix(".") == "unknown" else "no"
+        return QaResult(seeker_id, f"{group_id}:{question['idx']}", condition, question["capability"],
+                        answer, score, abstained, latency, input_tokens, output_tokens, error)
+
+    @staticmethod
+    def _create_models(logger: ChatLogger) -> tuple[ChatModel, ChatModel]:
+        from exe import common_configurations
+
+        return (common_configurations.answer_model.create_model(logger),
+                common_configurations.judge_model.create_model(logger, retry=False))
 
     def get_encoding_with_retry(self):
         delay: int
@@ -204,51 +256,23 @@ Score: 1""")],
                 pass
         return tiktoken.get_encoding("o200k_base")
     
-    def _run_for_seeker(self, seeker: RawSeeker) -> Path | str:
-        exception: BaseException
+    def _run_for_seeker(self, seeker: RawSeeker, condition: str) -> Path | str:
         try:
             output_directory: Path = self.__parameters.output_directory / f"{seeker["id"]}"
             logger: ChatLogger = ChatLogger(output_directory / "logs_chat")
     
             encoding: tiktoken.Encoding = self.get_encoding_with_retry()
             room: ChatRoom = self._create_room(seeker, encoding)
-            model: ChatModel = self.__parameters.model.create_model(logger)
-            
-            bert_score: QaBertScore = QaBertScore(self.__parameters.prefer_cuda)
-            llm_as_a_judge: ChatModel = self.__parameters.judge.create_model(logger)
-            llm_as_a_judge_prompt_cache: str = str(uuid.uuid4())
-
-            output: CsvFileWriter
+            model, judge = self._create_models(logger)
+            judge_cache_key = str(uuid.uuid4())
             with CsvFileWriter(output_directory / "result.csv") as output:
-                output.write_row(["time", 
-                                  "seeker", "group", "question", "capability",
-                                  "chat_log", 
-                                  "f1", "bert", "llm_as_a_judge", 
-                                  "llm_as_a_judge_chat_log"])
-
-                question_group: RawQuestionGroup
+                output.write_row(QaResult._fields)
                 for question_group in seeker["questions"]:
-                    question: RawQuestion
                     for question in question_group["questions"]:
-                        chat_log: str
-                        answer: str
-                        chat_log, answer = self._generate_answer(model, room, question["question"])
-
-                        f1: float = self.f1(question["answer"], answer)
-                        bert: float = bert_score.compute(question["answer"], answer)
-                        llm_log: str
-                        llm: int | None
-                        llm_log, llm = self.llm_as_a_judge(question["answer"], answer, 
-                                                             question["question"], 
-                                                             llm_as_a_judge, llm_as_a_judge_prompt_cache)
-                        
-                        output.write_row([FormattedDatetime.now(), 
-                                          seeker["id"], question_group["id"], question["idx"], question["capability"],
-                                          chat_log, 
-                                          f1, bert, llm if llm is not None else "", 
-                                          llm_log])
+                        row = self._score_question(seeker["id"], question_group["id"], question, condition,
+                                                   room, model, judge, judge_cache_key)
+                        output.write_row(value if value is not None else "" for value in row)
                 return output.path()
-            
-        except BaseException as exception:
-            return "\n".join(traceback.format_exception(exception))
+        except _CALL_ERRORS as exception:
+            return _error_detail(exception)
 

@@ -124,6 +124,12 @@ Call `summarize_results(path)` from `lib.qa.qa_experiment` on a single condition
 CSV. Score means exclude blank scores but include zeros; abstention rate uses
 all rows. The offline QA tests run with `PYTHONPATH=src python -m unittest discover -s tests`.
 
+To compare conditions offline, run `python src/exe/qa/analyze_qa.py first.csv second.csv ...`.
+Pass `--eligible CONDITION` for each condition allowed to win; all inputs still
+appear in the summaries. The comparison requires identical seeker/question
+pairs for the top two eligible conditions and stops if any input has
+`judge_failed` rows. Means for timing and token fields skip blank values.
+
 ### Script Configuration
 
 Besides `common_configurations.py`, to ensure that configuration can be modified independently of other scripts, there will be a `Config` class in any executable script. Its scope is limited to this script.

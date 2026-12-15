@@ -10,7 +10,6 @@ import uuid
 
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
 from openai import APIError, APIStatusError
-import tiktoken
 
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
@@ -19,12 +18,9 @@ from lib.shared.basic_tools.csv_merger import CsvMerger
 from lib.shared.basic_tools.executor_selector import ExecutorSelector
 from lib.shared.chat_models.chat_model import ChatModel
 from lib.shared.chat_rooms.chat_room import ChatRoom
-from lib.shared.chat_rooms.chat_room_builder import ChatRoomBuilder
 from lib.shared.data_provider.raw_question import RawQuestion
 from lib.shared.data_provider.raw_seeker import RawSeeker
 from lib.shared.prompt_strategies.fixed_strategy import FixedStrategy
-from lib.shared.prompt_strategies.mixed_strategy import MixedStrategy
-from lib.shared.prompt_strategies.prompt_strategy import PromptStrategy
 
 
 class QaResult(NamedTuple):
@@ -118,10 +114,7 @@ class QaExperiment:
         if failed:
             print(f"Some of the tasks has failed. For more details, see {exception_file.path()}")
     
-    def _create_room(self, data: RawSeeker, encoding: tiktoken.Encoding):
-        memory_strategy: PromptStrategy = self.__parameters.memory_strategy(
-            QaExperimentParameters.MemoryStrategyParameters(self.__parameters.prefer_cuda))
-
+    def _create_room(self, data: RawSeeker) -> ChatRoom:
         system_prompt_str: str = """## Task Description
 You are given a user question and a set of retrieved memory fragments.
 Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
@@ -138,29 +131,23 @@ Relevant Memory:
 
 ## Output Format
 Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends."""
-        system_prompt: PromptStrategy = FixedStrategy([SystemMessage(system_prompt_str)], None, [])
+        context = self.__parameters.context(data["dialog_history"])
+        prompt = FixedStrategy([SystemMessage(system_prompt_str)], context or None, [])
 
-        rest_token_count: int = self.__parameters.context_length - len(encoding.encode(system_prompt_str))
-        def inplace_behavior(prompts: Sequence[BaseMessage], prompt: str | None) -> Sequence[BaseMessage]:
+        def inplace_behavior(prompts: Sequence[BaseMessage], memory: str | None) -> Sequence[BaseMessage]:
             assert len(prompts) == 1
             assert isinstance(prompts[0], HumanMessage)
             assert isinstance(prompts[0].content, str)
 
             content: str = f"Question: {prompts[0].content}"
-            if prompt is not None:
-                content += f"\nRelevant Memory:\n{prompt}"
-
-            content_tokens: list[int] = encoding.encode(content)
-            if len(content_tokens) > rest_token_count:
-                content = encoding.decode(content_tokens[:rest_token_count])
+            if memory is not None:
+                content = f"Relevant Memory:\n{memory}\n\n{content}"
 
             result: HumanMessage = prompts[0].model_copy()
             result.content = content
             return [result]
 
-        room: ChatRoom = ChatRoom(MixedStrategy(system_prompt, memory_strategy), str(uuid.uuid4()), inplace_behavior)
-        ChatRoomBuilder.fill_chat_room(room, data)
-        return room
+        return ChatRoom(prompt, inplace_behavior=inplace_behavior)
 
     def _generate_answer(self, model: ChatModel, room: ChatRoom, question: str) -> AIMessage:
         room.begin_session()
@@ -246,23 +233,12 @@ Score: 1""")],
         return (common_configurations.answer_model.create_model(logger),
                 common_configurations.judge_model.create_model(logger, retry=False))
 
-    def get_encoding_with_retry(self):
-        delay: int
-        for delay in (1, 4, 16, 64):
-            try:
-                return tiktoken.get_encoding("o200k_base")
-            except:
-                time.sleep(delay)
-                pass
-        return tiktoken.get_encoding("o200k_base")
-    
     def _run_for_seeker(self, seeker: RawSeeker, condition: str) -> Path | str:
         try:
             output_directory: Path = self.__parameters.output_directory / f"{seeker["id"]}"
             logger: ChatLogger = ChatLogger(output_directory / "logs_chat")
     
-            encoding: tiktoken.Encoding = self.get_encoding_with_retry()
-            room: ChatRoom = self._create_room(seeker, encoding)
+            room = self._create_room(seeker)
             model, judge = self._create_models(logger)
             judge_cache_key = str(uuid.uuid4())
             with CsvFileWriter(output_directory / "result.csv") as output:

@@ -1,16 +1,9 @@
 from pathlib import Path
-from typing import Callable, NamedTuple
+from typing import NamedTuple
 
-from lib.shared.prompt_strategies.prompt_strategy import PromptStrategy
+from lib.qa.qa_context import HistoryContext
 
 
 class QaExperimentParameters(NamedTuple):
     output_directory: Path
-
-    context_length: int
-
-    class MemoryStrategyParameters(NamedTuple):
-        prefer_cuda: bool
-
-    memory_strategy: Callable[[MemoryStrategyParameters], PromptStrategy]
-    prefer_cuda: bool
+    context: HistoryContext

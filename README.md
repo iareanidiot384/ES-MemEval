@@ -91,9 +91,21 @@ By default, a directory named by current datetime will be created in `./outputs/
 ### QA scoring for new runs
 
 New QA runners pass a condition label to `QaExperiment.start(seekers, workers, condition=...)`.
-`QaExperimentParameters` configures the output and memory strategy; the answer and judge
+`QaExperimentParameters` takes the output directory and a history-to-context function; the answer and judge
 models come from `src/exe/common_configurations.py`. The paper-reproduction scripts
 below are historical and do not use this interface.
+
+The benchmark seeker IDs are saved in `data/qa_seeker_ids.txt` in sample order.
+Run a condition from the repository root:
+
+```sh
+PYTHONPATH=src python -m exe.qa.run_qa no_memory p12 --limit 3
+PYTHONPATH=src python -m exe.qa.run_qa full_history p12 --limit 3
+```
+
+Omit `--limit` to run all questions for the seeker. `no_memory` sends no history;
+`full_history` sends every dialogue turn before the question, without truncation.
+Register new context functions in `src/lib/qa/qa_context.py`.
 
 Each condition writes `result.csv`. A question ID combines the dataset group ID and
 question index. Latency is wall-clock seconds for answer generation; token counts

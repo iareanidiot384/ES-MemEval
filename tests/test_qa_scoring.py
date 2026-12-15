@@ -1,6 +1,7 @@
 import csv
 import json
 from pathlib import Path
+import random
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
@@ -9,15 +10,16 @@ import httpx
 from langchain_core.messages import AIMessage
 from openai import RateLimitError
 
+from exe.qa.run_qa import first_questions
+from lib.qa.qa_context import CONDITIONS
 from lib.qa.qa_experiment import QaExperiment, QaSummary, summarize_results
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.chat_models.chat_model import ChatModel
 from lib.shared.chat_models.openai_model_indicator import OpenaiModelIndicator
-from lib.shared.chat_rooms.chat_room import ChatRoom
+from lib.shared.data_provider.raw_data_provider import RawDataProvider
 from lib.shared.data_provider.raw_question import RawQuestion
 from lib.shared.data_provider.raw_seeker import RawSeeker
-from lib.shared.prompt_strategies.no_prompt_strategy import NoPromptStrategy
 
 
 def question(idx: int, capability: str, gold: str) -> RawQuestion:
@@ -59,10 +61,8 @@ class QaScoringTest(unittest.TestCase):
         ]
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            experiment = QaExperiment(QaExperimentParameters(root, 2000, lambda _: NoPromptStrategy(), False))
-            with (patch.object(experiment, "get_encoding_with_retry"),
-                  patch.object(experiment, "_create_room", return_value=ChatRoom(NoPromptStrategy())),
-                  patch.object(experiment, "_create_models", return_value=(model, judge))):
+            experiment = QaExperiment(QaExperimentParameters(root, CONDITIONS["no_memory"]))
+            with patch.object(experiment, "_create_models", return_value=(model, judge)):
                 experiment.start([seeker], workers=0, condition="no memory")
 
             result = root / "result.csv"
@@ -107,3 +107,46 @@ class QaScoringTest(unittest.TestCase):
                     QaExperiment.llm_as_a_judge("Blue", "Blue", "What color?", model)
 
         self.assertEqual(request_count, 1)
+
+
+class QaBaselinesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data_dir = Path(__file__).resolve().parents[1] / "data"
+        cls.seekers = {seeker["id"]: seeker for seeker in RawDataProvider.load(cls.data_dir / "evo_emo.json")}
+        cls.saved_ids = (cls.data_dir / "qa_seeker_ids.txt").read_text(encoding="utf8").splitlines()
+        cls.seeker = cls.seekers[cls.saved_ids[0]]
+
+    def test_saved_sample_and_question_limit_keep_dataset_order(self):
+        self.assertEqual(self.saved_ids, random.Random(42).sample(sorted(self.seekers), 3))
+        first, second, *_ = self.seeker["questions"]
+        limited = first_questions(self.seeker, len(first["questions"]) + 1)
+        self.assertEqual(limited["questions"], [first, {"id": second["id"], "questions": second["questions"][:1]}])
+
+    def test_baselines_send_only_their_intended_context_before_the_question(self):
+        messages = {}
+        for condition in ("no_memory", "full_history"):
+            model = Mock(spec=ChatModel)
+            model.generate.return_value = ("log", AIMessage(content="unknown"))
+            experiment = QaExperiment(QaExperimentParameters(Path("."), CONDITIONS[condition]))
+            experiment._generate_answer(model, experiment._create_room(self.seeker), "What happened?")
+            messages[condition] = [message.text() for message in model.generate.call_args.args[0]]
+
+        system, no_memory = messages["no_memory"]
+        full_system, full_history = messages["full_history"]
+        self.assertEqual(full_system, system)
+        self.assertEqual(no_memory, "Question: What happened?")
+        prefix, separator, question_text = full_history.rpartition("\n\n")
+        self.assertEqual(separator + question_text, "\n\nQuestion: What happened?")
+        self.assertTrue(prefix.startswith("Relevant Memory:\n"))
+        sessions = prefix.removeprefix("Relevant Memory:\n")
+        for session in self.seeker["dialog_history"]:
+            timestamp = f"[{session['timestamp']}]\n"
+            self.assertTrue(sessions.startswith(timestamp))
+            sessions = sessions[len(timestamp):]
+            for turn in session["dialogue"]:
+                line = f"{turn['role']}: {turn['content']}"
+                self.assertTrue(sessions.startswith(line))
+                sessions = sessions[len(line):].removeprefix("\n")
+            sessions = sessions.removeprefix("\n")
+        self.assertEqual(len(sessions), 0)

@@ -10,6 +10,7 @@ import httpx
 from langchain_core.messages import AIMessage
 from openai import RateLimitError
 
+from exe.qa.regrade_qa import regrade
 from exe.qa.run_qa import first_questions
 from lib.qa.qa_context import CONDITIONS
 from lib.qa.qa_experiment import QaExperiment, QaSummary, summarize_results
@@ -57,7 +58,11 @@ class QaScoringTest(unittest.TestCase):
             RuntimeError("transient judge error"),
             ("log", AIMessage(content="Score: 2.0")),
             ("log", AIMessage(content="Score: 2")),
+            ("log", AIMessage(content="Score: 0")),
+            ("log", AIMessage(content="Score: 2")),
+            ("log", AIMessage(content="Score: 1")),
             *(RuntimeError("judge down") for _ in range(4)),
+            ("log", AIMessage(content="Score: 2")),
         ]
         with TemporaryDirectory() as directory:
             root = Path(directory)
@@ -70,7 +75,8 @@ class QaScoringTest(unittest.TestCase):
                 reader = csv.DictReader(file)
                 self.assertEqual(reader.fieldnames,
                                  ["seeker_id", "question_id", "condition", "capability", "answer", "score",
-                                  "abstained", "latency", "input_tokens", "output_tokens", "error"])
+                                  "abstained", "latency", "input_tokens", "output_tokens", "error",
+                                  "judge_score_1", "judge_score_2", "judge_score_3"])
                 rows = list(reader)
 
             self.assertEqual([row["question_id"] for row in rows], ["g1:0", "g1:1", "g2:0", "g2:1"])
@@ -81,10 +87,14 @@ class QaScoringTest(unittest.TestCase):
             self.assertEqual([row["abstained"] for row in rows], ["no", "yes", "no", "no"])
             self.assertEqual([row["error"] for row in rows],
                              ["", "judge_failed", "answer_failed: RuntimeError", "empty_answer"])
+            self.assertEqual(
+                [(row["judge_score_1"], row["judge_score_2"], row["judge_score_3"]) for row in rows],
+                [("2", "0", "2"), ("1", "", "2"), ("", "", ""), ("", "", "")],
+            )
             self.assertEqual((rows[0]["input_tokens"], rows[0]["output_tokens"]), ("20", "4"))
             self.assertEqual((rows[2]["input_tokens"], rows[2]["output_tokens"]), ("", ""))
             self.assertEqual(model.generate.call_count, 4)
-            self.assertEqual(judge.generate.call_count, 7)
+            self.assertEqual(judge.generate.call_count, 11)
             self.assertEqual(summarize_results(result),
                              QaSummary(2 / 3, {"information extraction": 1, "abstention": None,
                                                "conflict detection": 0}, 1 / 4))
@@ -122,6 +132,40 @@ class QaBaselinesTest(unittest.TestCase):
         first, second, *_ = self.seeker["questions"]
         limited = first_questions(self.seeker, len(first["questions"]) + 1)
         self.assertEqual(limited["questions"], [first, {"id": second["id"], "questions": second["questions"][:1]}])
+
+    def test_regrade_reuses_matching_saved_scores(self):
+        group = self.seeker["questions"][0]
+        question = group["questions"][0]
+        fields = ("seeker_id", "question_id", "condition", "capability", "answer", "score",
+                  "abstained", "latency", "input_tokens", "output_tokens", "error")
+        judge = Mock(spec=ChatModel)
+        judge.generate.return_value = ("log", AIMessage(content="Score: 0"))
+        with TemporaryDirectory() as directory:
+            first = Path(directory) / "result.csv"
+            second = Path(directory) / "regraded.csv"
+
+            def write_legacy(path: Path, answer: str, score: int) -> None:
+                with path.open("w", newline="", encoding="utf8") as file:
+                    writer = csv.writer(file)
+                    writer.writerow(fields)
+                    writer.writerow([self.seeker["id"], f"{group['id']}:{question['idx']}", "no_memory",
+                                     question["capability"], answer, score, "no", 1, 2, 3, ""])
+
+            write_legacy(first, "saved answer", 0)
+            write_legacy(second, "different answer", 2)
+            with self.assertRaisesRegex(ValueError, "same saved answers"):
+                regrade(first, [self.seeker], judge, second)
+            judge.generate.assert_not_called()
+
+            write_legacy(second, "saved answer", 2)
+            output = regrade(first, [self.seeker], judge, second)
+            with output.open(newline="", encoding="utf8") as file:
+                row = next(csv.DictReader(file))
+            self.assertEqual([row["judge_score_1"], row["judge_score_2"], row["judge_score_3"], row["score"]],
+                             ["0", "2", "0", "0"])
+            self.assertIn("Model Answer: saved answer", judge.generate.call_args.args[0][-1].text())
+            regrade(output, [self.seeker], judge)
+            judge.generate.assert_called_once()
 
     def test_baselines_send_only_their_intended_context_before_the_question(self):
         messages = {}

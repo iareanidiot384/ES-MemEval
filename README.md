@@ -110,8 +110,15 @@ Register new context functions in `src/lib/qa/qa_context.py`.
 Each condition writes `result.csv`. A question ID combines the dataset group ID and
 question index. Latency is wall-clock seconds for answer generation; token counts
 are provider-reported for the answer call and blank if unavailable. An `unknown`
-answer counts as an abstention. Rows with `judge_failed` retain the original answer
-for regrading and have a blank score.
+answer counts as an abstention. `score` is the median of `judge_score_1`,
+`judge_score_2`, and `judge_score_3`. Each grade gets up to three retries;
+if fewer than three grades succeed, `judge_failed` rows retain any successful
+grades and have a blank score. Failed or empty answers still score zero.
+
+To fill missing grades without generating new answers, run
+`PYTHONPATH=src python -m exe.qa.regrade_qa path/to/result.csv`. For two older,
+single-grading CSVs, pass the second one with `--second-pass path/to/regraded.csv`.
+This writes a separate `*_median.csv`.
 
 Call `summarize_results(path)` from `lib.qa.qa_experiment` on a single condition's
 CSV. Score means exclude blank scores but include zeros; abstention rate uses

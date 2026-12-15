@@ -3,7 +3,7 @@ from concurrent.futures import Executor, Future
 import csv
 from pathlib import Path
 import re
-from statistics import mean
+from statistics import mean, median
 import time
 from typing import NamedTuple, Sequence
 import uuid
@@ -35,6 +35,12 @@ class QaResult(NamedTuple):
     input_tokens: int | None
     output_tokens: int | None
     error: str
+    judge_score_1: int | None
+    judge_score_2: int | None
+    judge_score_3: int | None
+
+
+type JudgeScores = tuple[int | None, int | None, int | None]
 
 
 class QaSummary(NamedTuple):
@@ -191,6 +197,23 @@ Score: 1""")],
             raise ValueError("Expected an integer judge score in the format 'Score: X'.")
         return int(match[1])
 
+    @classmethod
+    def grade_answer(cls, question: RawQuestion, answer: str, judge: ChatModel, cache_key: str,
+                     previous: JudgeScores = (None, None, None)) -> tuple[int | None, JudgeScores]:
+        def grade_once() -> int | None:
+            for _ in range(4):
+                try:
+                    return cls.llm_as_a_judge(question["answer"], answer, question["question"], judge, cache_key)
+                except _CALL_ERRORS:
+                    continue
+            return None
+
+        first, second, third = (saved if saved is not None else grade_once() for saved in previous)
+        score = None
+        if first is not None and second is not None and third is not None:
+            score = int(median((first, second, third)))
+        return score, (first, second, third)
+
     def _score_question(self, seeker_id: str, group_id: str, question: RawQuestion, condition: str,
                         room: ChatRoom, model: ChatModel, judge: ChatModel, cache_key: str) -> QaResult:
         answer = ""
@@ -211,20 +234,15 @@ Score: 1""")],
         latency = time.perf_counter() - started
 
         score: int | None = 0
+        raw_scores: JudgeScores = (None, None, None)
         if not error:
-            score = None
-            for attempt in range(4):
-                try:
-                    score = self.llm_as_a_judge(question["answer"], answer, question["question"], judge, cache_key)
-                except _CALL_ERRORS:
-                    if attempt == 3:
-                        error = "judge_failed"
-                else:
-                    break
+            score, raw_scores = self.grade_answer(question, answer, judge, cache_key)
+            if score is None:
+                error = "judge_failed"
 
         abstained = "yes" if answer.casefold().removesuffix(".") == "unknown" else "no"
         return QaResult(seeker_id, f"{group_id}:{question['idx']}", condition, question["capability"],
-                        answer, score, abstained, latency, input_tokens, output_tokens, error)
+                        answer, score, abstained, latency, input_tokens, output_tokens, error, *raw_scores)
 
     @staticmethod
     def _create_models(logger: ChatLogger) -> tuple[ChatModel, ChatModel]:

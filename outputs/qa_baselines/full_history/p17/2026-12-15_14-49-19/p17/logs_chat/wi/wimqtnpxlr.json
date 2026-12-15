@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: How has Andrew's approach to dealing with stress and overwhelming situations evolved?\nGold Answer: Andrew is starting to recognize the importance of self-care, such as taking a walk to clear his head, despite previously being caught up in work.\nModel Answer: Andrew's approach has evolved from initially feeling overwhelmed and unsure how to manage stress (e.g., procrastinating, feeling isolated, and using gaming as a temporary escape) to actively seeking practical strategies\u2014such as breaking tasks into manageable goals, using schedules and checklists, rewarding himself, taking walks, and reaching out for support. Over time, he has become more reflective and proactive: he considers counseling for his relationship, plans to open up to supportive friends and Jenny, explores new communities, and weighs major decisions (like changing his research focus) with greater self-awareness. He still experiences anxiety and isolation at times, but he now recognizes the value of communication, self-care, and leaning on others rather than keeping everything inside.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 353,
+          "total_tokens": 360,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGghhqMLxNqNTWySaWVGdBTgazj2",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27879-6465-74c1-9a2f-d2c265b581ac-0",
+      "usage_metadata": {
+        "input_tokens": 353,
+        "output_tokens": 7,
+        "total_tokens": 360,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

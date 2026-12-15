@@ -1,0 +1,38 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to handling personal and professional stress evolved?
+Gold Answer: Initially, she struggled with sleep and panic due to work stress, but now she acknowledges overwhelming emotions and considers opening communication with her friend and boss.
+Model Answer: Based on the available information, Charlotte's approach to handling personal and professional stress has evolved significantly over time:
+
+**Early stages (2024):** Charlotte initially struggled to manage stress and often avoided confronting issues. She was hesitant to speak with her boss about her workload, feared being seen as incapable, and tended to let problems pile up. She experienced a panic attack at work and dealt with sleep issues, but her coping strategies were inconsistent—she acknowledged that meditation and breathing exercises helped but couldn't maintain them routinely.
+
+**Middle stages (late 2024–early 2025):** Charlotte began taking more proactive steps. She started setting boundaries, considered writing down her thoughts before approaching her manager, and worked on building a daily self-care routine. She leaned on friends and therapy, and started reframing her perspective—recognizing that asking for help doesn't make her weak and that she deserves to enjoy her achievements despite past criticism.
+
+**Later stages (2025):** Charlotte became more intentional and self-aware. She committed to therapy, practiced meditation and yoga, and focused on rebuilding neglected personal relationships. She learned to take things "one step at a time" rather than setting overly high bars for herself. By August 2025, she made the significant decision to seek a new job prioritizing work-life balance and alignment with her values—showing she had moved from passive endurance to actively advocating for her well-being. She also recognized her tendency to isolate herself and made efforts to reach out to supportive friends like Sam.
+
+Overall, Charlotte evolved from avoidance and passive coping to active self-advocacy, boundary-setting, consistent self-care, and intentional life changes—though she still acknowledges that maintaining these habits remains an ongoing challenge.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

@@ -1,0 +1,36 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to managing her workload changed over the course of the dialogue?
+Gold Answer: Initially, Charlotte felt overwhelmed and exhausted, but later she considered breaking tasks into smaller steps and thought about setting up a routine to meditate and manage her workload better.
+Model Answer: Based on the dialogue, Charlotte's approach to managing her workload has evolved significantly over time:
+
+**Early stage (2024):** Charlotte initially avoided addressing her workload issues directly. She felt uncomfortable speaking to her boss about additional responsibilities, feared being seen as incapable, and worried that raising concerns would make things worse. She relied mostly on coping strategies like meditation and breathing exercises, though inconsistently.
+
+**Middle stage (late 2024–early 2025):** She began recognizing the need to advocate for herself—considering setting boundaries, writing down her thoughts before approaching her manager, and acknowledging that asking for help doesn't make her weak. However, anxiety and fear of rejection still held her back from taking action.
+
+**Later stage (2025):** Charlotte became more proactive and self-aware. She started prioritizing self-care routines (meditation, walks, creative activities), leaned on supportive friendships, and eventually made the significant decision to **look for a new job**—seeking better work-life balance and a role aligned with her values. She shifted from passively enduring the stress to actively taking steps to change her situation for her well-being.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

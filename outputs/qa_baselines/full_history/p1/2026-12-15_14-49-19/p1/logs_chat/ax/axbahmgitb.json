@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: Has Sarah's perception of her work environment changed?\nGold Answer: Yes. Initially, Sarah felt overwhelmed and fearful about addressing workplace harassment, but eventually, she set boundaries and the situation improved.\nModel Answer: Yes. Sarah's perception of her work environment has changed significantly over time. Initially, she described ongoing workplace harassment and a breakdown at work, feeling powerless and anxious about going in. Later, after her boss resigned, she felt relief but also anxiety about who would replace him. With the new boss, she continued to feel stressed and pressured, and after a panic attack during a meeting she began to seriously question whether her job was right for her. Over time she cut back her working hours and eventually took a sabbatical, describing work as having been a large part of her identity but also a source of stress and feeling undervalued\u2014contrasting it with the validation she found through her blog.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 341,
+          "total_tokens": 348,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGgS6PuO81drY6ctwBoudGiEfnwM",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27879-2b8e-7542-b669-56a946489f9d-0",
+      "usage_metadata": {
+        "input_tokens": 341,
+        "output_tokens": 7,
+        "total_tokens": 348,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

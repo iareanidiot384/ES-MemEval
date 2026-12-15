@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: Is the seeker only frustrated with their friend's online behavior?\nGold Answer: No, the seeker is also worried that the friend's behavior is damaging his reputation.\nModel Answer: Based on the memory fragments, no \u2014 the seeker's frustration is not limited to their friend's online behavior. In the 2024-09-20 conversation, the seeker is frustrated with a close friend who has \"taken to being a pain on Facebook,\" constantly sharing opinions and pulling them into arguments. However, the seeker also expresses broader concerns: they worry this behavior is damaging the friend's reputation, note that other friends feel the same way, and describe some of the friend's views as \"disgusting.\" They also wonder what has changed recently to make the friend act this way, suggesting the frustration extends beyond just the online posts to concern about the friendship and the friend's wellbeing.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 2",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 328,
+          "total_tokens": 335,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGfWxDYEae6aFEfegcGShBxDWnmd",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27878-46f2-7733-ac4a-9ec236ce8f2f-0",
+      "usage_metadata": {
+        "input_tokens": 328,
+        "output_tokens": 7,
+        "total_tokens": 335,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

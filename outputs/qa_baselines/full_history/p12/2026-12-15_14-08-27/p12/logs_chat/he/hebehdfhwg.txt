@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to handling stress evolved?
+Gold Answer: Charlotte is slowly working on managing feelings of being overwhelmed and anxious through therapy and forming new friendships, showing increased willingness to accept and enjoy positive outcomes like recognition.
+Model Answer: Charlotte's approach to handling stress has evolved from initially feeling overwhelmed and unsure how to manage it to actively seeking healthier coping strategies. Early on, she struggled with work-related stress, panic attacks, and sleep issues, and was hesitant to set boundaries or speak up about her workload. Over time, she began trying meditation and breathing exercises, started building a self-care routine, and became more willing to communicate with her boss and friends about her needs. She also started therapy, which she found helpful for managing stress and career concerns. By later conversations, she was proactively making changes—such as considering a new job for better work-life balance, leaning on supportive friends, and focusing on self-care—showing a shift toward more intentional and proactive stress management, even though she acknowledges it remains a work in progress.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

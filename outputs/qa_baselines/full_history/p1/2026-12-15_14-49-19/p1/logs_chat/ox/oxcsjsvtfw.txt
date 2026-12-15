@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Sarah's perception of her identity in relation to work evolved?
+Gold Answer: Sarah initially identified strongly with her career, feeling that work was a huge part of her identity, but she is working on finding balance and exploring other aspects of her identity during her sabbatical.
+Model Answer: Sarah's perception of her identity in relation to work evolved from seeing work as a huge part of her identity—she worried about how stepping away might affect her career—to recognizing that she had been "stretching myself thin" and prioritizing her mental health. She cut back her working hours, took a sabbatical, and found new purpose and validation through painting and her mental health blog, noting that unlike her office job where she often felt undervalued, her blog gave her a sense that people cared about what she had to say. She came to see that "not everything in life is about career or conventional success" and that prioritizing mental health is itself an important form of success.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

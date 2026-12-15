@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How is Sarah's approach to supporting Mark evolving?
+Gold Answer: Initially, Sarah felt unsure and worried about overwhelming Mark, but she decided to reach out and establish a communication plan to support him without feeling overwhelmed.
+Model Answer: Sarah's approach to supporting Mark has evolved from feeling helpless and walking on eggshells—worried about overwhelming him or saying the wrong thing—to taking concrete, thoughtful steps. She visited him in the hospital, and after he was discharged, she spent New Year's Eve with him, having a long talk about the future. She now tries to be present and listen while setting boundaries so she doesn't lose herself in the process, and she's mindful of balancing her own well-being with supporting him.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

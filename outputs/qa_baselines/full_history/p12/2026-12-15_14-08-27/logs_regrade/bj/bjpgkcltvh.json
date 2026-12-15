@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: What are the main stressors for Charlotte in her workplace?\nGold Answer: Increased work hours without notice and public criticism from her boss.\nModel Answer: Based on the memory fragments, Charlotte's main workplace stressors include:\n\n1. **Increased workload and unofficial extended hours** \u2013 She has been given additional responsibilities and longer hours without official notice, leaving her feeling constantly behind and overwhelmed.\n\n2. **Public criticism from her boss** \u2013 She was called out in front of everyone for errors in a project report, which was humiliating and shook her confidence.\n\n3. **Fear of judgment and negative perception** \u2013 She worries about being seen as incapable or complaining if she raises concerns, and fears her boss may react negatively.\n\n4. **Lack of recognition and unfair judgment** \u2013 She feels her hard work goes unrecognized and that she is judged more harshly due to past incidents.\n\n5. **Conflict with a coworker** \u2013 A coworker accused her of not contributing enough to the team, adding to her stress.\n\n6. **Negative performance review** \u2013 Feedback about her \"consistency\" made her question her abilities and contributions.\n\n7. **Work-life imbalance** \u2013 Work demands caused her to miss an important family event (her cousin's wedding), creating guilt and strain.\n\nThese stressors have contributed to anxiety, panic attacks, sleep problems, and thoughts of changing jobs.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 2",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 437,
+          "total_tokens": 444,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGIxJZdkQgAjXI1MJjai2YIHffYL",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27862-efa2-739d-b640-cce49d0a06c3-0",
+      "usage_metadata": {
+        "input_tokens": 437,
+        "output_tokens": 7,
+        "total_tokens": 444,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

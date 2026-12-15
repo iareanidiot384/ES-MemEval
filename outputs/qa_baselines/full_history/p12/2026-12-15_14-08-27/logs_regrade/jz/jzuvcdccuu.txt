@@ -1,0 +1,51 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: In which order did the events occur that impacted Charlotte's mental health starting from June 2024?
+Gold Answer: 1. Breakup with partner (June 2024), 2. Sadness and depression (June 2024), 3. Sleep issues due to work stress (July 2024), 4. Anxiety about career advancement (August 2024), 5. Concerns about judgment after a staff event (September 2024), 6. Increasing workload leading to panic attack (September 2024), 7. Stress from public criticism affecting sleep (October 2024), 8. Stress about increased work hours (October 2024).
+Model Answer: Based on the memory fragments, here is the chronological order of events that impacted Charlotte's mental health starting from June 2024:
+
+1. **June 10, 2024** – Charlotte's partner walked out on her after 5 years together, leaving her feeling sad and shocked.
+2. **June 15, 2024** – She was still struggling with the breakup, feeling depressed and unmotivated.
+3. **July 25, 2024** – She developed a sleep disorder over the past two weeks, linked to increased work stress and additional responsibilities.
+4. **August 15, 2024** – She felt anxious about her career, comparing herself to others and feeling behind in her plan.
+5. **September 12, 2024** – She worried about facing her boss after getting drunk at a staff appreciation event.
+6. **September 15, 2024** – She had a panic attack at the office due to increasing workload.
+7. **October 5, 2024** – Her boss publicly called her out for errors in a project report, which was humiliating.
+8. **October 10, 2024** – Her work hours increased without official notice, adding more stress.
+9. **November 1, 2024** – She had a falling out with a close friend who said she'd been distant.
+10. **November 10, 2024** – She had a disagreement with a coworker who felt she wasn't contributing enough.
+11. **November 15, 2024** – She attended a social gathering and felt anxious, though it ended positively.
+12. **January 1, 2025** – She went on a New Year's trip and made a new friend, though underlying stress remained.
+13. **January 12, 2025** – Her ex, Alex, reached out to apologize and offer closure, stirring up mixed emotions.
+14. **February 20, 2025** – She received recognition from a higher department for a project, feeling mixed emotions.
+15. **March 10, 2025** – She missed her cousin's wedding due to a last-minute urgent work assignment, feeling guilty.
+16. **April 5, 2025** – She received a negative performance review, questioning her abilities.
+17. **June 15, 2025** – She reconnected with a childhood friend who moved to Chicago, stirring unresolved feelings.
+18. **July 10, 2025** – She started a new self-care routine, finding consistency challenging.
+19. **August 25, 2025** – She decided to start looking for a new job due to ongoing work stress.
+20. **September 25, 2025** – Her close friend Jessica announced she was moving away for a job, adding to her sense of isolation.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

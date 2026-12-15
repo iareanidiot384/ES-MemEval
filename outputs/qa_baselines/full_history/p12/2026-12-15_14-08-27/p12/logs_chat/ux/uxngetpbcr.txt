@@ -1,0 +1,46 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: What are the main stressors for Charlotte in her workplace?
+Gold Answer: Increased work hours without notice and public criticism from her boss.
+Model Answer: Based on the memory fragments, Charlotte's main workplace stressors include:
+
+1. **Increased workload and unofficial extended hours** – She has been given additional responsibilities and longer hours without official notice, leaving her feeling constantly behind and overwhelmed.
+
+2. **Public criticism from her boss** – She was called out in front of everyone for errors in a project report, which was humiliating and shook her confidence.
+
+3. **Fear of judgment and negative perception** – She worries about being seen as incapable or complaining if she raises concerns, and fears her boss may react negatively.
+
+4. **Lack of recognition and unfair judgment** – She feels her hard work goes unrecognized and that she is judged more harshly due to past incidents.
+
+5. **Conflict with a coworker** – A coworker accused her of not contributing enough to the team, adding to her stress.
+
+6. **Negative performance review** – Feedback about her "consistency" made her question her abilities and contributions.
+
+7. **Work-life imbalance** – Work demands caused her to miss an important family event (her cousin's wedding), creating guilt and strain.
+
+These stressors have contributed to anxiety, panic attacks, sleep problems, and thoughts of changing jobs.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

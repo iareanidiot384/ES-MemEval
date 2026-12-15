@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of January 5, 2025, how has Andrew’s attitude towards addressing communication with Jenny evolved?
+Gold Answer: Initially anxious about bringing up couples counseling to avoid arguments, Andrew is considering framing it as a way for understanding each other better.
+Model Answer: As of January 5, 2025, Andrew had become more open to addressing communication with Jenny—acknowledging that couples counseling "might be a good idea" and that he "could give it a try," though he was still hesitant about how to raise it "without causing another argument." This reflects an evolution from earlier sessions (October 2024), when he was "scared it might make things worse" and had only "thought about it," to a more willing stance by January 5, while still feeling isolated and anxious about the relationship.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

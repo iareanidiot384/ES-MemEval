@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to managing her work-life balance evolved?
+Gold Answer: Charlotte is beginning to recognize the importance of focusing on personal relationships she previously neglected due to work and is working towards rebuilding them for emotional balance.
+Model Answer: Charlotte's approach to managing work-life balance has evolved from initially struggling with overwhelming work stress, unofficial extended hours, and difficulty setting boundaries—including a panic attack at work and missing a family event—to gradually recognizing the need for self-care. She began trying meditation and small routines, acknowledged the importance of communicating with her boss about workload, and eventually decided to seek a new job with better work-life balance aligned with her values. She also learned to lean on supportive friends (like Sam) rather than isolating herself, and to take things "one step at a time" while being patient with herself.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

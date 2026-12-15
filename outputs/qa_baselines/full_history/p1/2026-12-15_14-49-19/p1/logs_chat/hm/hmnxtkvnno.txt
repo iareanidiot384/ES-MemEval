@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Sarah's method of coping with stress evolved from the beginning of the timeline to the end?
+Gold Answer: Initially, Sarah turned to therapy and later found a hobby in painting based on her therapist's advice. She eventually decided to focus on her mental health and writing, started a blog, and planned a sabbatical from work to improve her well-being.
+Model Answer: At the beginning of the timeline (mid-2024), Sarah was dealing with stress and sleep problems by trying to distract herself and avoid thinking, and later she was advised to stay busy with workouts, house cleaning, and travel to tire herself out. By the end of the timeline (late 2025), her coping had evolved into healthier, more intentional strategies: she started therapy, took up painting and attended art classes as creative outlets, practiced mindfulness exercises, wrote a mental health blog, and ultimately took a sabbatical from work to focus on her well-being—relying on reflection, creative expression, and support systems rather than avoidance or sheer exhaustion.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

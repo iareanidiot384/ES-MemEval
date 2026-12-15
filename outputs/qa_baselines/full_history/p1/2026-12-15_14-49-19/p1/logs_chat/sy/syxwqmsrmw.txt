@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: What ongoing issues are compounding Sarah's stress related to her parents' visit?
+Gold Answer: Her anxiety is high due to her parents questioning her life choices, reducing work hours, and focus on painting.
+Model Answer: During her parents' visit, Sarah's stress was compounded by their repeated questioning of her life choices—specifically her decision to cut back on work hours and her focus on painting—which made her feel that they didn't understand or support her mental health needs. This pressure left her feeling overwhelmed and anxious, with her anxiety spiking to levels reminiscent of her breakdown the previous year, and she also struggled with guilt for not being more patient with them even though she knew they meant well.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

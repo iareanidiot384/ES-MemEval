@@ -1,0 +1,156 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3
+p1,timeline:1,no_memory,temporal reasoning,unknown.,0,yes,1.7067662909976207,257,4,,0,0,0
+p1,timeline:2,no_memory,conflict detection,unknown,0,yes,0.4890826249975362,257,3,,0,0,0
+p1,timeline:3,no_memory,user modeling,unknown. The provided memory fragments only mention that Sarah was stressed at work before her birthday (2024-08-14) and describe her birthday celebrations; they contain no information about her coping methods or how they evolved over the timeline.,0,no,0.6122535000031348,263,49,,0,0,0
+p1,timeline:4,no_memory,abstention,unknown.,2,yes,0.5233486669967533,252,4,,2,2,2
+p1,timeline:5,no_memory,information extraction,unknown.,0,yes,0.45145487500121817,255,4,,0,0,0
+p1,esc1024:1,no_memory,information extraction,unknown.,0,yes,0.3592517919969396,254,4,,0,0,0
+p1,esc1024:2,no_memory,temporal reasoning,unknown.,0,yes,0.3887808329964173,263,4,,0,0,0
+p1,esc1024:3,no_memory,conflict detection,unknown,0,yes,1.0035572499982663,265,3,,0,0,0
+p1,esc1024:4,no_memory,abstention,unknown,2,yes,0.3092743329980294,258,1,,2,2,2
+p1,esc1024:5,no_memory,user modeling,unknown,0,yes,0.7171172090020264,256,3,,0,0,0
+p1,esc1172:1,no_memory,information extraction,unknown,0,yes,0.4691302919964073,252,3,,0,0,0
+p1,esc1172:2,no_memory,temporal reasoning,unknown,0,yes,0.4768535420007538,253,3,,0,0,0
+p1,esc1172:3,no_memory,conflict detection,unknown,0,yes,0.5244864169944776,255,1,,0,0,0
+p1,esc1172:4,no_memory,user modeling,unknown.,0,yes,0.759287166998547,255,4,,0,0,0
+p1,esc1172:5,no_memory,abstention,unknown,2,yes,0.37734879100025864,258,3,,2,2,2
+p1,esc245:1,no_memory,information extraction,unknown.,0,yes,0.4824477080037468,265,4,,0,0,0
+p1,esc245:2,no_memory,temporal reasoning,unknown.,0,yes,0.5102394999994431,249,4,,0,0,0
+p1,esc245:3,no_memory,temporal reasoning,unknown.,0,yes,0.5280167090022587,258,4,,0,0,0
+p1,esc245:4,no_memory,conflict detection,unknown,0,yes,0.3716307089998736,258,1,,0,0,0
+p1,esc245:5,no_memory,user modeling,unknown,0,yes,0.39118404100008775,257,3,,0,0,0
+p1,esc245:6,no_memory,abstention,unknown.,2,yes,0.4502647090048413,253,4,,2,2,2
+p1,esc786:1,no_memory,information extraction,"I don't have any memory fragments provided for this question, so I can't determine the seeker's issue with their friend.
+
+Answer: unknown",0,no,1.0161852090022876,264,29,,0,0,0
+p1,esc786:2,no_memory,temporal reasoning,unknown,0,yes,0.429165292000107,269,1,,0,0,0
+p1,esc786:3,no_memory,conflict detection,unknown.,0,yes,0.5969741670051008,256,4,,0,0,0
+p1,esc786:4,no_memory,user modeling,unknown,0,yes,0.4639956669998355,260,1,,0,0,0
+p1,p1_conv_1:1,no_memory,information extraction,unknown.,0,yes,0.49278549999871757,262,4,,0,0,0
+p1,p1_conv_1:2,no_memory,conflict detection,unknown,0,yes,0.5278409160018782,254,1,,0,0,0
+p1,p1_conv_1:3,no_memory,user modeling,unknown.,0,yes,0.5251016670008539,256,4,,0,0,0
+p1,p1_conv_2:1,no_memory,information extraction,unknown.,0,yes,0.7992275840006187,251,4,,0,0,0
+p1,p1_conv_2:2,no_memory,conflict detection,unknown,0,yes,0.49970733300142456,257,3,,0,0,0
+p1,p1_conv_2:3,no_memory,temporal reasoning,unknown.,0,yes,0.2914180000007036,251,4,,0,0,0
+p1,p1_conv_2:4,no_memory,abstention,unknown,2,yes,0.4190508339961525,252,3,,2,2,2
+p1,p1_conv_2:5,no_memory,user modeling,unknown.,0,yes,0.32526312499976484,264,4,,0,0,0
+p1,p1_conv_3:1,no_memory,information extraction,unknown.,0,yes,0.49647695800376823,266,4,,0,0,0
+p1,p1_conv_3:2,no_memory,temporal reasoning,unknown.,0,yes,0.40220445800514426,253,4,,0,0,0
+p1,p1_conv_3:3,no_memory,conflict detection,unknown,0,yes,0.39502645800530445,253,1,,0,0,0
+p1,p1_conv_3:4,no_memory,user modeling,unknown.,0,yes,0.40769316700607305,252,4,,0,0,0
+p1,p1_conv_3:5,no_memory,abstention,unknown.,2,yes,0.6652371249947464,258,4,,2,2,2
+p1,p1_conv_4:1,no_memory,information extraction,unknown.,0,yes,0.3333582499981276,251,4,,0,0,0
+p1,p1_conv_4:2,no_memory,temporal reasoning,unknown,0,yes,0.35851720799837494,267,3,,0,0,0
+p1,p1_conv_4:3,no_memory,temporal reasoning,unknown.,0,yes,0.4089852500037523,263,4,,0,0,0
+p1,p1_conv_4:4,no_memory,conflict detection,"unknown. The available memory fragments only describe Sarah's birthday in 2024 and do not contain any information about her relationship status as of January 5, 2025.",0,no,0.6947107910018531,262,37,,0,0,0
+p1,p1_conv_4:5,no_memory,abstention,unknown,2,yes,0.3599090409989003,255,1,,2,2,2
+p1,p1_conv_4:6,no_memory,user modeling,unknown.,0,yes,0.3541068330014241,253,4,,0,0,0
+p1,p1_conv_5:1,no_memory,information extraction,unknown.,0,yes,0.4193323329964187,254,4,,0,0,0
+p1,p1_conv_5:2,no_memory,temporal reasoning,unknown.,0,yes,0.5297635840033763,258,4,,0,0,0
+p1,p1_conv_5:3,no_memory,conflict detection,"I don't have any memory fragments provided for this question, so I can't verify Sarah's feelings about her relationship with Jack.
+
+Answer: unknown",0,no,0.6996509590026108,258,29,,0,0,0
+p1,p1_conv_5:4,no_memory,abstention,unknown.,2,yes,0.37408370800403645,256,4,,2,2,2
+p1,p1_conv_5:5,no_memory,user modeling,unknown,0,yes,0.3877340830003959,255,3,,0,0,0
+p1,p1_conv_6:1,no_memory,information extraction,unknown,0,yes,0.43600783299916657,253,3,,0,0,0
+p1,p1_conv_6:2,no_memory,temporal reasoning,unknown,0,yes,0.3944025419987156,268,3,,0,0,0
+p1,p1_conv_6:3,no_memory,temporal reasoning,unknown,0,yes,0.4253223340056138,255,3,,0,0,0
+p1,p1_conv_6:4,no_memory,conflict detection,unknown,0,yes,0.37294629200187046,255,1,,0,0,0
+p1,p1_conv_6:5,no_memory,abstention,unknown,2,yes,0.49960941699828254,271,1,,2,2,2
+p1,p1_conv_6:6,no_memory,user modeling,unknown,0,yes,0.4952421250054613,267,3,,0,0,0
+p1,p1_conv_7:1,no_memory,information extraction,unknown,0,yes,0.4051634589995956,254,3,,0,0,0
+p1,p1_conv_7:2,no_memory,temporal reasoning,unknown.,0,yes,0.6377061660023173,267,4,,0,0,0
+p1,p1_conv_7:3,no_memory,temporal reasoning,unknown,0,yes,0.656486332998611,267,1,,0,0,0
+p1,p1_conv_7:4,no_memory,conflict detection,unknown,0,yes,0.3341813330043806,265,3,,0,0,0
+p1,p1_conv_7:5,no_memory,user modeling,unknown,0,yes,0.3826182909979252,272,1,,0,0,0
+p1,p1_conv_8:1,no_memory,information extraction,unknown.,0,yes,0.43053983400022844,263,4,,0,0,0
+p1,p1_conv_8:2,no_memory,temporal reasoning,unknown.,0,yes,0.5184364160013502,262,4,,0,0,0
+p1,p1_conv_8:3,no_memory,conflict detection,unknown,0,yes,0.4698394580045715,255,3,,0,0,0
+p1,p1_conv_8:4,no_memory,user modeling,unknown,0,yes,0.320056584001577,270,1,,0,0,0
+p1,p1_conv_8:5,no_memory,abstention,unknown.,2,yes,0.4101862079987768,253,4,,2,2,2
+p1,p1_conv_9:1,no_memory,information extraction,unknown.,0,yes,0.46498083299957216,263,4,,0,0,0
+p1,p1_conv_9:2,no_memory,temporal reasoning,"unknown. The available memory fragments only describe Sarah's 2024 birthday experiences and do not contain any information about workplace harassment, dating Jack, or meeting a new boss.",0,no,0.563805792000494,263,36,,0,0,0
+p1,p1_conv_9:3,no_memory,conflict detection,unknown,0,yes,0.41967129099793965,267,1,,0,0,0
+p1,p1_conv_9:4,no_memory,abstention,unknown.,2,yes,0.3891837910050526,262,4,,2,2,2
+p1,p1_conv_9:5,no_memory,user modeling,unknown.,0,yes,0.33561029200063786,255,4,,0,0,0
+p1,p1_conv_10:1,no_memory,information extraction,unknown.,0,yes,0.6061233329965034,268,4,,0,0,0
+p1,p1_conv_10:2,no_memory,temporal reasoning,unknown,0,yes,0.36688054200203624,266,3,,0,0,0
+p1,p1_conv_10:3,no_memory,conflict detection,unknown,0,yes,0.37914637500216486,255,1,,0,0,0
+p1,p1_conv_10:4,no_memory,abstention,unknown.,2,yes,0.41967825000028824,259,4,,2,2,2
+p1,p1_conv_10:5,no_memory,user modeling,unknown,0,yes,0.4177175000004354,265,1,,0,0,0
+p1,p1_conv_11:1,no_memory,temporal reasoning,unknown.,0,yes,0.6335031249982421,269,4,,0,0,0
+p1,p1_conv_11:2,no_memory,conflict detection,unknown,0,yes,0.38308366700221086,261,1,,0,0,0
+p1,p1_conv_11:3,no_memory,user modeling,unknown,0,yes,0.43059420899953693,269,3,,0,0,0
+p1,p1_conv_12:1,no_memory,temporal reasoning,unknown.,0,yes,0.3879224999982398,263,4,,0,0,0
+p1,p1_conv_12:2,no_memory,conflict detection,unknown,0,yes,0.5429338329995517,269,3,,0,0,0
+p1,p1_conv_12:3,no_memory,user modeling,unknown.,0,yes,0.5309965829947032,253,4,,0,0,0
+p1,p1_conv_13:1,no_memory,information extraction,unknown,0,yes,0.42978508299711393,265,3,,0,0,0
+p1,p1_conv_13:2,no_memory,temporal reasoning,unknown.,0,yes,0.6445033749987488,254,4,,0,0,0
+p1,p1_conv_13:3,no_memory,temporal reasoning,unknown.,0,yes,2.552815291994193,256,2,,0,0,0
+p1,p1_conv_13:4,no_memory,user modeling,unknown.,0,yes,0.3620936250008526,257,4,,0,0,0
+p1,p1_conv_13:5,no_memory,abstention,unknown.,2,yes,0.4884851249953499,251,4,,2,2,2
+p1,p1_conv_14:1,no_memory,information extraction,unknown,0,yes,0.3875620839971816,252,3,,0,0,0
+p1,p1_conv_14:2,no_memory,user modeling,unknown.,0,yes,0.6608409999971627,256,4,,0,0,0
+p1,p1_conv_14:3,no_memory,abstention,unknown.,2,yes,0.7250755420027417,256,4,,2,2,2
+p1,p1_conv_14:4,no_memory,user modeling,unknown.,0,yes,0.3913976250041742,254,4,,0,0,0
+p1,p1_conv_15:1,no_memory,information extraction,unknown.,0,yes,0.5328060000028927,252,4,,0,0,0
+p1,p1_conv_15:2,no_memory,temporal reasoning,unknown,0,yes,0.4723130839993246,258,1,,0,0,0
+p1,p1_conv_15:3,no_memory,conflict detection,unknown,0,yes,0.7931531659996836,255,1,,0,0,0
+p1,p1_conv_15:4,no_memory,abstention,unknown.,2,yes,0.4743915839935653,256,4,,2,2,2
+p1,p1_conv_15:5,no_memory,user modeling,unknown.,0,yes,0.43551666699931957,255,4,,0,0,0
+p1,p1_conv_16:1,no_memory,temporal reasoning,unknown.,0,yes,0.6711333330022171,260,4,,0,0,0
+p1,p1_conv_16:2,no_memory,conflict detection,unknown.,0,yes,0.8426897500030464,254,4,,0,0,0
+p1,p1_conv_16:3,no_memory,abstention,unknown.,2,yes,0.5618107499976759,259,4,,2,2,2
+p1,p1_conv_16:4,no_memory,user modeling,unknown,0,yes,0.47138141600589734,264,3,,0,0,0
+p1,p1_conv_17:1,no_memory,information extraction,unknown.,0,yes,0.5952024159996654,261,4,,0,0,0
+p1,p1_conv_17:2,no_memory,temporal reasoning,unknown.,0,yes,1.1670371660002274,258,4,,0,0,0
+p1,p1_conv_17:3,no_memory,conflict detection,unknown,0,yes,0.34183158299856586,258,1,,0,0,0
+p1,p1_conv_17:4,no_memory,abstention,unknown.,2,yes,0.6354462079980294,255,4,,2,2,2
+p1,p1_conv_17:5,no_memory,user modeling,unknown.,0,yes,0.33725112499814713,258,4,,0,0,0
+p1,p1_conv_18:1,no_memory,information extraction,unknown.,0,yes,0.8799346660016454,253,4,,0,0,0
+p1,p1_conv_18:2,no_memory,temporal reasoning,unknown.,0,yes,0.6542864160001045,264,4,,0,0,0
+p1,p1_conv_18:3,no_memory,temporal reasoning,unknown.,0,yes,0.377381415994023,258,4,,0,0,0
+p1,p1_conv_18:4,no_memory,conflict detection,unknown,0,yes,0.4401254160038661,256,1,,0,0,0
+p1,p1_conv_18:5,no_memory,abstention,unknown,2,yes,0.39069500000186963,255,3,,2,2,2
+p1,p1_conv_18:6,no_memory,user modeling,unknown.,0,yes,0.4885613750011544,255,4,,0,0,0
+p1,p1_conv_19:1,no_memory,temporal reasoning,unknown.,0,yes,0.3713226250038133,264,4,,0,0,0
+p1,p1_conv_19:2,no_memory,conflict detection,unknown,0,yes,0.42569216600531945,253,1,,0,0,0
+p1,p1_conv_19:3,no_memory,abstention,unknown,2,yes,0.39229808299569413,253,3,,2,2,2
+p1,p1_conv_19:4,no_memory,user modeling,unknown.,0,yes,0.3775770830034162,256,4,,0,0,0
+p1,p1_conv_20:1,no_memory,information extraction,unknown.,0,yes,0.8073748750030063,256,4,,0,0,0
+p1,p1_conv_20:2,no_memory,temporal reasoning,unknown.,0,yes,0.578326292001293,261,4,,0,0,0
+p1,p1_conv_20:3,no_memory,conflict detection,unknown,0,yes,0.4088568340011989,258,1,,0,0,0
+p1,p1_conv_20:4,no_memory,abstention,unknown.,2,yes,0.8247238329931861,256,4,,2,2,2
+p1,p1_conv_20:5,no_memory,user modeling,unknown,0,yes,0.46477929200045764,266,3,,0,0,0
+p1,p1_conv_21:1,no_memory,information extraction,unknown,0,yes,0.3241384169959929,253,3,,0,0,0
+p1,p1_conv_21:2,no_memory,conflict detection,unknown,0,yes,0.36655154199979734,254,3,,0,0,0
+p1,p1_conv_21:3,no_memory,abstention,unknown.,2,yes,0.41003749999799766,251,4,,2,2,2
+p1,p1_conv_21:4,no_memory,user modeling,unknown.,0,yes,0.8828791249979986,262,4,,0,0,0
+p1,p1_conv_22:1,no_memory,information extraction,unknown.,0,yes,0.5988626250036759,260,4,,0,0,0
+p1,p1_conv_22:2,no_memory,temporal reasoning,unknown.,0,yes,1.1224672500029556,259,4,,0,0,0
+p1,p1_conv_22:3,no_memory,conflict detection,unknown,0,yes,0.4630309159983881,261,3,,0,0,0
+p1,p1_conv_22:4,no_memory,user modeling,unknown,0,yes,1.0307985420004115,267,1,,0,0,0
+p1,p1_conv_23:1,no_memory,information extraction,unknown,0,yes,0.5734049589955248,268,1,,0,0,0
+p1,p1_conv_23:2,no_memory,temporal reasoning,unknown,0,yes,0.39164500000333646,261,1,,0,0,0
+p1,p1_conv_23:3,no_memory,user modeling,unknown,0,yes,0.45659012500254903,259,1,,0,0,0
+p1,p1_conv_24:1,no_memory,temporal reasoning,unknown.,0,yes,0.6737662919986178,265,4,,0,0,0
+p1,p1_conv_24:2,no_memory,conflict detection,unknown,0,yes,0.46105633299885085,268,1,,0,0,0
+p1,p1_conv_24:3,no_memory,user modeling,unknown,0,yes,0.45947379100107355,267,1,,0,0,0
+p1,p1_conv_24:4,no_memory,abstention,unknown,2,yes,0.4449145420003333,257,1,,2,2,2
+p1,p1_conv_25:1,no_memory,information extraction,unknown,0,yes,0.5775045830014278,256,3,,0,0,0
+p1,p1_conv_25:2,no_memory,temporal reasoning,unknown.,0,yes,0.544315708000795,256,4,,0,0,0
+p1,p1_conv_25:3,no_memory,conflict detection,unknown,0,yes,0.5564741250054794,255,3,,0,0,0
+p1,p1_conv_25:4,no_memory,user modeling,unknown.,0,yes,0.4415826249969541,257,4,,0,0,0
+p1,p1_conv_26:1,no_memory,information extraction,unknown.,0,yes,0.34790875000180677,265,4,,0,0,0
+p1,p1_conv_26:2,no_memory,temporal reasoning,unknown,0,yes,0.31712783300463343,267,1,,0,0,0
+p1,p1_conv_26:3,no_memory,user modeling,"unknown. The available memory fragments only describe Sarah's birthday in 2024 and a stressful work period before it; they contain no information about how her approach to managing stress has evolved as of December 22, 2025.",0,no,1.0383692499963217,263,48,,0,0,0
+p1,p1_conv_26:4,no_memory,abstention,unknown.,2,yes,0.36713770799542544,252,4,,2,2,2
+p1,p1_conv_26:5,no_memory,user modeling,unknown.,0,yes,0.8692906249998487,253,4,,0,0,0
+p1,p1_conv_27:1,no_memory,temporal reasoning,unknown.,0,yes,0.7240710420010146,256,4,,0,0,0
+p1,p1_conv_27:2,no_memory,conflict detection,unknown,0,yes,0.7411864169989713,267,1,,0,0,0
+p1,p1_conv_27:3,no_memory,abstention,unknown.,2,yes,0.9626629999984289,257,4,,2,2,2
+p1,p1_conv_27:4,no_memory,user modeling,unknown.,0,yes,0.5840359579960932,256,4,,0,0,0
+p1,p1_conv_27:5,no_memory,user modeling,unknown.,0,yes,1.3618329590026406,258,4,,0,0,0
+p1,p1_conv_28:1,no_memory,information extraction,unknown.,0,yes,1.640065624997078,253,4,,0,0,0
+p1,p1_conv_28:2,no_memory,temporal reasoning,unknown.,0,yes,2.8732170829971437,257,4,,0,0,0
+p1,p1_conv_28:3,no_memory,user modeling,unknown.,0,yes,2.8346562500009895,255,4,,0,0,0

@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Has Charlotte been able to completely resolve her workplace stress?
+Gold Answer: False. Charlotte continues to struggle with stress from workplace issues despite progress with stress management techniques in therapy.
+Model Answer: Based on the available information, no—Charlotte has not completely resolved her workplace stress. The memories show ongoing struggles: as recently as 2025-08-25, she reported feeling overwhelmed at work again, with stress that "hasn't really let up" since a bad performance review, and she was considering looking for a new job. Earlier entries (e.g., 2025-04-05, 2025-06-15) also reference lingering underlying stress and difficulty maintaining self-care. While she has made progress (recognition for a project, therapy, self-care routines), the stress remains unresolved.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

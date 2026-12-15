@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Has Sarah found time for painting consistently as a coping strategy?
+Gold Answer: No, she has found it hard to find time for painting due to being consumed by work and personal issues.
+Model Answer: Yes, Sarah has consistently used painting as a coping strategy. She started painting around February 2025 after her therapist suggested taking up a hobby, and she has continued with it throughout the year—describing it as soothing, a form of meditation, and a creative escape from work and personal stress. She even began attending a local art class to improve her skills and painted a piece for her partner. While she has noted that finding time can be challenging when overwhelmed, painting has remained a regular and important outlet for her.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

@@ -1,0 +1,36 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of October 25, 2024, how has Sarah's feeling towards addressing workplace harassment evolved ?
+Gold Answer: Sarah feels overwhelmed and powerless due to ignoring the harassment for so long but recognizes the importance of speaking up.
+Model Answer: Based on the available information, Sarah's feelings toward addressing workplace harassment evolved as follows:
+
+- **October 15, 2024:** Sarah had a breakdown at work after months of unaddressed harassment. She felt a mix of "relief and fear" about finally speaking about it, worried people would think she was overreacting, and was scared about the repercussions of going to HR. She replayed moments in her head, wondering if she should have done something differently, and felt powerless from ignoring it for so long.
+
+- **October 25, 2024:** After starting therapy, Sarah acknowledged that facing everything head-on was "scarier than she thought," but she was beginning to recognize that "it's okay to speak up, even if it's hard." She still felt powerless about having ignored the harassment for so long, but she was reassuring herself that she was "not overreacting" and that her feelings mattered. She noted it was "reassuring to hear I'm not overreacting" and that she didn't "feel so alone knowing I have support."
+
+In short, between October 15 and October 25, 2024, Sarah moved from feeling fearful, powerless, and worried about overreacting to a place of greater validation—recognizing her right to speak up and feeling less alone, though still acknowledging that confronting the issue remained difficult and scary.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

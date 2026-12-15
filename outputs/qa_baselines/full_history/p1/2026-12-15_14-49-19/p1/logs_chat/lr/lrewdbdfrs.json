@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: How has Sarah's method of coping with stress evolved from the beginning of the timeline to the end?\nGold Answer: Initially, Sarah turned to therapy and later found a hobby in painting based on her therapist's advice. She eventually decided to focus on her mental health and writing, started a blog, and planned a sabbatical from work to improve her well-being.\nModel Answer: At the beginning of the timeline (mid-2024), Sarah was dealing with stress and sleep problems by trying to distract herself and avoid thinking, and later she was advised to stay busy with workouts, house cleaning, and travel to tire herself out. By the end of the timeline (late 2025), her coping had evolved into healthier, more intentional strategies: she started therapy, took up painting and attended art classes as creative outlets, practiced mindfulness exercises, wrote a mental health blog, and ultimately took a sabbatical from work to focus on her well-being\u2014relying on reflection, creative expression, and support systems rather than avoidance or sheer exhaustion.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 368,
+          "total_tokens": 375,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGdu7vzLwcBUXaN6Sizs5XnNobkm",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27876-bfc7-7334-ad42-68337fd691f5-0",
+      "usage_metadata": {
+        "input_tokens": 368,
+        "output_tokens": 7,
+        "total_tokens": 375,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

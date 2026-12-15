@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: What consecutive events have contributed to Charlotte's feelings of stress at work from June 2024 to now?
+Gold Answer: Charlotte experienced stress from a breakup in June, followed by additional work responsibilities causing sleep disorder in July, anxiety about career advancement in August, and humiliation from being called out by her boss in September.
+Model Answer: Charlotte's work-related stress built up through a series of consecutive events: in June 2024 she was dealing with a breakup and later sleep problems tied to increased work assignments; by August 2024 she felt anxious about her career and being passed over for promotion; in September 2024 she had a panic attack at the office due to a growing workload; in October 2024 her boss publicly called her out for errors in a project report, and her hours increased without official notice; in November 2024 she had conflicts with a coworker over perceived lack of contribution and continued sleep problems; in March 2025 she missed a cousin's wedding due to a last-minute urgent work assignment; in April 2025 she received a negative performance review questioning her consistency; and by August 2025 the stress had not let up, leading her to consider looking for a new job.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

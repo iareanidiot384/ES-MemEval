@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of November 6, 2024, how is Andrew's view on friendships evolving?
+Gold Answer: Andrew is starting to crave authenticity and meaningful connections and is questioning who really values his friendship.
+Model Answer: Andrew's view on friendships is evolving toward valuing authenticity and meaningful connections. After confronting his friends about feeling left out and receiving mixed reactions, he has been questioning who truly values his friendship. By November 2024, he recognizes that he needs "authenticity and people who really want me around" and is "craving meaningful connections," leading him to consider reaching out more and finding communities that align with what he's looking for.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

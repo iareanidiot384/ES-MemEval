@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Sarah's means of coping with anxiety evolved recently?
+Gold Answer: Sarah has started using painting as a creative outlet to process her emotions and manage her anxiety.
+Model Answer: Recently, Sarah has been coping with anxiety through painting (including attending a local art class), writing a mental health blog, and practicing mindfulness exercises suggested by her therapist. She has also reduced her work hours and taken a sabbatical to focus on her well-being, and she leans on supportive friends and open communication.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

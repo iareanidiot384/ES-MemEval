@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of June 25, 2024, did Andrew's focus of stress shift throughout the conversation?
+Gold Answer: Yes, initially he talked about stress from schoolwork, then shifted to discussing job searching and potential career changes.
+Model Answer: Yes, Andrew's focus of stress shifted during the June 25, 2024 conversation. He initially sought ways to alleviate stress while studying and mentioned feeling stuck in a "dead end situation," but the conversation drifted into job searching, career skills, and his engineering studies. Near the end, he acknowledged the topic had started as final exam stress but went on a tangent, and with only 15 minutes until his exam, he decided to relax rather than cram.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

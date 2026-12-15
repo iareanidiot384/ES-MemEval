@@ -1,0 +1,70 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3
+p17,timeline:1,no_memory,information extraction,unknown.,0,yes,1.6338361249945592,255,4,,0,0,0
+p17,timeline:2,no_memory,temporal reasoning,unknown,0,yes,0.6812963340053102,254,3,,0,0,0
+p17,timeline:3,no_memory,conflict detection,unknown.,0,yes,0.4195831250035553,251,4,,0,0,0
+p17,timeline:4,no_memory,abstention,unknown.,2,yes,0.631845957999758,252,4,,2,2,2
+p17,timeline:5,no_memory,user modeling,unknown.,0,yes,0.428215125000861,255,4,,0,0,0
+p17,esc85:1,no_memory,information extraction,unknown.,0,yes,0.4766068329990958,263,4,,0,0,0
+p17,esc85:2,no_memory,temporal reasoning,unknown,0,yes,0.34544391599774826,266,3,,0,0,0
+p17,esc85:3,no_memory,user modeling,unknown.,0,yes,0.5251060419977875,266,4,,0,0,0
+p17,esc215:1,no_memory,information extraction,unknown,0,yes,0.3364385000022594,260,3,,0,0,0
+p17,esc215:2,no_memory,temporal reasoning,unknown.,0,yes,0.5050945420007338,268,4,,0,0,0
+p17,esc215:3,no_memory,conflict detection,unknown,0,yes,0.41799812499812106,264,3,,0,0,0
+p17,esc215:4,no_memory,abstention,unknown,2,yes,0.6684863330010558,268,1,,2,2,2
+p17,esc215:5,no_memory,user modeling,unknown.,0,yes,0.39335154199943645,261,4,,0,0,0
+p17,esc67:1,no_memory,information extraction,unknown.,0,yes,0.5224069579999195,255,4,,0,0,0
+p17,esc67:2,no_memory,temporal reasoning,unknown.,0,yes,0.38310995799838565,254,4,,0,0,0
+p17,esc67:3,no_memory,conflict detection,unknown,0,yes,0.49114495899993926,263,1,,0,0,0
+p17,esc67:4,no_memory,abstention,unknown,2,yes,0.5726874999963911,251,3,,2,2,2
+p17,esc67:5,no_memory,user modeling,unknown,0,yes,0.5937042500008829,269,1,,0,0,0
+p17,esc629:1,no_memory,temporal reasoning,unknown.,0,yes,0.7998609999995097,262,4,,0,0,0
+p17,esc629:2,no_memory,conflict detection,unknown.,0,yes,0.43794591700134333,261,4,,0,0,0
+p17,esc629:3,no_memory,abstention,unknown.,2,yes,0.4944945000024745,251,4,,2,2,2
+p17,esc629:4,no_memory,user modeling,unknown.,0,yes,0.3804386659976444,263,4,,0,0,0
+p17,p17_conv_1:1,no_memory,user modeling,unknown,0,yes,0.5963525830011349,265,1,,0,0,0
+p17,p17_conv_1:2,no_memory,conflict detection,unknown,0,yes,0.5221590000001015,252,3,,0,0,0
+p17,p17_conv_1:3,no_memory,abstention,unknown.,2,yes,0.4503762079984881,259,4,,2,2,2
+p17,p17_conv_1:4,no_memory,user modeling,unknown,0,yes,0.500360833000741,264,3,,0,0,0
+p17,esc904:1,no_memory,temporal reasoning,unknown.,0,yes,0.3682101249942207,255,4,,0,0,0
+p17,esc904:2,no_memory,conflict detection,unknown,0,yes,0.5195175830012886,262,3,,0,0,0
+p17,esc904:3,no_memory,abstention,unknown.,2,yes,0.5106828339994536,252,4,,2,2,2
+p17,esc904:4,no_memory,user modeling,unknown,0,yes,0.4354172089952044,267,3,,0,0,0
+p17,p17_conv_2:1,no_memory,information extraction,unknown.,0,yes,0.441276082994591,268,4,,0,0,0
+p17,p17_conv_2:2,no_memory,temporal reasoning,unknown.,0,yes,0.4692679169966141,258,4,,0,0,0
+p17,p17_conv_2:3,no_memory,abstention,unknown.,2,yes,0.45729104099882534,250,4,,2,2,2
+p17,p17_conv_2:4,no_memory,user modeling,unknown.,0,yes,0.4034388750005746,264,4,,0,0,0
+p17,p17_conv_3:1,no_memory,information extraction,unknown.,0,yes,0.37300816700008,261,4,,0,0,0
+p17,p17_conv_3:2,no_memory,temporal reasoning,unknown,0,yes,0.3460060829966096,266,1,,0,0,0
+p17,p17_conv_3:3,no_memory,conflict detection,unknown,0,yes,0.3602258749961038,265,1,,0,0,0
+p17,p17_conv_3:4,no_memory,abstention,unknown.,2,yes,0.3959127499983879,266,4,,2,2,2
+p17,p17_conv_3:5,no_memory,user modeling,unknown.,0,yes,0.40955079199920874,257,4,,0,0,0
+p17,p17_conv_4:1,no_memory,information extraction,unknown.,0,yes,0.6882053750014165,263,4,,0,0,0
+p17,p17_conv_4:2,no_memory,temporal reasoning,"I don't have any memory fragments provided for this question, so I can't determine what conversations contributed to Andrew's feeling of conflict regarding his relationship with Jenny.
+
+Answer: unknown",0,no,0.541498541002511,269,35,,0,0,0
+p17,p17_conv_4:3,no_memory,conflict detection,unknown.,0,yes,0.5997292090032715,255,4,,0,0,0
+p17,p17_conv_4:4,no_memory,abstention,unknown.,2,yes,0.33777004099829355,256,4,,2,2,2
+p17,p17_conv_4:5,no_memory,user modeling,unknown,0,yes,0.4721707919961773,270,1,,0,0,0
+p17,p17_conv_5:1,no_memory,information extraction,unknown.,0,yes,0.3976671249984065,249,4,,0,0,0
+p17,p17_conv_5:2,no_memory,temporal reasoning,unknown.,0,yes,0.3800564580014907,261,4,,0,0,0
+p17,p17_conv_5:3,no_memory,user modeling,unknown.,0,yes,0.488336916998378,267,4,,0,0,0
+p17,p17_conv_5:4,no_memory,user modeling,unknown.,0,yes,0.42857708299561637,262,4,,0,0,0
+p17,p17_conv_5:5,no_memory,user modeling,unknown.,0,yes,0.4406363340021926,267,4,,0,0,0
+p17,p17_conv_5:6,no_memory,conflict detection,unknown,0,yes,0.3663856660059537,266,1,,0,0,0
+p17,p17_conv_6:1,no_memory,information extraction,unknown.,0,yes,0.364360375002434,264,4,,0,0,0
+p17,p17_conv_6:2,no_memory,temporal reasoning,unknown.,0,yes,0.3792042909990414,259,4,,0,0,0
+p17,p17_conv_6:3,no_memory,user modeling,unknown,0,yes,0.4125213749939576,254,1,,0,0,0
+p17,p17_conv_6:4,no_memory,conflict detection,True.,2,no,0.5626855410009739,264,2,,2,2,2
+p17,p17_conv_6:5,no_memory,abstention,unknown.,2,yes,0.5081761249966803,254,4,,2,2,2
+p17,p17_conv_6:6,no_memory,user modeling,unknown,0,yes,0.34085370800312376,263,1,,0,0,0
+p17,p17_conv_7:1,no_memory,information extraction,unknown.,0,yes,0.5415511250030249,260,4,,0,0,0
+p17,p17_conv_7:2,no_memory,conflict detection,unknown,0,yes,0.4414757499980624,257,3,,0,0,0
+p17,p17_conv_7:3,no_memory,user modeling,unknown,0,yes,0.693051791000471,266,1,,0,0,0
+p17,p17_conv_7:4,no_memory,abstention,unknown,2,yes,0.4180604590001167,268,3,,2,2,2
+p17,p17_conv_8:1,no_memory,information extraction,unknown,0,yes,0.3382615829978022,259,3,,0,0,0
+p17,p17_conv_8:2,no_memory,temporal reasoning,unknown,0,yes,0.5037276660004864,270,3,,0,0,0
+p17,p17_conv_8:3,no_memory,conflict detection,unknown,0,yes,0.4986122920017806,266,3,,0,0,0
+p17,p17_conv_8:4,no_memory,conflict detection,unknown.,0,yes,0.5080509999970673,255,4,,0,0,0
+p17,p17_conv_8:5,no_memory,abstention,unknown,2,yes,0.3980626670017955,256,3,,2,2,2
+p17,p17_conv_8:6,no_memory,user modeling,unknown,0,yes,0.6281810420041438,265,1,,0,0,0
+p17,p17_conv_8:7,no_memory,user modeling,unknown,0,yes,0.3679793339979369,254,1,,0,0,0

@@ -1,0 +1,36 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of December 22, 2025, how has the seeker's perception of her blog changed over time?
+Gold Answer: Initially, she was anxious about the reception, but the positive feedback has uplifted her and given her a sense of purpose.
+Model Answer: Based on the available information, Sarah's perception of her blog evolved significantly over time:
+
+- **September 5, 2025:** When first starting the blog, she felt anxious and doubted herself—worrying she wasn't experienced enough to speak on mental health topics and that no one would relate to her experiences. She also felt vulnerable being so open.
+- **December 1, 2025:** She described the blog as "therapeutic" and rewarding but still "nerve-wracking," noting that sharing her story made her feel vulnerable, though connecting with others facing similar struggles was "eye-opening."
+- **December 22, 2025:** Her perception had shifted markedly—she received "a wave of positive feedback from my followers," which she found "truly uplifting" and validating. She noted the blog gave her "a new sense of purpose" and that, unlike her office job where she feels undervalued, "it feels like people actually care about what I have to say." She was considering writing a series of posts on managing everyday anxieties.
+
+In short, her perception changed from anxious self-doubt and vulnerability to feeling validated, purposeful, and fulfilled—finding meaningful connection and recognition through her writing.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

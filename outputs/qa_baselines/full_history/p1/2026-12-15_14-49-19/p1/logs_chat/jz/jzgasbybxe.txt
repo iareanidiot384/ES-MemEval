@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Sarah's sense of inadequacy influenced her view of her art class?
+Gold Answer: Sarah feels out of place in the art class as her sense of inadequacy, exacerbated by past feedback at work, makes her doubt her skills compared to others in the class.
+Model Answer: Sarah has felt out of place in her art class because she doubts her own skills compared to classmates she perceives as confident and talented, and this sense of inadequacy—similar to feelings she had after critical feedback at work—makes her question her abilities, though she recognizes she is there to learn and grow.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Is Charlotte predominantly happy about her recognition at work?
+Gold Answer: No, Charlotte has mixed feelings about the recognition, feeling weird and cautious due to recent stress and pressure.
+Model Answer: Based on the memory fragments, Charlotte is not predominantly happy about her recognition at work. When she received recognition from a higher department for her interdepartmental project (2025-02-20), she described having "mixed feelings" and said "it's weird" and "I wasn't expecting it at all." She questioned whether she should "be happy or just cautious," noting that past public criticism had shaken her confidence and that ongoing stress and sleep issues made it hard to simply enjoy the achievement. She acknowledged she needed to "allow myself to actually enjoy the good things," but her reaction was conflicted rather than predominantly happy.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

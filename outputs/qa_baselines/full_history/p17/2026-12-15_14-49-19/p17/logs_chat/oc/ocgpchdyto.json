@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: As of June 10, 2024, how does the user's approach to studying evolve in this conversation?\nGold Answer: The user initially feels disorganized and overwhelmed, but by the end of the conversation, they express willingness to use checklists and planning to manage their workload.\nModel Answer: On June 10, 2024, the user initially describes feeling overwhelmed by school stress, exams, and procrastination, and says they have never used checklists or planners. Through the conversation, they come to recognize that organization is a key issue\u2014admitting they \"lose track\" of what to do and that not using planners may be part of why they get overwhelmed. By the end, they express intention to try the supporter's advice (breaking study into scheduled blocks per class, using checklists, and rewarding themselves), saying they will \"for sure try to use your advice.\" So their approach evolves from unstructured, procrastination-prone studying to a willingness to adopt a planned, goal-based, checklist-driven study routine with scheduled breaks and rewards.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 2",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 371,
+          "total_tokens": 378,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGeH5QMNHozwaJuMjBHWjJtrdlSL",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27877-1aa6-7002-b90f-bbf3e155e05b-0",
+      "usage_metadata": {
+        "input_tokens": 371,
+        "output_tokens": 7,
+        "total_tokens": 378,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

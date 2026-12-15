@@ -1,0 +1,4 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error
+p12,timeline:1,no_memory,information extraction,unknown.,0,yes,0.5055028749993653,255,4,
+p12,timeline:2,no_memory,temporal reasoning,unknown,0,yes,0.3116699999955017,256,3,
+p12,timeline:3,no_memory,conflict detection,unknown,0,yes,0.27575208399503026,252,3,

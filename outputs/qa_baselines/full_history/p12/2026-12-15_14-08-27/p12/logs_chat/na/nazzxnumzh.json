@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: What timeline events led to Charlotte feeling currently isolated?\nGold Answer: Jessica's moving away for a job amidst Charlotte's ongoing work stress contributes to her feeling isolated.\nModel Answer: Based on the memory fragments, the timeline events that led to Charlotte feeling currently isolated are:\n\n1. **Work stress and burnout (2024\u20132025):** Charlotte experienced a panic attack at work (Sept 2024), public criticism from her boss (Oct 2024), unofficially extended work hours, and a negative performance review (April 2025), which left her feeling overwhelmed and increasingly withdrawn.\n\n2. **Missed family event (March 2025):** She missed her cousin's wedding due to a last-minute urgent work assignment, feeling guilty and worried about \"losing touch with people who matter.\"\n\n3. **Tendency to isolate under stress:** She acknowledged that \"with everything going on I tend to isolate myself.\"\n\n4. **Jessica moving away (Sept 2025):** Her close friend Jessica\u2014a key source of support during her work stress\u2014announced she was moving away for a job, which Charlotte said \"adds to the weight\" and left her \"worried about feeling even more isolated.\"\n\nThe most direct trigger for her current sense of isolation was Jessica's impending move, compounded by ongoing work stress and her habit of withdrawing when overwhelmed.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 2",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 432,
+          "total_tokens": 439,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvG3wHjyM7xJeGO9wTnKBdDPEsv9T",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27854-b7f6-7083-9aeb-ce20b8a52915-0",
+      "usage_metadata": {
+        "input_tokens": 432,
+        "output_tokens": 7,
+        "total_tokens": 439,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

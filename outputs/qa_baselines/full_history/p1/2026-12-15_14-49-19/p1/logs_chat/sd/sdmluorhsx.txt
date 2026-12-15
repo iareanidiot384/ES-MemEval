@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of November 5, 2024, what has been causing Sarah to feel overwhelmed according to the dialogue?
+Gold Answer: Sarah is feeling overwhelmed by her friend's depression, workplace harassment, a recent breakup, and balancing therapy.
+Model Answer: As of November 5, 2024, Sarah was feeling overwhelmed because she had recently found out that her close friend was dealing with depression, and she wanted to help but wasn't sure how. She also felt guilty for focusing on her own feelings when her friend was the one struggling, and she was trying to balance work, therapy, and worrying about her friend.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

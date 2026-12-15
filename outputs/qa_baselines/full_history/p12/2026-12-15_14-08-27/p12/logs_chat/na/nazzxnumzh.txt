@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: What timeline events led to Charlotte feeling currently isolated?
+Gold Answer: Jessica's moving away for a job amidst Charlotte's ongoing work stress contributes to her feeling isolated.
+Model Answer: Based on the memory fragments, the timeline events that led to Charlotte feeling currently isolated are:
+
+1. **Work stress and burnout (2024–2025):** Charlotte experienced a panic attack at work (Sept 2024), public criticism from her boss (Oct 2024), unofficially extended work hours, and a negative performance review (April 2025), which left her feeling overwhelmed and increasingly withdrawn.
+
+2. **Missed family event (March 2025):** She missed her cousin's wedding due to a last-minute urgent work assignment, feeling guilty and worried about "losing touch with people who matter."
+
+3. **Tendency to isolate under stress:** She acknowledged that "with everything going on I tend to isolate myself."
+
+4. **Jessica moving away (Sept 2025):** Her close friend Jessica—a key source of support during her work stress—announced she was moving away for a job, which Charlotte said "adds to the weight" and left her "worried about feeling even more isolated."
+
+The most direct trigger for her current sense of isolation was Jessica's impending move, compounded by ongoing work stress and her habit of withdrawing when overwhelmed.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

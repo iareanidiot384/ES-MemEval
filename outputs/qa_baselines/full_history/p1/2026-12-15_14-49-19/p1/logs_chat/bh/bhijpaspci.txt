@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of April 10, 2025, how has Sarah's perception of taking time off work evolved?
+Gold Answer: Initially, Sarah felt that work couldn't function without her, but she is reconsidering taking a vacation as advised by her therapist.
+Model Answer: Based on the available information, Sarah's perception of taking time off work evolved as follows:
+
+- **Earlier (January 28, 2025):** Sarah's therapist suggested she take a short vacation, but she felt it was "impossible" because she was overwhelmed with work and worried about leaving responsibilities behind. She also feared her new boss would see it as a weakness.
+- **By April 10, 2025:** After a stress-related health scare (chest pain that sent her to the ER), Sarah acknowledged she needed to reconsider taking time off. She admitted, "maybe it's something I need to reconsider," and agreed to discuss planning the vacation with her therapist—though she still struggled with the feeling that "everything might fall apart if I'm not there to manage it all."
+
+So her perception shifted from viewing time off as impossible and a sign of weakness to recognizing it as a potentially valuable investment in her health, even though she still harbored anxiety about stepping away.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

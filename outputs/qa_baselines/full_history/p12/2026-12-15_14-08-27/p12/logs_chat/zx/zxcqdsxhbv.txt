@@ -1,0 +1,32 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Has Charlotte only been working for 5 years?
+Gold Answer: False.She states she has never encountered such an issue in her 10 years of working.
+Model Answer: Based on the available information, I cannot determine how long Charlotte has been working overall. The memory fragments mention she has "10 years of working" experience (in the 2024-09-12 conversation), but there is no information confirming or denying whether she has "only been working for 5 years." The "5 years" figure in the memories refers to a different person's relationship length (the seeker in the 2024-06-10 conversation who had been with a partner for 5 years), not Charlotte's work history.
+
+Answer: unknown
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: As of May 2, 2025, how does Sarah feel about seeking support for her problems with her friend and Jack?\nGold Answer: Sarah is concerned about burdening her friend and is also worried about her relationship with Jack, but she recognizes the importance of communication and plans to talk to Jack.\nModel Answer: Based on the memory fragment from [2025-05-02], Sarah expresses concern about not wanting to burden her friend with her own problems (\"I don't want to burden them with my stuff\") and mentions hoping her performance review stress doesn't affect her relationship with Jack, noting they've had \"ups and downs.\" She also says she plans to talk to Jack that night, as \"being open seems to help us a lot.\"\n\nHowever, the fragment does not directly describe how Sarah feels about *seeking support* for her problems with her friend and Jack specifically. The supporter reassures her that \"It's okay to focus on yourself too,\" and Sarah responds with gratitude (\"Thanks\"), suggesting she is receptive to support but hesitant about burdening others.\n\nAnswer: unknown\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 375,
+          "total_tokens": 382,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvGk9RsSb17f9HPyRpZa4piQwp6kz",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a2787c-aa1c-7580-bd23-a984befe82ec-0",
+      "usage_metadata": {
+        "input_tokens": 375,
+        "output_tokens": 7,
+        "total_tokens": 382,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

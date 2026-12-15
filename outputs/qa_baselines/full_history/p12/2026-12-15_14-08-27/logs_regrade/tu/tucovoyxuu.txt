@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How does the user describe their approach towards their interests and hobbies?
+Gold Answer: The user is planning to pursue their interest in photography and is excited about reading, indicating they are looking to invest time in personal interests.
+Model Answer: Based on the available information, the user (Charlotte) describes her approach towards her interests and hobbies as inconsistent and difficult to maintain. She mentions trying a new self-care routine that has been "a mixed bag," with some days feeling great and others slipping back into old habits. She notes that staying consistent is hard given work stress, and she worries about maintaining practices like meditation long-term, especially given past experiences with burnout. She acknowledges that patience hasn't been her strength lately and that she may be "setting the bar too high," but she is trying to take things one step at a time. Earlier, she also mentioned wanting to pick up a hobby to relax and finding that drawing used to help her relax, though she hadn't done it in a while.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

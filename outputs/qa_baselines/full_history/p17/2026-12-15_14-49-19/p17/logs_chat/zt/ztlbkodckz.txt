@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of June 10, 2024, how does the user's approach to studying evolve in this conversation?
+Gold Answer: The user initially feels disorganized and overwhelmed, but by the end of the conversation, they express willingness to use checklists and planning to manage their workload.
+Model Answer: On June 10, 2024, the user initially describes feeling overwhelmed by school stress, exams, and procrastination, and says they have never used checklists or planners. Through the conversation, they come to recognize that organization is a key issue—admitting they "lose track" of what to do and that not using planners may be part of why they get overwhelmed. By the end, they express intention to try the supporter's advice (breaking study into scheduled blocks per class, using checklists, and rewarding themselves), saying they will "for sure try to use your advice." So their approach evolves from unstructured, procrastination-prone studying to a willingness to adopt a planned, goal-based, checklist-driven study routine with scheduled breaks and rewards.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

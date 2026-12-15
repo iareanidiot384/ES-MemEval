@@ -9,3 +9,4 @@ Winner: highest mean, only if the 95% paired-bootstrap interval of its gap
 to the runner-up excludes zero. Otherwise a tie.
 deepseek-flash runs with reasoning_effort "none" so temperature 0 applies.
 gpt-6.2-sol rejects temperature=0, so the judge runs at its default temperature.
+Judge noise check: grade the first seeker's baseline answers twice; if scores often differ, switch to median of 3 judge runs.

@@ -3,6 +3,7 @@ import csv
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+import sqlite3
 from tempfile import TemporaryDirectory
 from threading import Thread
 import unittest
@@ -11,7 +12,7 @@ from unittest.mock import Mock, patch
 from langchain_core.messages import AIMessage
 
 from exe.qa.regrade_qa import regrade
-from lib.qa.qa_context import Mem0Context, MemoryRequestError, MemorySetupError, ReMeContext
+from lib.qa.qa_context import CogneeContext, Mem0Context, MemoryRequestError, MemorySetupError, ReMeContext
 from lib.qa.qa_experiment import QaExperiment
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.data_provider.raw_dialog_history import RawDialogHistory
@@ -29,7 +30,7 @@ HISTORY: list[RawDialogHistory] = [
 
 
 @contextmanager
-def fake_memory_service(respond, context_at_port=Mem0Context):
+def fake_memory_service(respond, context_at_port=Mem0Context, *, api_key=None):
     requests = []
 
     class Handler(BaseHTTPRequestHandler):
@@ -39,7 +40,10 @@ def fake_memory_service(respond, context_at_port=Mem0Context):
         def do_POST(self):
             payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
             requests.append((self.path, payload))
-            status, result = respond(self.path, payload)
+            if api_key is not None and self.headers.get("X-API-Key") != api_key:
+                status, result = 401, {}
+            else:
+                status, result = respond(self.path, payload)
             body = json.dumps(result).encode()
             self.send_response(status)
             self.send_header("Content-Length", str(len(body)))
@@ -219,3 +223,58 @@ class ReMeTest(unittest.TestCase):
         with fake_memory_service(lambda *_: (200, result), lambda port: ReMeContext(port=port)) as (reme, _):
             with self.assertRaisesRegex(MemoryRequestError, "unscoped"):
                 reme.recall("p17", "Notebook?")
+
+
+COGNEE_SCOPE = "prod_cognee_u0_c17"
+COGNEE_INDEX = Path("cognee/system/databases/cognee_db")
+FAKE_COGNEE_KEY = "fake-local-key-for-offline-testing-only"
+
+
+class CogneeTest(unittest.TestCase):
+    def test_copies_authenticated_payloads_with_stable_ids_and_session_dates(self):
+        def respond(path, payload):
+            if path == "/recall":
+                return 200, {"results": [{"scope": COGNEE_SCOPE, "content": "Notebook is turquoise."}]}
+            if payload["message_id"] == 1:
+                return 503, {}
+            return 200, {"success": True}
+
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "cognee").mkdir()
+            with fake_memory_service(respond, lambda port: CogneeContext(root, FAKE_COGNEE_KEY, port),
+                                     api_key=FAKE_COGNEE_KEY) as (cognee, requests):
+                with self.assertLogs(level="WARNING") as logs:
+                    elapsed, failed = cognee.ingest("p17", HISTORY)
+                self.assertEqual(cognee.recall("p17", "Notebook?"), "Notebook is turquoise.")
+        self.assertGreater(elapsed, 0)
+        self.assertEqual(failed, 1)
+        self.assertIn("after 4 attempts: HTTP 503", logs.output[0])
+        self.assertEqual(requests, [
+            *[("/write", {"scope": COGNEE_SCOPE, "text": "Notebook is turquoise.", "message_id": 1,
+                          "timestamp": "2025-01-01T00:00:00Z"})] * 4,
+            ("/write", {"scope": COGNEE_SCOPE, "text": "Notebook label is orchid.", "message_id": 2,
+                        "timestamp": "2025-01-02T00:00:00Z"}),
+            ("/recall", {"scope": COGNEE_SCOPE, "text": "Notebook?"}),
+        ])
+
+    def test_refuses_existing_or_unverifiable_dataset_before_writing(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            db = root / COGNEE_INDEX
+            db.parent.mkdir(parents=True)
+            connection = sqlite3.connect(db)
+            try:
+                with fake_memory_service(lambda *_: (200, {"success": True}),
+                                         lambda port: CogneeContext(root, FAKE_COGNEE_KEY, port)) as (cognee, requests):
+                    with self.assertRaisesRegex(MemorySetupError, "Could not verify an empty Cognee scope"):
+                        cognee.ingest("p17", HISTORY)
+                    connection.execute("CREATE TABLE datasets (name TEXT)")
+                    connection.execute("INSERT INTO datasets VALUES (?)", (COGNEE_SCOPE,))
+                    connection.commit()
+                    with self.assertRaisesRegex(MemorySetupError, "bench_cognee_p17 .*already contains data"):
+                        cognee.ingest("p17", HISTORY)
+                    self.assertFalse(requests)
+                self.assertEqual(connection.execute("SELECT name FROM datasets").fetchall(), [(COGNEE_SCOPE,)])
+            finally:
+                connection.close()

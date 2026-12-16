@@ -166,7 +166,7 @@ never purges. The logical `bench_mem0_p17` scope maps to `prod_mem0_u0_c17` in
 the HTTP payload because the Emobot service requires that format. `--limit`
 limits questions only; ingestion still uses all of the seeker's user turns.
 
-Mem0 and ReMe add `memory_text` and `recall_latency` (seconds) to each result row.
+Mem0, ReMe and Cognee add `memory_text` and `recall_latency` (seconds) to each result row.
 `ingestion_time` (seconds, excluding the empty-scope check) and `failed_writes`
 are recorded once per seeker, on the first row. Writes that still fail after
 three retries are logged and counted. Recall errors are kept as zero-score
@@ -206,6 +206,56 @@ adapter; `bench_reme_p17` maps to `prod_reme_u0_c17`. The runner checks the loca
 workspace file before writing because ranked recall can omit stored items. Pass
 the exact folder used by the running service. Always create a fresh run folder
 for a rerun and keep the old one; the runner never calls the purge endpoint.
+
+### Cognee
+
+Use a dedicated Python 3.12 environment with Emobot's `requirements-memory-cognee.txt`
+installed. The unchanged launcher requires a dedicated mount point. On macOS,
+create a sparse disk image and mount it inside a fresh run folder. From the
+ES-MemEval root:
+
+```sh
+(
+  set +x
+  set -eu
+  umask 077
+  mkdir -p memory_store/cognee
+  run_dir="$PWD/memory_store/cognee/$(date -u +%Y-%m-%d_%H-%M-%S)"
+  mkdir "$run_dir" "$run_dir/disk"
+  hdiutil create -quiet -size 2g -type SPARSE -fs APFS -volname 'Cognee benchmark' "$run_dir/store.sparseimage"
+  hdiutil attach -quiet -nobrowse -noautoopen -mountpoint "$run_dir/disk" "$run_dir/store.sparseimage"
+  python3.12 -c 'from secrets import token_urlsafe; print(token_urlsafe(32))' >"$run_dir/local-api-key"
+  EMOBOT_COGNEE_API_KEY="$(cat "$run_dir/local-api-key")"
+  DEEPSEEK_API_KEY="$(cat secrets/deepseek_api_key.txt)"
+  EMOBOT_MEMORY_EMBEDDING_API_KEY="$(cat secrets/open_ai_api_key.txt)"
+  export EMOBOT_COGNEE_API_KEY DEEPSEEK_API_KEY EMOBOT_MEMORY_EMBEDDING_API_KEY
+  export MEMORY_ENGINE=cognee MEMORY_DISK="$run_dir/disk"
+  export PYTHONDONTWRITEBYTECODE=1 LITELLM_LOCAL_MODEL_COST_MAP=True
+  unset DB_PROVIDER DB_PATH DB_NAME GRAPH_DATABASE_PROVIDER VECTOR_DB_PROVIDER
+  app_dir="$PWD/../emobot-main/emobot"
+  printf 'Cognee run folder: %s\n' "$run_dir"
+  cd "$MEMORY_DISK"
+  exec python3.12 -m uvicorn --app-dir "$app_dir" run_graph_memory:app \
+    --host 127.0.0.1 --port 18763 --no-access-log >"$run_dir/service.log" 2>&1
+)
+```
+
+From a second terminal, use the printed run folder:
+
+```sh
+set +x
+run_dir="memory_store/cognee/REPLACE_WITH_RUN_DATE_TIME"
+EMOBOT_COGNEE_API_KEY="$(cat "$run_dir/local-api-key")" \
+  PYTHONPATH=src python3.13 -m exe.qa.run_qa cognee p17 --cognee-disk "$run_dir/disk"
+```
+
+Cognee uses the lab's `/write` and `/recall` payloads. For example,
+`bench_cognee_p17` maps to `prod_cognee_u0_c17`. The session date is sent at
+midnight UTC; each seeker turn gets a positive, sequential ID reused on retries.
+The runner checks the local SQLite dataset index in read-only mode before writing.
+Use the exact disk passed to the service. After stopping the service, detach
+with `hdiutil detach "$run_dir/disk"` and keep the disk image. Never reuse a
+populated scope for a rerun.
 
 ### Script Configuration
 

@@ -1,11 +1,14 @@
 from abc import ABC, abstractmethod
 from collections.abc import Callable, Sequence
+from contextlib import closing
+from datetime import date
 from http.client import HTTPConnection, HTTPException
 from itertools import islice
 import json
 import logging
 from pathlib import Path
 import re
+import sqlite3
 from time import perf_counter
 
 import tiktoken
@@ -42,8 +45,9 @@ class MemoryContext(ABC):
     name: str
     body: str
 
-    def __init__(self, port: int) -> None:
+    def __init__(self, port: int, *, api_key: str = "") -> None:
         self.port = port
+        self._api_key = api_key
 
     def _scope(self, seeker_id: str) -> str:
         match = re.fullmatch(r"p([0-9]+)", seeker_id)
@@ -51,10 +55,13 @@ class MemoryContext(ABC):
             raise MemorySetupError(f"Cannot map {self.name} scope for seeker {seeker_id}.")
         return f"prod_{self.backend}_u0_c{match[1]}"
 
-    def _post(self, path: str, payload: dict[str, object]) -> dict[str, object]:
-        connection = HTTPConnection("127.0.0.1", self.port, timeout=30)
+    def _post(self, path: str, payload: dict[str, object], *, timeout: int = 30) -> dict[str, object]:
+        connection = HTTPConnection("127.0.0.1", self.port, timeout=timeout)
+        headers = {"Content-Type": "application/json"}
+        if self._api_key:
+            headers["X-API-Key"] = self._api_key
         try:
-            connection.request("POST", path, json.dumps(payload), {"Content-Type": "application/json"})
+            connection.request("POST", path, json.dumps(payload), headers)
             with connection.getresponse() as response:
                 if not 200 <= response.status < 300:
                     raise MemoryRequestError(f"HTTP {response.status}")
@@ -80,7 +87,7 @@ class MemoryContext(ABC):
         ...
 
     @abstractmethod
-    def _write(self, scope: str, text: str) -> None:
+    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
         ...
 
     def _scope_has_data(self, scope: str) -> bool:
@@ -103,18 +110,18 @@ class MemoryContext(ABC):
 
         started = perf_counter()
         failed = 0
-        turns = ((session["id"], turn) for session in history
+        turns = ((session, turn) for session in history
                  for turn in session["dialogue"] if turn["role"] == "seeker")
-        for session_id, turn in islice(turns, limit):
+        for message_id, (session, turn) in enumerate(islice(turns, limit), start=1):
             for attempt in range(4):
                 try:
-                    self._write(scope, turn["content"])
+                    self._write(scope, turn["content"], session["timestamp"], message_id)
                     break
                 except MemoryRequestError as error:
                     if attempt == 3:
                         failed += 1
                         logging.warning("%s write failed for %s, session %s, turn %s after 4 attempts: %s",
-                                        self.name, seeker_id, session_id, turn["idx"], error)
+                                        self.name, seeker_id, session["id"], turn["idx"], error)
         return perf_counter() - started, failed
 
     def recall(self, seeker_id: str, question: str) -> str:
@@ -140,7 +147,7 @@ class Mem0Context(MemoryContext):
         results = self._post("/search", {"query": query, "user_id": scope, "limit": 5}).get("results")
         return self._scoped_results(results, "user_id", scope)
 
-    def _write(self, scope: str, text: str) -> None:
+    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
         self._post("/memories", {"user_id": scope, "messages": [{"role": "user", "content": text}]})
 
 
@@ -175,7 +182,7 @@ class ReMeContext(MemoryContext):
             metadata.get("memory_list") if isinstance(metadata, dict) else None, "workspace_id", scope
         )
 
-    def _write(self, scope: str, text: str) -> None:
+    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
         result = self._post("/summary_personal_memory", {
             "workspace_id": scope, "trajectories": [{"messages": [{"role": "user", "content": text}], "score": 1.0}],
         })
@@ -183,9 +190,51 @@ class ReMeContext(MemoryContext):
             raise MemoryRequestError("invalid ReMe write acknowledgement")
 
 
+class CogneeContext(MemoryContext):
+    backend = "cognee"
+    name = "Cognee"
+    body = "content"
+
+    def __init__(self, disk: Path | None = None, api_key: str = "", port: int = 18763) -> None:
+        super().__init__(port, api_key=api_key)
+        self._disk = disk
+
+    def _scope_has_data(self, scope: str) -> bool:
+        if self._disk is None or len(self._api_key) < 32:
+            raise MemoryRequestError("the Cognee service's disk and local API key are required")
+        data = self._disk / "cognee"
+        database = data / "system" / "databases" / "cognee_db"
+        try:
+            if not data.is_dir():
+                raise MemoryRequestError("Cognee data directory not found under the supplied disk")
+            # Recall is ranked, so check the dataset index even if recall could be empty.
+            if not database.exists():
+                return False
+            with closing(sqlite3.connect(f"{database.resolve().as_uri()}?mode=ro", uri=True)) as connection:
+                return connection.execute("SELECT 1 FROM datasets WHERE name = ? LIMIT 1", (scope,)).fetchone() is not None
+        except (OSError, sqlite3.Error) as error:
+            raise MemoryRequestError(type(error).__name__) from None
+
+    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
+        results = self._post("/recall", {"scope": scope, "text": query}, timeout=12).get("results")
+        return self._scoped_results(results, "scope", scope)
+
+    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
+        try:
+            session_date = date.fromisoformat(timestamp).isoformat()
+        except ValueError:
+            raise MemorySetupError(f"Invalid ISO session date for {scope}.") from None
+        result = self._post("/write", {
+            "scope": scope, "text": text, "timestamp": f"{session_date}T00:00:00Z", "message_id": message_id,
+        }, timeout=180)
+        if result.get("success") is not True:
+            raise MemoryRequestError("invalid Cognee write acknowledgement")
+
+
 CONDITIONS: dict[str, HistoryContext | MemoryContext] = {
     "no_memory": no_memory,
     "full_history": full_history,
     "mem0": Mem0Context(),
     "reme": ReMeContext(),
+    "cognee": CogneeContext(),
 }

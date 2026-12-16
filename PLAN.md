@@ -10,3 +10,18 @@ to the runner-up excludes zero. Otherwise a tie.
 deepseek-flash runs with reasoning_effort "none" so temperature 0 applies.
 gpt-6.2-sol rejects temperature=0, so the judge runs at its default temperature.
 Judge: each answer is graded 3 times; the score is the median. (Noise check on p12: 6 of 106 full_history scores changed between two gradings.)
+The 2,000-token cap applies only to memory text returned by Mem0, ReMe, Cognee and Graphiti. Full history is sent uncapped.
+
+## Memory system settings (added 16 Dec, before any memory results)
+Memory systems are called directly over HTTP on local services. Each
+system stores its data in its own kept folder under memory_store/. The
+Emobot web app and database are not used.
+Scope: one per seeker per system (bench_<system>_<seeker>). All of a
+seeker's sessions go into that one scope, in order.
+Writes follow Emobot: seeker (user) messages only, one message per write.
+Emobot's crisis-tier skip is not applied.
+Timestamps follow Emobot: the session date goes to Graphiti and Cognee;
+Mem0 and ReMe get none.
+Recall follows Emobot's lab adapter: up to 5 results x 400 characters.
+The 2,000-token cap stays as a safety limit.
+Ingestion time per seeker and recall latency per question are recorded.

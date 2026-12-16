@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nBelieves their parents mean well\nTheir therapist has helped them gain perspective on their relationships\nUses what they've learned in therapy to keep things in perspective\nHas a friend or acquaintance who admitted things have been tough but didn't go into much detail\nParents showed up unannounced and it is stressing the user out\n\nQuestion: Has the user's perspective on her parents been consistently positive?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, the user \"believes their parents mean well,\" which suggests a positive framing of her parents' intentions. However, the memory also notes that her parents \"showed up unannounced and it is stressing the user out,\" indicating that her perspective is not uniformly or consistently positive\u2014there is stress and difficulty alongside the belief that her parents mean well. Her therapist has helped her \"gain perspective on her relationships\" and she \"uses what they've learned in therapy to keep things in perspective,\" which implies an ongoing effort to manage these mixed feelings rather than a consistently positive outlook.\n\nAnswer: No\u2014while she believes her parents mean well, she also experiences stress from their unannounced visit, so her perspective is not consistently positive.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 152,
+          "prompt_tokens": 324,
+          "total_tokens": 476,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 324
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "0d0b4104-d77e-42fa-a7a7-9e41784c0891",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d33-58e0-763b-8aef-f97f62940856-0",
+      "usage_metadata": {
+        "input_tokens": 324,
+        "output_tokens": 152,
+        "total_tokens": 476,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

@@ -1,0 +1,32 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Did Sarah reduce her work hours because of positive circumstances?
+Gold Answer: False. Sarah reduced her work hours due to stress and to focus more on personal projects.
+Model Answer: Based on the available information, Sarah cut back hours at work, and reducing work hours while focusing on painting has been beneficial for her mental health. However, the memories also indicate she has been experiencing issues at work and is worried about changes at work, which suggests the reduction may be connected to negative circumstances rather than positive ones. The information does not clearly confirm that she reduced her hours because of positive circumstances.
+
+Answer: unknown
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nQuestions who really values their friendship\nHas been reflecting on their social circle, especially since a confrontation\nDoes not want to lose friends\nFelt distant after confronting friends about excluding them\nIs unsure about continuing to feel left out\n\nQuestion: As of July 25, 2024, how does Andrew feel about his friendships throughout the dialogue?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Andrew has been reflecting on his social circle, especially since a confrontation with his friends. He confronted them about excluding him, and afterward he felt distant. He does not want to lose his friends, but he is unsure about continuing to feel left out. Overall, he really values his friendships and is conflicted about how to move forward.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 67,
+          "prompt_tokens": 314,
+          "total_tokens": 381,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 314
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "ca17ae3a-c76a-48bd-b5ef-b512a8b2bff9",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d2a-7b8a-7243-b33c-cc78bb7add2f-0",
+      "usage_metadata": {
+        "input_tokens": 314,
+        "output_tokens": 67,
+        "total_tokens": 381,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to her mental health changed over time?
+Gold Answer: Charlotte invested in a self-care routine to improve her mental health as of July 10, 2025.
+Model Answer: Charlotte has been working through personal issues with therapy, which she finds helpful, and has been using stress management techniques—though she finds this a slow process. She has a therapist with whom she has spoken briefly about stress and career concerns, and she experiences anxiety that can be triggered by small things, though she sometimes feels things are improving.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

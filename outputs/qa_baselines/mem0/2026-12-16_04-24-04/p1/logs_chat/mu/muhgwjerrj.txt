@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Felt ready to approach a colleague because of therapy
+Their therapist has helped them gain perspective on their relationships
+Has made progress in learning to cope with everyday anxieties
+Does not want anxiety to affect work or relationship with Jack
+Has been feeling increased anxiety lately
+
+Question: As of Jenuary 25, 2025, how is the seeker’s relationship with her therapist affecting her approach to workplace anxiety?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the seeker's therapy has helped her gain perspective on her relationships and feel ready to approach a colleague, and she has made progress in learning to cope with everyday anxieties. She does not want her anxiety to affect her work or her relationship with Jack, and she has been feeling increased anxiety lately. However, the memories do not specifically describe how her relationship with her therapist is affecting her approach to workplace anxiety, so that specific connection is **unknown**.
+

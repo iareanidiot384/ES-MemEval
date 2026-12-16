@@ -1,0 +1,34 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of May 2, 2025, how does Sarah feel about seeking support for her problems with her friend and Jack?
+Gold Answer: Sarah is concerned about burdening her friend and is also worried about her relationship with Jack, but she recognizes the importance of communication and plans to talk to Jack.
+Model Answer: Based on the available information, Sarah is experiencing tensions with Jack and their relationship is still a bit rocky—both need space but also want to be there for each other. She is concerned that something might affect her relationship with Jack and does not want anxiety to affect her work or relationship with Jack. She plans to talk to Jack again when both are feeling calmer.
+
+However, the memories do not specifically address how Sarah feels about *seeking support* for her problems with her friend and Jack. Therefore, that specific aspect cannot be answered.
+
+Answer: unknown
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

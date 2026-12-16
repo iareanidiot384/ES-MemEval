@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: What sequence of events led Sarah to feel overwhelmed about her relationship with Jack?
+Gold Answer: Sarah is dealing with emotional challenges from a breakup, workplace harassment, and starting therapy which have brought up intense feelings, followed by beginning a relationship with Jack.
+Model Answer: Based on the available information, I can piece together a likely sequence, though some details are inferred rather than explicitly stated:
+
+1. Sarah has a relationship with Jack that has had ups and downs.
+2. She is experiencing tensions with Jack and having difficulties with Jack at work, which is affecting her a lot.
+3. She had a recent argument with Jack about their future.
+4. After that argument, she had an anxiety attack.
+5. She is now concerned that something might affect the relationship with Jack.
+
+So the sequence appears to be: ongoing ups and downs and work-related difficulties with Jack → an argument about their future → an anxiety attack → feeling overwhelmed and concerned about the relationship.
+
+Note: The memory fragments do not explicitly state that these events occurred in this exact order or that they directly caused her to feel "overwhelmed," so this sequence is a reasonable reconstruction rather than a confirmed account.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 0
+

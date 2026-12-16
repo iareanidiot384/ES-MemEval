@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Other friends share the same concern about this friend
+Has a friend whose behavior is damaging his reputation
+Finds someone's behavior frustrating because they won't listen to reason and only their own opinion matters
+Worries a lot about a friend
+Has a friend whose well-being they are concerned about
+
+Question: Is the seeker only frustrated with their friend's online behavior?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the seeker's frustration is not limited to their friend's online behavior. The memories indicate the seeker finds a friend's behavior frustrating because that friend won't listen to reason and only their own opinion matters, and they also worry about a friend's well-being and are concerned about a friend whose behavior is damaging his reputation. So the frustration extends beyond online behavior to broader concerns about the friend's behavior and well-being.
+
+Answer: No, the seeker is not only frustrated with their friend's online behavior—they are also concerned about the friend's well-being and reputation, and frustrated that the friend won't listen to reason.
+

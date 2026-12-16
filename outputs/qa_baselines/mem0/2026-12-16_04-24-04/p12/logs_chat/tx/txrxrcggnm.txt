@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Considering leaning on Sam for support more
+Has experienced a panic attack at work
+Experienced a stressful episode with a racing heart and difficulty breathing
+Has a therapist and has spoken briefly about stress and career concerns
+Plans to continue working through personal issues with therapy
+
+Question: What event triggered Charlotte to seek support?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine what specific event triggered Charlotte to seek support. The memories mention that she has experienced a panic attack at work and a stressful episode with a racing heart and difficulty breathing, and that she has a therapist and plans to continue therapy—but none of these explicitly identify a triggering event that led her to seek support.
+
+Answer: unknown
+

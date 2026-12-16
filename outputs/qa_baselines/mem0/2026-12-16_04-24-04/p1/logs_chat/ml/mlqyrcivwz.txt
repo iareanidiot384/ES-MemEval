@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Has cut back hours at work
+Reducing work hours and focusing on painting has been beneficial for their mental health
+Has been experiencing issues at work
+Worried about changes at work
+Feels that others question every decision they've made, including cutting back hours at work and their relationship status
+
+Question: Did Sarah reduce her work hours because of positive circumstances?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah cut back hours at work, and reducing work hours while focusing on painting has been beneficial for her mental health. However, the memories also indicate she has been experiencing issues at work and is worried about changes at work, which suggests the reduction may be connected to negative circumstances rather than positive ones. The information does not clearly confirm that she reduced her hours because of positive circumstances.
+
+Answer: unknown
+

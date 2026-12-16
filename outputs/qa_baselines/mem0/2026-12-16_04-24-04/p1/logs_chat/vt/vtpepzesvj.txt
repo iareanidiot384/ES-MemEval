@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Finds sharing personal experiences rewarding but nerve-wracking and makes them feel vulnerable
+Exploring where their writing might lead and self-expression
+Writing has always been a way for the user to process their thoughts and feelings
+Was anxious about how their experiences would resonate with others
+Finds writing a blog therapeutic
+
+Question: How does Sarah view the process of writing about her experiences?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Sarah views writing about her experiences as therapeutic—a way to process her thoughts and feelings—but also finds sharing personal experiences rewarding yet nerve-wracking, making her feel vulnerable and anxious about how her experiences will resonate with others.
+

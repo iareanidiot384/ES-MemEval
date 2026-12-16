@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Wants a job with better work-life balance
+Has been working through stress management techniques, but finds it a slow process
+Spending more time on work
+Constantly trying to juggle work, personal commitments, and self-care
+Attends therapy and uses it as a space to talk candidly about work stress
+
+Question: How has Charlotte's approach to managing her work-life balance evolved?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Charlotte's approach to managing her work-life balance has evolved in the following ways:
+
+- She has been working through stress management techniques, though she finds it a slow process.
+- She attends therapy and uses it as a space to talk candidly about work stress.
+- She is constantly trying to juggle work, personal commitments, and self-care.
+- She wants a job with better work-life balance, and she is spending more time on work.
+
+In short, Charlotte has moved toward actively addressing her work stress through therapy and stress management techniques, while still struggling to balance work, personal commitments, and self-care—and she continues to seek a job with better work-life balance.
+

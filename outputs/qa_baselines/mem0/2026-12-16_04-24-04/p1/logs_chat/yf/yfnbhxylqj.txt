@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Has been working on stress management
+Has made progress in learning to cope with everyday anxieties
+Wants to start with big moments like dealing with work stress or anxiety attacks to set a strong foundation
+Uses what they've learned in therapy to keep things in perspective
+Feels that stress and personal space issues built up over time and became too much
+
+Question: How has Sarah's method of coping with stress evolved from the beginning of the timeline to the end?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: unknown. The provided memories describe Sarah's stress management efforts in general terms—working on stress management, making progress coping with everyday anxieties, wanting to start with big moments like work stress or anxiety attacks, using therapy lessons to keep things in perspective, and feeling that stress and personal space issues built up over time—but they do not establish a chronological timeline showing how her coping method evolved from beginning to end.
+

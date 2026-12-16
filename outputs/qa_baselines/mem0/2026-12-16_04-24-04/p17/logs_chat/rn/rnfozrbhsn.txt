@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Relationship with Jenny is tense
+Had another intense talk with Jenny about their future and feels conflicted about it
+Had a disagreement with Jenny a few weeks ago
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Argued with Jenny last week about career priorities
+
+Question: As of January 5, 2025, how has Andrew’s attitude towards addressing communication with Jenny evolved?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available memories, Andrew's attitude toward addressing communication with Jenny has evolved from having disagreements and arguments (a disagreement a few weeks ago, an argument last week about career priorities) to engaging in direct, intense conversations about their future—though he remains conflicted about it. He has also committed to keeping the assistant updated on how things progress with Jenny and their research focus. Overall, he has moved toward more open engagement with the tension rather than avoiding it, while still feeling conflicted.
+
+Answer: Andrew has shifted toward directly addressing the tension with Jenny—having an intense talk about their future (feeling conflicted) and committing to keep the assistant updated—though the relationship remains tense following earlier disagreements and an argument about career priorities.
+

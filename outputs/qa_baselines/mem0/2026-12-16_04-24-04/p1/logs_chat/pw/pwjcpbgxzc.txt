@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Wants to take things slow and is unsure how much time they can commit due to other ongoing things
+Lost interest in getting into a relationship for the purpose of sleeping with someone
+Feeling excited about being with someone they connect with, but worried about how things might change at work
+Feels that others question every decision they've made, including cutting back hours at work and their relationship status
+Was in a relationship that lasted over nine and a half years, almost ten
+
+Question: As of June 30, 2024, does the user have an interest in starting a new relationship?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the user has **lost interest in getting into a relationship for the purpose of sleeping with someone**, but they are **excited about being with someone they connect with**—though they want to take things slow and are unsure about their time commitment. They also feel others question their decisions, including their relationship status.
+
+So, as of the available information, the user does appear to have some interest in a new relationship (specifically one built on a genuine connection), but with reservations about pace and commitment. However, the exact date of June 30, 2024 is not explicitly tied to these statements, so a definitive answer for that specific date is **unknown**.
+

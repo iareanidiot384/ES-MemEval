@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: Was Sarah's relationship with Jack steady and without issues?
+Gold Answer: No, Sarah mentioned building stress due to work and personal space issues which ultimately led to taking a break.
+Model Answer: No, Sarah's relationship with Jack was not steady and without issues. The memories indicate that their relationship has had ups and downs, they are experiencing tensions, and it is described as "still a bit rocky." Both need space but also want to be there for each other, and Sarah is concerned that something might affect the relationship. She is working on giving each other space with Jack, which she finds challenging.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

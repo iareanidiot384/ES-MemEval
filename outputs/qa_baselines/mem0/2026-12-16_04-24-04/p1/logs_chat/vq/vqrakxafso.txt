@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Parents showed up unannounced and it is stressing the user out
+Feels that stress and personal space issues built up over time and became too much
+Has different needs for personal space than their partner, which can add to their stress
+Feels stressed when others' well-meaning actions add to their stress
+Experiencing anxiety, especially after recent arguments
+
+Question: What ongoing issues are compounding Sarah's stress related to her parents' visit?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah's stress related to her parents' visit is compounded by several ongoing issues: stress and personal space issues that have built up over time and become too much, differing needs for personal space between her and her partner, and anxiety—especially following recent arguments. Additionally, she feels stressed when others' well-meaning actions add to her stress.
+

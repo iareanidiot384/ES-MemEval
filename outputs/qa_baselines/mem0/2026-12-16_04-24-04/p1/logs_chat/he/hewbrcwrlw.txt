@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Their therapist has helped them gain perspective on their relationships
+Wonders what has changed recently to make his close friend act differently
+Feels the relationship has been tense since the argument
+Believes being open helps their relationship
+Trying to be more open about their feelings
+
+Question: How has the user's perception towards relationships changed during the dialogue?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the user's perception towards relationships has shifted toward greater openness—they believe that being open helps their relationship and are trying to be more open about their feelings. Their therapist has also helped them gain perspective on their relationships. However, the memories do not clearly establish a before-and-after change, so the extent of the change during the dialogue is uncertain.
+

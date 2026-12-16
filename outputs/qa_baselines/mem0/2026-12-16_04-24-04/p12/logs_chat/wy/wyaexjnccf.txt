@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's attitude toward her self-care routine evolved?
+Gold Answer: Charlotte is hopeful about her new self-care routine but also concerned about maintaining it in the long term due to past experiences with burnout.
+Model Answer: Charlotte has started a new self-care routine and is trying to focus more on self-care, though she finds it hard to find time. She has been keeping up with therapy and finds it helpful, and she wants to create a small daily routine to help ground herself—aiming to make it a consistent routine rather than only turning to it when things get really bad.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nHas a therapist and has spoken briefly about stress and career concerns\nReconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work\nMissed a family event because of work and is questioning whether the job is worth it\nAttends therapy and uses it as a space to talk candidly about work stress\nIs trying to stay positive and focus on the great opportunity she has, but feels upset inside\n\nQuestion: How has Charlotte's perspective on her job evolved according to the conversation?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "According to the conversation, Charlotte's perspective on her job has evolved in the following ways:\n\n- She has been reconnecting with someone, which reminded her of how much she's changed and how her priorities have shifted, especially regarding work.\n- She missed a family event because of work and is now questioning whether the job is worth it.\n- She is trying to stay positive and focus on the great opportunity she has, but feels upset inside.\n- She attends therapy and uses it as a space to talk candidly about work stress and career concerns.\n\nOverall, her view has shifted from seeing the job as a great opportunity to questioning its worth, while grappling with internal conflict and work-related stress.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 138,
+          "prompt_tokens": 349,
+          "total_tokens": 487,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 221
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "09772af6-8837-400e-b757-d9529eb31932",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d3d-0502-76ee-a58b-a24b218330f0-0",
+      "usage_metadata": {
+        "input_tokens": 349,
+        "output_tokens": 138,
+        "total_tokens": 487,
+        "input_token_details": {
+          "cache_read": 128
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

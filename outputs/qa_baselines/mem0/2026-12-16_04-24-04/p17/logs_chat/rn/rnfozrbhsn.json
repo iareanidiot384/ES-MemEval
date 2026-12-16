@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nRelationship with Jenny is tense\nHad another intense talk with Jenny about their future and feels conflicted about it\nHad a disagreement with Jenny a few weeks ago\nPlans to keep the assistant updated on how things go with Jenny and their research focus\nArgued with Jenny last week about career priorities\n\nQuestion: As of January 5, 2025, how has Andrew\u2019s attitude towards addressing communication with Jenny evolved?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available memories, Andrew's attitude toward addressing communication with Jenny has evolved from having disagreements and arguments (a disagreement a few weeks ago, an argument last week about career priorities) to engaging in direct, intense conversations about their future\u2014though he remains conflicted about it. He has also committed to keeping the assistant updated on how things progress with Jenny and their research focus. Overall, he has moved toward more open engagement with the tension rather than avoiding it, while still feeling conflicted.\n\nAnswer: Andrew has shifted toward directly addressing the tension with Jenny\u2014having an intense talk about their future (feeling conflicted) and committing to keep the assistant updated\u2014though the relationship remains tense following earlier disagreements and an argument about career priorities.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 148,
+          "prompt_tokens": 330,
+          "total_tokens": 478,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 202
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "d2dc885a-a7b0-4471-830a-c2a7e9db4d6e",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d2c-aa5b-74f3-a9cb-065edb1bc4a7-0",
+      "usage_metadata": {
+        "input_tokens": 330,
+        "output_tokens": 148,
+        "total_tokens": 478,
+        "input_token_details": {
+          "cache_read": 128
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Questions who really values their friendship
+Has been reflecting on their social circle, especially since a confrontation
+Does not want to lose friends
+Felt distant after confronting friends about excluding them
+Is unsure about continuing to feel left out
+
+Question: As of July 25, 2024, how does Andrew feel about his friendships throughout the dialogue?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Andrew has been reflecting on his social circle, especially since a confrontation with his friends. He confronted them about excluding him, and afterward he felt distant. He does not want to lose his friends, but he is unsure about continuing to feel left out. Overall, he really values his friendships and is conflicted about how to move forward.
+

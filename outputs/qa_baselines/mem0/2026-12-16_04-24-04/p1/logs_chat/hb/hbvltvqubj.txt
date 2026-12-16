@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Is working on giving each other space with Jack, which is challenging
+Having difficulties with Jack at work, which is affecting them a lot
+Having an argument about work boundaries with someone close, and struggling to separate personal life from work, which is creating tension
+Relationship with Jack is still a bit rocky; both need space but also want to be there for each other
+Experiencing tensions with Jack
+
+Question: Are Sarah and Jack successfully managing their work-life boundaries? True or False?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+False. The memories indicate Sarah and Jack are struggling with work-life boundaries—there are difficulties with Jack at work affecting them, an argument about work boundaries with someone close, tension separating personal life from work, and their relationship is described as "still a bit rocky." They are working on giving each other space, but it is described as challenging, so they are not successfully managing their boundaries.
+

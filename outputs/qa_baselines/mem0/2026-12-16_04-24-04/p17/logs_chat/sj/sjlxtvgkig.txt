@@ -1,0 +1,32 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of August 5, 2024, does Andrew feel supported by a social network?
+Gold Answer: No. Andrew mentioned having a spouse but does not discuss these issues with them, leading to feelings of managing it privately.
+Model Answer: Based on the available information, it is unclear whether Andrew feels supported by a social network. The memory fragments indicate he has been networking, wants to find aligned communities, has been reflecting on his social circle (especially after a confrontation), is unsure about continuing to feel left out, and socializes online via gaming but finds it less satisfying than in-person connection. These details suggest mixed feelings about his social connections, but they do not directly answer whether he feels supported.
+
+Answer: unknown
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 0
+

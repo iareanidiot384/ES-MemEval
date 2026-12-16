@@ -1,0 +1,344 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency
+p17,timeline:1,mem0,information extraction,Andrew had a major disagreement with Jenny over career priorities.,1,no,0.4989402089995565,342,11,,1,1,1,"Argued with Jenny last week about career priorities
+Discussed family plans and careers with someone, feels they are on different pages and it's been hard to find common ground
+Still on different pages with partner regarding career and family plans
+Worried about making the wrong choice and derailing their entire career path
+Has different goals from their partner, who is focused on her career, and they are not aligned",211.38851941699977,0,0.36963270799606107
+p17,timeline:2,mem0,temporal reasoning,unknown,0,yes,0.4293960840004729,318,1,,0,0,0,"The user was discussing final exam stress
+Going through a lot of stress with school
+Wants ways to alleviate stress while studying
+Has been swamped with studies and stress, and hasn't been paying much attention to self
+Bounces between classes and feels stressed because there is so much to do",,,0.7380130829988047
+p17,timeline:3,mem0,conflict detection,"No, Andrew felt unsupported by professors who didn't seem to care about their successes. He also experienced a contrast between college and high school/home, where his parents had encouraged and supported him wholeheartedly.",2,no,0.5195589170034509,320,44,,2,2,2,"Feels unsupported by professors who don't seem to care about their successes
+Feels a contrast between college and high school/home, where parents encouraged and supported them wholeheartedly
+Received feedback from their advisor that contributed to self-doubt
+Found their advisor's feedback disheartening
+Has an advisor who gave feedback",,,0.3582537080073962
+p17,timeline:4,mem0,abstention,unknown,2,yes,0.6564586669992423,310,1,,2,2,2,"Has an advisor who gave feedback
+Found their advisor's feedback disheartening
+Received feedback from their advisor that contributed to self-doubt
+Experienced discouragement from thesis advisor
+Plans to keep the assistant updated on how things go with Jenny and their research focus",,,0.30777475000650156
+p17,timeline:5,mem0,user modeling,"Andrew's relationship with his spouse has been under strain, particularly regarding future plans. They remain on different pages about career and family plans, and while he loves her, he finds the constant tension exhausting and is unsure how much more they can take. He is also considering sharing more with his spouse.",2,no,0.883152374997735,315,61,,2,2,2,"Has a spouse
+Is considering sharing more with their spouse
+Has been under strain with their partner, especially about future plans
+Still on different pages with partner regarding career and family plans
+Loves her but finds the constant tension exhausting and is unsure how much more they can take",,,0.31431091600097716
+p17,esc85:1,mem0,information extraction,"As of June 10, 2024, the user's school-related stress is being caused by final exams, a heavy workload with too much to do while bouncing between classes, and added pressure that is worsening their anxiety.",1,no,0.45809174999885727,316,47,,1,1,1,"The user was discussing final exam stress
+Going through a lot of stress with school
+Wants ways to alleviate stress while studying
+Bounces between classes and feels stressed because there is so much to do
+The added pressure is worsening their anxiety",,,0.3586600419948809
+p17,esc85:2,mem0,temporal reasoning,unknown.,0,yes,0.3682932499941671,349,4,,0,0,0,"Things have been tense between the user and someone since a conversation about their future plans
+Has been under strain with their partner, especially about future plans
+Has been feeling tense about family plans after a recent conversation
+Still on different pages with partner regarding career and family plans
+Discussed family plans and careers with someone, feels they are on different pages and it's been hard to find common ground",,,0.3372000829986064
+p17,esc85:3,mem0,user modeling,"unknown. The provided memories describe the user's stress, study habits, and tension with someone over future plans, but they do not contain any information about how the user's approach to studying evolves in the conversation as of June 10, 2024.",0,no,0.5019870420073858,323,53,,0,0,0,"The user was discussing final exam stress
+Things have been tense between the user and someone since a conversation about their future plans
+Studies non-stop and has testing all the time
+Is trying to balance studies and future plans
+Wants ways to alleviate stress while studying",,,0.3471281249949243
+p17,esc215:1,mem0,information extraction,"As of June 25, 2024, Andrew is experiencing stress from school and final exams, which is worsening his anxiety, along with worries about future career and concerns about adding more stress to a relationship.",1,no,0.5390100000076927,310,44,,1,1,1,"Worries about adding more stress to their relationship
+The user was discussing final exam stress
+The added pressure is worsening their anxiety
+Going through a lot of stress with school
+Has been feeling really anxious lately about future career",,,0.304310583989718
+p17,esc215:2,mem0,temporal reasoning,"unknown. The available memories mention general tension with a partner about future plans and stress about family plans, but nothing identifies Andrew or a specific approaching stressful situation as of June 25, 2024.",0,no,0.5041197090031346,333,42,,0,0,0,"Things have been tense between the user and someone since a conversation about their future plans
+Has been under strain with their partner, especially about future plans
+Worries about adding more stress to their relationship
+The user was discussing final exam stress
+Has been feeling tense about family plans after a recent conversation",,,0.3308145409973804
+p17,esc215:3,mem0,conflict detection,"unknown. The provided memories describe the user's stress about final exams, relationship strain, family plans, and research focus, but they do not mention Andrew or indicate whether his focus of stress shifted throughout the conversation.",0,no,0.4682672920025652,326,44,,0,0,0,"The user was discussing final exam stress
+Worries about adding more stress to their relationship
+Has been under strain with their partner, especially about future plans
+Has been feeling tense about family plans after a recent conversation
+Is considering changing their research focus because they feel stuck and uninterested",,,0.3244297920027748
+p17,esc215:4,mem0,abstention,unknown,2,yes,0.29672529200615827,326,1,,2,2,2,"Has a lot of exams right now
+The user was discussing final exam stress
+Feels unprepared for big exams that are worth a lot, despite having decent grades
+Is questioning whether they are ready to take on something
+Has been feeling really anxious lately about future career",,,0.31971545799751766
+p17,esc215:5,mem0,user modeling,"Andrew perceives his schoolwork as stressful — he bounces between classes and feels overwhelmed because there is so much to do, has a lot of exams right now, and feels unprepared for big, high-stakes exams despite having decent grades. He is also trying to balance his studies with future plans.",1,no,0.5166844589984976,323,59,,1,1,1,"Bounces between classes and feels stressed because there is so much to do
+Has a lot of exams right now
+Is trying to balance studies and future plans
+Feels unprepared for big exams that are worth a lot, despite having decent grades
+Going through a lot of stress with school",,,0.33579708299657796
+p17,esc67:1,mem0,information extraction,"Andrew is experiencing a lot of stress with school due to numerous assignments and exams. He feels unprepared for big exams that are worth a lot, despite having decent grades, and is bouncing between classes feeling stressed because there is so much to do.",1,no,0.4235004999936791,316,48,,1,1,1,"Has a lot of exams right now
+Going through a lot of stress with school
+The user was discussing final exam stress
+Bounces between classes and feels stressed because there is so much to do
+Feels unprepared for big exams that are worth a lot, despite having decent grades",,,0.3257285829895409
+p17,esc67:2,mem0,temporal reasoning,unknown.,0,yes,0.2993110419920413,308,4,,0,0,0,"Argued with Jenny last week about career priorities
+Has been feeling really anxious lately about future career
+Has been feeling tense about family plans after a recent conversation
+Has an advisor who gave feedback
+Has been feeling overwhelmed and weighed down by this decision",,,0.6133777500072028
+p17,esc67:3,mem0,conflict detection,"unknown. The available memories describe someone who values friendship, does not want to lose friends, feels unsure about being left out, and has not been hanging out with friends much lately, but they do not state whether Andrew believes he is important to his friends.",0,no,0.51537554099923,318,53,,0,0,0,"Questions who really values their friendship
+Does not want to lose friends
+Is unsure about continuing to feel left out
+Had to figure out what was important in life after the loss of high school friends
+Has not been hanging out with friends a lot lately",,,0.3520006249891594
+p17,esc67:4,mem0,abstention,unknown,2,yes,0.4636232079938054,306,1,,2,2,2,"Does not want to lose friends
+Questions who really values their friendship
+Angry with friends for not inviting them
+Has not been hanging out with friends a lot lately
+Had to figure out what was important in life after the loss of high school friends",,,0.32448150000709575
+p17,esc67:5,mem0,user modeling,"Andrew confronted his friends about feeling left out, but they didn't react well, leaving him feeling distant. He has since been reflecting on his social circle, questioning who truly values his friendship, and remains unsure about continuing to feel left out.",1,no,0.5077826250053477,328,48,,1,1,1,"Felt distant after confronting friends about excluding them
+Has been reflecting on their social circle, especially since a confrontation
+Is unsure about continuing to feel left out
+Confronted friends about feeling left out, but they didn't react well
+Questions who really values their friendship",,,0.3584535839909222
+p17,esc629:1,mem0,temporal reasoning,unknown.,0,yes,0.3575737500068499,326,4,,0,0,0,"Has been feeling really anxious lately about future career
+Has been feeling tense about family plans after a recent conversation
+Feels isolated through their current situation
+Has been feeling overwhelmed and weighed down by this decision
+Feels lost and doubts being cut out for current situation, which makes them question their decisions",,,0.33850866700231563
+p17,esc629:2,mem0,conflict detection,"No, as of July 15, 2024, Andrew feels unsupported by his professors, who don't seem to care about their successes, and he feels disgusted with professors who don't see them as a human with real emotions and feelings.",2,no,0.48299525000038557,331,53,,2,2,2,"Feels unsupported by professors who don't seem to care about their successes
+Has an advisor who gave feedback
+Found their advisor's feedback disheartening
+Received feedback on their thesis a while ago that left them feeling uncertain
+Feels disgusted with professors who don't see them as a human with real emotions and feelings",,,0.41714529099408537
+p17,esc629:3,mem0,abstention,unknown,2,yes,0.4420155420084484,310,1,,2,2,2,"The user was discussing final exam stress
+Going through a lot of stress with school
+Wants ways to alleviate stress while studying
+Has been feeling really anxious lately about future career
+Has been swamped with studies and stress, and hasn't been paying much attention to self",,,0.31676970899570733
+p17,esc629:4,mem0,user modeling,unknown,0,yes,0.39950612500251736,331,3,,0,0,0,"Plans to keep the assistant updated on how things go with Jenny and their research focus
+Has been reflecting on their social circle, especially since a confrontation
+Has been feeling overwhelmed and weighed down by this decision
+Has been feeling really anxious lately about future career
+Has been feeling tense about family plans after a recent conversation",,,0.3933977499982575
+p17,p17_conv_1:1,mem0,user modeling,"Yes. As of July 25, 2024, Andrew's perspective appears to have evolved throughout the conversation—he has been reflecting on his social circle, questioning who truly values his friendship, and weighing whether to put in effort to maintain certain relationships after feeling distant following a confrontation about being excluded, while still not wanting to lose friends.",1,no,0.5439808329974767,319,70,,1,1,1,"Has been reflecting on their social circle, especially since a confrontation
+Questions who really values their friendship
+Questioning whether to put in the effort to maintain certain relationships
+Felt distant after confronting friends about excluding them
+Does not want to lose friends",,,0.31975154200335965
+p17,p17_conv_1:2,mem0,conflict detection,"Based on the available information, Andrew feels unsupported by his professors, who don't seem to care about their successes. He also feels disgusted with professors who don't see them as a human with real emotions and feelings. Therefore, the answer is no, Andrew is not feeling supported by his college professors.",2,no,0.5630871659959666,320,62,,2,2,2,"Feels unsupported by professors who don't seem to care about their successes
+Found their advisor's feedback disheartening
+Received feedback from their advisor that contributed to self-doubt
+Has an advisor who gave feedback
+Feels disgusted with professors who don't see them as a human with real emotions and feelings",,,0.3077860000048531
+p17,p17_conv_1:3,mem0,abstention,unknown,2,yes,0.3274539999983972,326,1,,2,2,2,"Confronted friends about feeling left out, but they didn't react well
+Felt distant after confronting friends about excluding them
+User feels they did nothing wrong to their friends, but their friends say they have forgotten them
+Found their advisor's feedback disheartening
+Angry with friends for not inviting them",,,0.31785366700205486
+p17,p17_conv_1:4,mem0,user modeling,"Andrew has been reflecting on his social circle, especially since a confrontation with his friends. He confronted them about excluding him, and afterward he felt distant. He does not want to lose his friends, but he is unsure about continuing to feel left out. Overall, he really values his friendships and is conflicted about how to move forward.",1,no,0.6853298330097459,314,67,,1,1,1,"Questions who really values their friendship
+Has been reflecting on their social circle, especially since a confrontation
+Does not want to lose friends
+Felt distant after confronting friends about excluding them
+Is unsure about continuing to feel left out",,,0.3016097920044558
+p17,esc904:1,mem0,temporal reasoning,Andrew's feelings of mild depression during college were triggered by losing his best high school friends.,2,no,0.43746200000168756,322,18,,2,2,2,"Lost best high school friends while in college, which drove them into a mild depression
+Received feedback from their advisor that contributed to self-doubt
+Found their advisor's feedback disheartening
+Had to figure out what was important in life after the loss of high school friends
+Experienced discouragement from thesis advisor",,,0.4566741249873303
+p17,esc904:2,mem0,conflict detection,"Based on the available information, it is unclear whether Andrew feels supported by a social network. The memory fragments indicate he has been networking, wants to find aligned communities, has been reflecting on his social circle (especially after a confrontation), is unsure about continuing to feel left out, and socializes online via gaming but finds it less satisfying than in-person connection. These details suggest mixed feelings about his social connections, but they do not directly answer whether he feels supported.
+
+Answer: unknown",1,no,0.7206567079992965,330,95,,1,1,0,"Has been networking as they go
+Wants to reach out more and find communities that align with what they are looking for
+Has been reflecting on their social circle, especially since a confrontation
+Is unsure about continuing to feel left out
+Socializes by gaming online, but finds it not the same as in-person connection",,,0.415289083000971
+p17,esc904:3,mem0,abstention,Andrew is considering entering the engineering field after college.,0,no,0.32023383300111163,309,10,,0,0,0,"Has been feeling really anxious lately about future career
+Worried about making the wrong choice and derailing their entire career path
+Argued with Jenny last week about career priorities
+Interested in entering the engineering field
+Is trying to balance studies and future plans",,,0.3771569590026047
+p17,esc904:4,mem0,user modeling,"Based on the available information, I cannot determine how Andrew's approach to handling his emotions has changed throughout the interactions. The memory fragments describe Andrew's current emotional states (wanting to be more open, feeling tense, overwhelmed, anxious) but do not provide a chronological account of changes in his emotional handling approach over time.
+
+Answer: unknown",1,no,0.6135512920009205,341,67,,1,1,1,"Wants to be more open with people who have been supportive, though finds it scary to share when things are tense
+Has been reflecting on their social circle, especially since a confrontation
+Has been feeling tense about family plans after a recent conversation
+Has been feeling overwhelmed and weighed down by this decision
+Has been feeling really anxious lately about future career",,,0.5270793340023374
+p17,p17_conv_2:1,mem0,information extraction,"unknown. The available memories only describe Andrew's relationship with Jenny as tense and conflicted, with an intense talk about their future, but they do not identify a specific main reason for his frustration.",0,no,0.47004312500939704,322,41,,0,0,0,"Relationship with Jenny is tense
+Doesn't know how to bridge the gap between them and Jenny
+Had another intense talk with Jenny about their future and feels conflicted about it
+Has a lot going on with Jenny
+Loves Jenny a lot",,,0.3007367499958491
+p17,p17_conv_2:2,mem0,temporal reasoning,unknown.,0,yes,0.38874249999935273,319,4,,0,0,0,"The user was discussing final exam stress
+The added pressure is worsening their anxiety
+Has been feeling really anxious lately about future career
+Worried about the implications of the change, especially how much time it would take to adjust
+Worries about adding more stress to their relationship",,,0.5427928749995772
+p17,p17_conv_2:3,mem0,abstention,unknown,2,yes,0.34579879099328537,300,1,,2,2,2,"Argued with Jenny last week about career priorities
+Loves Jenny a lot
+Has a lot going on with Jenny
+Had another intense talk with Jenny about their future and feels conflicted about it
+Relationship with Jenny is tense",,,0.34373691699875053
+p17,p17_conv_2:4,mem0,user modeling,"Based on the available information, there isn't a clear, consistent challenge for Andrew that can be directly attributed to him from these memory fragments. The memories describe strain with a partner about future plans, tension with someone after a conversation about future plans, worry about adjustment time, and reflection on a social circle after a confrontation—but these are not explicitly tied to Andrew, and the fragments don't identify who ""the user"" or ""their partner"" refers to.
+
+Answer: unknown",0,no,0.8284425409947289,349,95,,0,0,0,"Plans to keep the assistant updated on how things go with Jenny and their research focus
+Has been reflecting on their social circle, especially since a confrontation
+Has been under strain with their partner, especially about future plans
+Things have been tense between the user and someone since a conversation about their future plans
+Worried about the implications of the change, especially how much time it would take to adjust",,,0.31820695800706744
+p17,p17_conv_3:1,mem0,information extraction,Andrew is having relationship issues with his partner.,1,no,0.29672104099881835,330,9,,1,1,1,"Has been under strain with their partner, especially about future plans
+Worries about adding more stress to their relationship
+Relationship with Jenny is tense
+Wants the relationship with his partner to work out and cannot imagine not being with her
+Things have been tense between the user and someone since a conversation about their future plans",,,0.32435166600043885
+p17,p17_conv_3:2,mem0,temporal reasoning,unknown,0,yes,0.3691190829995321,330,1,,0,0,0,"Has been feeling overwhelmed and weighed down by this decision
+Has been feeling really anxious lately about future career
+Feels lost and doubts being cut out for current situation, which makes them question their decisions
+Has been feeling tense about family plans after a recent conversation
+Feels isolated through their current situation",,,0.35210049999295734
+p17,p17_conv_3:3,mem0,conflict detection,"unknown. The available memories describe someone who values their friendships, feels left out, hasn't been hanging out with friends much, and doesn't want to lose friends—but they do not identify this person as Andrew or state whether Andrew is satisfied with the support he receives from his friends.",1,no,0.5938483750069281,319,59,,1,1,1,"Questions who really values their friendship
+Is unsure about continuing to feel left out
+Has not been hanging out with friends a lot lately
+Does not want to lose friends
+Feels unsupported by professors who don't seem to care about their successes",,,0.33179095799278
+p17,p17_conv_3:4,mem0,abstention,unknown.,2,yes,0.30222800000046846,312,4,,2,2,2,"Is trying to balance studies and future plans
+Wants ways to alleviate stress while studying
+The user was discussing final exam stress
+Wants to stop procrastinating
+Found their advisor's feedback disheartening",,,0.3086194999923464
+p17,p17_conv_3:5,mem0,user modeling,unknown.,0,yes,0.3628467090020422,318,4,,0,0,0,"Wants ways to alleviate stress while studying
+Has been swamped with studies and stress, and hasn't been paying much attention to self
+The user was discussing final exam stress
+Has been feeling really anxious lately about future career
+Has been feeling overwhelmed and weighed down by this decision",,,0.30217479199927766
+p17,p17_conv_4:1,mem0,information extraction,"As of October 28, 2024, Andrew's relationship with Jenny is tense, and he feels conflicted after another intense talk about their future. He doesn't know how to bridge the gap between them, and they had a disagreement a few weeks ago.",1,no,0.5282624999963446,321,55,,1,1,1,"Relationship with Jenny is tense
+Has a lot going on with Jenny
+Had another intense talk with Jenny about their future and feels conflicted about it
+Doesn't know how to bridge the gap between them and Jenny
+Had a disagreement with Jenny a few weeks ago",,,0.36105945899907965
+p17,p17_conv_4:2,mem0,temporal reasoning,"Andrew's feeling of conflict regarding his relationship with Jenny has been contributed to by an intense talk with Jenny about their future, a disagreement with Jenny a few weeks ago, and an argument with Jenny last week about career priorities.",1,no,0.4750044579996029,323,46,,1,1,1,"Had another intense talk with Jenny about their future and feels conflicted about it
+Relationship with Jenny is tense
+Had a disagreement with Jenny a few weeks ago
+Argued with Jenny last week about career priorities
+Has a lot going on with Jenny",,,0.37776279100216925
+p17,p17_conv_4:3,mem0,conflict detection,unknown,0,yes,0.834330833007698,310,1,,0,0,0,"Considering talking to Jenny about counseling to test the waters
+Relationship with Jenny is tense
+Had another intense talk with Jenny about their future and feels conflicted about it
+Argued with Jenny last week about career priorities
+Has a lot going on with Jenny",,,0.3537897499918472
+p17,p17_conv_4:4,mem0,abstention,unknown,2,yes,0.30243220800184645,311,1,,2,2,2,"Considering talking to Jenny about counseling to test the waters
+Had another intense talk with Jenny about their future and feels conflicted about it
+Relationship with Jenny is tense
+Argued with Jenny last week about career priorities
+Has a lot going on with Jenny",,,0.33255341699987184
+p17,p17_conv_4:5,mem0,user modeling,unknown,0,yes,0.33078041700355243,345,1,,0,0,0,"Had another intense talk with Jenny about their future and feels conflicted about it
+Has been reflecting on their social circle, especially since a confrontation
+Still on different pages with partner regarding career and family plans
+Has been under strain with their partner, especially about future plans
+Things have been tense between the user and someone since a conversation about their future plans",,,0.3125032079988159
+p17,p17_conv_5:1,mem0,information extraction,unknown.,0,yes,0.3849837919988204,314,4,,0,0,0,"Is hesitant to dive into a fresh start without considering her partner more
+Has a spouse
+Has been under strain with their partner, especially about future plans
+Wants the relationship with his partner to work out and cannot imagine not being with her
+Still on different pages with partner regarding career and family plans",,,0.33243195799877867
+p17,p17_conv_5:2,mem0,temporal reasoning,"unknown. The available memories describe someone feeling isolated and reflecting on their social circle after confronting friends about exclusion, but they do not identify Andrew or specify the event that led to the isolation.",0,no,0.45710870799666736,316,39,,0,0,0,"Feels isolated through their current situation
+Is unsure about continuing to feel left out
+Felt distant after confronting friends about excluding them
+Has been feeling overwhelmed and weighed down by this decision
+Has been reflecting on their social circle, especially since a confrontation",,,0.30199045900371857
+p17,p17_conv_5:3,mem0,user modeling,unknown,0,yes,0.44122141700063366,328,1,,0,0,0,"Is unsure about continuing to feel left out
+Feels isolated through their current situation
+Has been feeling really anxious lately about future career
+Wants to reach out more and find communities that align with what they are looking for
+Has been feeling tense about family plans after a recent conversation",,,0.30271849999553524
+p17,p17_conv_5:4,mem0,user modeling,"Andrew has been reflecting on his social circle, especially since a confrontation with friends about excluding him. He felt distant after that confrontation, has not been hanging out with friends much lately, and does not want to lose friends—suggesting he really values those friendships.",1,no,0.5374685830029193,314,53,,1,1,1,"Questions who really values their friendship
+Does not want to lose friends
+Has been reflecting on their social circle, especially since a confrontation
+Has not been hanging out with friends a lot lately
+Felt distant after confronting friends about excluding them",,,0.328657749996637
+p17,p17_conv_5:5,mem0,user modeling,"As of November 6, 2024, Andrew's two major concerns regarding his future are his career (feeling anxious about future career and the implications of a change, including how much time it would take to adjust) and his relationship with his partner (strain over future plans, still being on different pages regarding career and family plans).",1,no,0.5638502499932656,337,71,,1,1,1,"Has been feeling really anxious lately about future career
+Worried about the implications of the change, especially how much time it would take to adjust
+Has been under strain with their partner, especially about future plans
+Still on different pages with partner regarding career and family plans
+Has been feeling overwhelmed and weighed down by this decision",,,0.32015262500499375
+p17,p17_conv_5:6,mem0,conflict detection,"unknown. The memories only indicate that Andrew had a disagreement with Jenny a few weeks ago and that their relationship is tense, but there is no information confirming whether he has addressed the disagreement since then.",0,no,0.47720037499675527,320,41,,0,0,0,"Had a disagreement with Jenny a few weeks ago
+Had another intense talk with Jenny about their future and feels conflicted about it
+Relationship with Jenny is tense
+Argued with Jenny last week about career priorities
+Has a lot going on with Jenny",,,0.4209362919937121
+p17,p17_conv_6:1,mem0,information extraction,"Andrew is considering changing his research focus to alternative energy sources like renewables, which aligns with his values.",2,no,0.3623086669977056,336,22,,2,2,2,"Is considering changing their research focus because they feel stuck and uninterested
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Changed research focus, which made them doubt themselves further
+Feels stuck in a rut with their own research
+Considering exploring alternative energy sources like renewables, which aligns with their values",,,0.4494372080080211
+p17,p17_conv_6:2,mem0,temporal reasoning,"Andrew received feedback from his advisor that was disheartening and contributed to self-doubt, which influenced his consideration to change his research focus.",2,no,0.4465974579943577,323,30,,2,2,2,"Is considering changing their research focus because they feel stuck and uninterested
+Received feedback on their thesis a while ago that left them feeling uncertain
+Changed research focus, which made them doubt themselves further
+Received feedback from their advisor that contributed to self-doubt
+Found their advisor's feedback disheartening",,,0.33301379199838266
+p17,p17_conv_6:3,mem0,user modeling,"Andrew is considering changing his research focus because he feels stuck and uninterested. He has already changed his research focus once, which made him doubt himself further, and he continues to feel stuck in a rut with his own research. He also received feedback on his thesis a while ago that left him feeling uncertain.",1,no,0.5715016250032932,326,61,,1,1,1,"Is considering changing their research focus because they feel stuck and uninterested
+Changed research focus, which made them doubt themselves further
+Feels stuck in a rut with their own research
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Received feedback on their thesis a while ago that left them feeling uncertain",,,0.3143993749981746
+p17,p17_conv_6:4,mem0,conflict detection,"True. The memories indicate that Andrew's relationship with Jenny has been tense, including an intense talk about their future and a disagreement about career priorities, which supports the statement that the tension began due to differences about their future plans.",2,no,0.5479589589958778,327,45,,2,2,2,"Relationship with Jenny is tense
+Had another intense talk with Jenny about their future and feels conflicted about it
+Argued with Jenny last week about career priorities
+Had a disagreement with Jenny a few weeks ago
+Things have been tense between the user and someone since a conversation about their future plans",,,0.36084954199031927
+p17,p17_conv_6:5,mem0,abstention,unknown,2,yes,0.3693158329988364,330,1,,2,2,2,"Considering exploring alternative energy sources like renewables, which aligns with their values
+Wants to reach out more and find communities that align with what they are looking for
+Interested in entering the engineering field
+Is considering changing their research focus because they feel stuck and uninterested
+Plans to keep the assistant updated on how things go with Jenny and their research focus",,,0.34982312499778345
+p17,p17_conv_6:6,mem0,user modeling,"unknown. The provided memories describe someone feeling stuck and considering changing their research focus, but they do not identify Andrew or establish his perception of his research as of January 1, 2025.",1,no,0.5240495829930296,335,41,,1,1,1,"Is considering changing their research focus because they feel stuck and uninterested
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Feels stuck in a rut with their own research
+Changed research focus, which made them doubt themselves further
+Received feedback on their thesis a while ago that left them feeling uncertain",,,0.3382165420043748
+p17,p17_conv_7:1,mem0,information extraction,"As of January 5, 2025, Andrew has been feeling anxious about his future career, a new project collaboration offer, and family plans following a recent conversation. He is also worried about the implications of a change—particularly how much time it would take to adjust—and feels overwhelmed and weighed down by this decision.",1,no,0.538642958010314,327,67,,1,1,1,"Has been feeling really anxious lately about future career
+Feeling anxious about the new project collaboration offer
+Has been feeling tense about family plans after a recent conversation
+Worried about the implications of the change, especially how much time it would take to adjust
+Has been feeling overwhelmed and weighed down by this decision",,,0.3415419999946607
+p17,p17_conv_7:2,mem0,conflict detection,"False. The memories indicate Andrew confronted his friends about feeling left out, felt distant after the confrontation, and feels isolated—so he does not feel supported by his friends.",2,no,0.44691070800763555,323,34,,2,2,2,"Confronted friends about feeling left out, but they didn't react well
+Felt distant after confronting friends about excluding them
+Feels isolated through their current situation
+User feels they did nothing wrong to their friends, but their friends say they have forgotten them
+Is unsure about continuing to feel left out",,,0.3130678750021616
+p17,p17_conv_7:3,mem0,user modeling,"Based on the available memories, Andrew's attitude toward addressing communication with Jenny has evolved from having disagreements and arguments (a disagreement a few weeks ago, an argument last week about career priorities) to engaging in direct, intense conversations about their future—though he remains conflicted about it. He has also committed to keeping the assistant updated on how things progress with Jenny and their research focus. Overall, he has moved toward more open engagement with the tension rather than avoiding it, while still feeling conflicted.
+
+Answer: Andrew has shifted toward directly addressing the tension with Jenny—having an intense talk about their future (feeling conflicted) and committing to keep the assistant updated—though the relationship remains tense following earlier disagreements and an argument about career priorities.",1,no,0.9890870840026764,330,148,,1,1,1,"Relationship with Jenny is tense
+Had another intense talk with Jenny about their future and feels conflicted about it
+Had a disagreement with Jenny a few weeks ago
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Argued with Jenny last week about career priorities",,,0.3091637500037905
+p17,p17_conv_7:4,mem0,abstention,unknown,2,yes,0.2585943330050213,325,3,,2,2,2,"Received feedback on their thesis a while ago that left them feeling uncertain
+Has been feeling really anxious lately about future career
+Is considering changing their research focus because they feel stuck and uninterested
+Has an advisor who gave feedback
+Interested in entering the engineering field",,,0.32524320800439455
+p17,p17_conv_8:1,mem0,information extraction,Andrew received an offer to collaborate on a new project.,2,no,0.3724329170072451,314,11,,2,2,2,"Received an offer to collaborate on a new project
+Feeling anxious about the new project collaboration offer
+Has tried Glassdoor before
+Has an advisor who gave feedback
+Plans to keep the assistant updated on how things go with Jenny and their research focus",,,0.3047732499981066
+p17,p17_conv_8:2,mem0,temporal reasoning,"As of April 10, 2025, Andrew's anxiety about the new project opportunity was affected by receiving feedback on their thesis that left them feeling uncertain, and receiving feedback from their advisor that contributed to self-doubt.",1,no,0.4480795839917846,338,47,,1,1,1,"Feeling anxious about the new project collaboration offer
+Has been feeling really anxious lately about future career
+Received feedback on their thesis a while ago that left them feeling uncertain
+Plans to keep the assistant updated on how things go with Jenny and their research focus
+Received feedback from their advisor that contributed to self-doubt",,,0.38799566599482205
+p17,p17_conv_8:3,mem0,conflict detection,unknown,0,yes,0.32583400000294205,319,3,,0,0,0,"Questions who really values their friendship
+Is unsure about continuing to feel left out
+Felt distant after confronting friends about excluding them
+Confronted friends about feeling left out, but they didn't react well
+Does not want to lose friends",,,0.3110843749891501
+p17,p17_conv_8:4,mem0,conflict detection,"No, Andrew's decision to change his research focus was not stress-free. The memories indicate that changing his research focus made him doubt himself further, and he has been feeling overwhelmed and weighed down by this decision.",1,no,0.4453517079964513,327,42,,1,1,1,"Is considering changing their research focus because they feel stuck and uninterested
+Changed research focus, which made them doubt themselves further
+Has been feeling overwhelmed and weighed down by this decision
+Received feedback on their thesis a while ago that left them feeling uncertain
+Plans to keep the assistant updated on how things go with Jenny and their research focus",,,0.3050608339981409
+p17,p17_conv_8:5,mem0,abstention,unknown,2,yes,0.2941504159971373,315,3,,2,2,2,"Is trying to balance studies and future plans
+Has been feeling really anxious lately about future career
+Worried about making the wrong choice and derailing their entire career path
+Interested in entering the engineering field
+Still on different pages with partner regarding career and family plans",,,0.6414881670061732
+p17,p17_conv_8:6,mem0,user modeling,unknown,0,yes,0.25662845800979994,315,1,,0,0,0,"Wants ways to alleviate stress while studying
+Worries about adding more stress to their relationship
+The user was discussing final exam stress
+The added pressure is worsening their anxiety
+Has been feeling really anxious lately about future career",,,0.34029033400292974
+p17,p17_conv_8:7,mem0,user modeling,"unknown. The available memory fragments discuss someone reflecting on their social circle and strained friendships, but they do not identify Andrew or describe his approach to dealing with strained friendships.",0,no,0.4647346249985276,308,35,,0,0,0,"Questioning whether to put in the effort to maintain certain relationships
+Felt distant after confronting friends about excluding them
+Questions who really values their friendship
+Has been reflecting on their social circle, especially since a confrontation
+Does not want to lose friends",,,0.33256087500194553

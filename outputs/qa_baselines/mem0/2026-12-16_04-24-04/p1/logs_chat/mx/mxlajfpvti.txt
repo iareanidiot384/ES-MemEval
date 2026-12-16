@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Feeling overwhelmed by juggling work, relationship, and health
+Feels that stress and personal space issues built up over time and became too much
+Feeling overwhelmed about future plans and many changes, which spiraled into a fight
+Has been feeling increased anxiety lately
+Feeling overwhelmed and experiencing past feelings and memories
+
+Question: As of April 10, 2025, what event led Sarah to feel overwhelmed and struggle with her responsibilities?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: unknown. The provided memories describe Sarah feeling overwhelmed by juggling work, relationship, and health, stress and personal space issues building up over time, future plans and changes spiraling into a fight, increased anxiety, and past feelings/memories—but none identify a specific event as of April 10, 2025 that led her to feel overwhelmed and struggle with her responsibilities.
+

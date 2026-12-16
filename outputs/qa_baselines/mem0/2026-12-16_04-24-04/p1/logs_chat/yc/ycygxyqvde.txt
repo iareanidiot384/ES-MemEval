@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Believes their parents mean well
+Their therapist has helped them gain perspective on their relationships
+Uses what they've learned in therapy to keep things in perspective
+Has a friend or acquaintance who admitted things have been tough but didn't go into much detail
+Parents showed up unannounced and it is stressing the user out
+
+Question: Has the user's perspective on her parents been consistently positive?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the user "believes their parents mean well," which suggests a positive framing of her parents' intentions. However, the memory also notes that her parents "showed up unannounced and it is stressing the user out," indicating that her perspective is not uniformly or consistently positive—there is stress and difficulty alongside the belief that her parents mean well. Her therapist has helped her "gain perspective on her relationships" and she "uses what they've learned in therapy to keep things in perspective," which implies an ongoing effort to manage these mixed feelings rather than a consistently positive outlook.
+
+Answer: No—while she believes her parents mean well, she also experiences stress from their unannounced visit, so her perspective is not consistently positive.
+

@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has the user's perspective on social engagement changed through the dialogue?
+Gold Answer: Initially anxious about networking, Charlotte realized it doesn't have to revolve around job performance and learned to enjoy the moment.
+Model Answer: Based on the available information, the user's perspective on social engagement has shifted in the following ways:
+
+- They **prefer engaging one-on-one**, which "helps a bit," but they are now **considering reaching out to others more** — suggesting a move toward broader social engagement.
+- Through **reconnecting** with others, they were reminded of **how much they've changed and how their priorities have shifted, especially with work**, indicating a growing awareness of how their social life fits into their evolving priorities.
+
+In short, the dialogue reflects a transition from a preference for one-on-one interaction toward openness to reaching out more broadly, alongside a realization that their priorities and sense of self have changed over time.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

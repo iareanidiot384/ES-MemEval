@@ -1,0 +1,34 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of November 20, 2025, how has Sarah’s approach to managing conversations with her parents evolved?
+Gold Answer: Sarah plans to set boundaries about certain topics, or redirect conversations to lighter subjects when they become intense.
+Model Answer: Based on the available information, Sarah has been working on setting boundaries about certain topics and redirecting conversations to lighter subjects when they get too intense. Therapy has helped her learn to set boundaries and be more open about her feelings, and she has made progress in coping with everyday anxieties. She also plans to talk to her therapist about planning something.
+
+However, the memories do not provide a clear before-and-after comparison of how her approach to managing conversations with her parents has specifically evolved over time. So the precise evolution cannot be fully determined from the available information.
+
+Answer: Sarah has been learning to set boundaries about certain topics and redirect conversations to lighter subjects when they become too intense, with therapy helping her become more open about her feelings. However, the specific evolution of her approach to conversations with her parents is not fully detailed in the available information.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

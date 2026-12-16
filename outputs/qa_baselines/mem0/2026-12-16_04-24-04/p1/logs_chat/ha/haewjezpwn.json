@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: As of November 20, 2025, how has Sarah\u2019s approach to managing conversations with her parents evolved?\nGold Answer: Sarah plans to set boundaries about certain topics, or redirect conversations to lighter subjects when they become intense.\nModel Answer: Based on the available information, Sarah has been working on setting boundaries about certain topics and redirecting conversations to lighter subjects when they get too intense. Therapy has helped her learn to set boundaries and be more open about her feelings, and she has made progress in coping with everyday anxieties. She also plans to talk to her therapist about planning something.\n\nHowever, the memories do not provide a clear before-and-after comparison of how her approach to managing conversations with her parents has specifically evolved over time. So the precise evolution cannot be fully determined from the available information.\n\nAnswer: Sarah has been learning to set boundaries about certain topics and redirect conversations to lighter subjects when they become too intense, with therapy helping her become more open about her feelings. However, the specific evolution of her approach to conversations with her parents is not fully detailed in the available information.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 47,
+          "prompt_tokens": 377,
+          "total_tokens": 424,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 34,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvbMS8Z6vOVa8sJId9A9JUoA5wmKB",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d35-ff80-7171-beac-54361684533e-0",
+      "usage_metadata": {
+        "input_tokens": 377,
+        "output_tokens": 47,
+        "total_tokens": 424,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 34
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

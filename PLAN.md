@@ -16,8 +16,10 @@ The 2,000-token cap applies only to memory text returned by Mem0, ReMe, Cognee a
 Memory systems are called directly over HTTP on local services. Each
 system stores its data in its own kept folder under memory_store/. The
 Emobot web app and database are not used.
-Scope: one per seeker per system (bench_<system>_<seeker>). All of a
-seeker's sessions go into that one scope, in order.
+Scope: one per seeker per system, labelled bench_<system>_<seeker> in
+results. The ID sent to the service is prod_<system>_u0_c<seeker number>
+(e.g. prod_mem0_u0_c17), because Emobot's services only accept that
+format. All of a seeker's sessions go into that one scope, in order.
 Writes follow Emobot: seeker (user) messages only, one message per write.
 Emobot's crisis-tier skip is not applied.
 Timestamps follow Emobot: the session date goes to Graphiti and Cognee;
@@ -25,3 +27,7 @@ Mem0 and ReMe get none.
 Recall follows Emobot's lab adapter: up to 5 results x 400 characters.
 The 2,000-token cap stays as a safety limit.
 Ingestion time per seeker and recall latency per question are recorded.
+
+## Added 16 Dec, after Mem0 results
+Secondary: mean score excluding abstention questions, because no_memory
+scores 2.0 on abstention and about 0 elsewhere.

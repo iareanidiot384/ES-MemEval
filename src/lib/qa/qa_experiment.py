@@ -11,6 +11,7 @@ import uuid
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
 from openai import APIError, APIStatusError
 
+from lib.qa.qa_context import Mem0Context, Mem0RequestError
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.basic_tools.csv_file_writer import CsvFileWriter
@@ -31,7 +32,7 @@ class QaResult(NamedTuple):
     answer: str
     score: int | None
     abstained: str
-    latency: float
+    latency: float | None
     input_tokens: int | None
     output_tokens: int | None
     error: str
@@ -41,6 +42,8 @@ class QaResult(NamedTuple):
 
 
 type JudgeScores = tuple[int | None, int | None, int | None]
+
+MEM0_RESULT_FIELDS = ("memory_text", "ingestion_time", "failed_writes", "recall_latency")
 
 
 class QaSummary(NamedTuple):
@@ -120,7 +123,7 @@ class QaExperiment:
         if failed:
             print(f"Some of the tasks has failed. For more details, see {exception_file.path()}")
     
-    def _create_room(self, data: RawSeeker) -> ChatRoom:
+    def _create_room(self, data: RawSeeker, *, memory_text: str | None = None) -> ChatRoom:
         system_prompt_str: str = """## Task Description
 You are given a user question and a set of retrieved memory fragments.
 Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
@@ -137,8 +140,12 @@ Relevant Memory:
 
 ## Output Format
 Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends."""
-        context = self.__parameters.context(data["dialog_history"])
-        prompt = FixedStrategy([SystemMessage(system_prompt_str)], context or None, [])
+        if memory_text is None:
+            context = self.__parameters.context
+            if isinstance(context, Mem0Context):
+                raise ValueError("Mem0 context must be retrieved per question.")
+            memory_text = context(data["dialog_history"])
+        prompt = FixedStrategy([SystemMessage(system_prompt_str)], memory_text or None, [])
 
         def inplace_behavior(prompts: Sequence[BaseMessage], memory: str | None) -> Sequence[BaseMessage]:
             assert len(prompts) == 1
@@ -256,16 +263,44 @@ Score: 1""")],
             output_directory: Path = self.__parameters.output_directory / f"{seeker["id"]}"
             logger: ChatLogger = ChatLogger(output_directory / "logs_chat")
     
-            room = self._create_room(seeker)
+            context = self.__parameters.context
+            mem0 = context if isinstance(context, Mem0Context) else None
+            if mem0 is not None:
+                ingestion = mem0.ingest(seeker["id"], seeker["dialog_history"])
+                room = None
+            else:
+                ingestion = ()
+                room = self._create_room(seeker)
             model, judge = self._create_models(logger)
             judge_cache_key = str(uuid.uuid4())
             with CsvFileWriter(output_directory / "result.csv") as output:
-                output.write_row(QaResult._fields)
+                output.write_row(QaResult._fields + (MEM0_RESULT_FIELDS if mem0 is not None else ()))
                 for question_group in seeker["questions"]:
                     for question in question_group["questions"]:
-                        row = self._score_question(seeker["id"], question_group["id"], question, condition,
-                                                   room, model, judge, judge_cache_key)
-                        output.write_row(value if value is not None else "" for value in row)
+                        metrics = ()
+                        if mem0 is None:
+                            assert room is not None
+                            row = self._score_question(seeker["id"], question_group["id"], question, condition,
+                                                       room, model, judge, judge_cache_key)
+                        else:
+                            started = time.perf_counter()
+                            try:
+                                memory = mem0.recall(seeker["id"], question["question"])
+                            except Mem0RequestError as error:
+                                recall_latency = time.perf_counter() - started
+                                memory = ""
+                                row = QaResult(seeker["id"], f"{question_group['id']}:{question['idx']}", condition,
+                                               question["capability"], "", 0, "no", None, None, None,
+                                               f"recall_failed: {error}", None, None, None)
+                            else:
+                                recall_latency = time.perf_counter() - started
+                                row = self._score_question(
+                                    seeker["id"], question_group["id"], question, condition,
+                                    self._create_room(seeker, memory_text=memory), model, judge, judge_cache_key,
+                                )
+                            metrics = (memory, *(ingestion or ("", "")), recall_latency)
+                            ingestion = ()
+                        output.write_row(value if value is not None else "" for value in (*row, *metrics))
                 return output.path()
         except _CALL_ERRORS as exception:
             return _error_detail(exception)

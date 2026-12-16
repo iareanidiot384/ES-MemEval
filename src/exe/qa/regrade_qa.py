@@ -3,7 +3,7 @@ import csv
 from pathlib import Path
 from uuid import uuid4
 
-from lib.qa.qa_experiment import JudgeScores, QaExperiment, QaResult
+from lib.qa.qa_experiment import MEM0_RESULT_FIELDS, JudgeScores, QaExperiment, QaResult
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.chat_models.chat_model import ChatModel
 from lib.shared.data_provider.raw_data_provider import RawDataProvider
@@ -18,7 +18,8 @@ def _read_results(path: Path) -> tuple[bool, list[dict[str, str]]]:
     with path.open(newline="", encoding="utf8") as source:
         reader = csv.DictReader(source)
         legacy = reader.fieldnames == list(_LEGACY_FIELDS)
-        if not legacy and reader.fieldnames != list(QaResult._fields):
+        if not legacy and reader.fieldnames not in (list(QaResult._fields),
+                                                    list(QaResult._fields + MEM0_RESULT_FIELDS)):
             raise ValueError(f"Expected a QA result CSV: {path}")
         rows = list(reader)
     if not rows:
@@ -67,7 +68,8 @@ def regrade(path: Path, seekers: list[RawSeeker], judge: ChatModel, second_pass:
     destination = path.with_name(f"{path.stem}_median.csv")
     cache_key = str(uuid4())
     with destination.open("x", newline="", encoding="utf8") as output:
-        writer = csv.DictWriter(output, fieldnames=QaResult._fields)
+        fields = QaResult._fields + (MEM0_RESULT_FIELDS if "memory_text" in rows[0] else ())
+        writer = csv.DictWriter(output, fieldnames=fields)
         writer.writeheader()
         for row, question, previous in zip(rows, reference, prior_scores, strict=True):
             scores = previous

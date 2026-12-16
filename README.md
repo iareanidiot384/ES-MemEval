@@ -130,6 +130,48 @@ appear in the summaries. The comparison requires identical seeker/question
 pairs for the top two eligible conditions and stops if any input has
 `judge_failed` rows. Means for timing and token fields skip blank values.
 
+### Mem0
+
+Use a dedicated Python 3.12 environment with Emobot's `requirements-memory-mem0.txt`
+installed from its repository root. With that environment active, launch the
+service from the ES-MemEval root:
+
+```sh
+(
+  set +x
+  set -eu
+  umask 077
+  unset RENDER MEMORY_PRIVATE_SERVICE
+  DEEPSEEK_API_KEY="$(cat secrets/deepseek_api_key.txt)"
+  EMOBOT_MEMORY_EMBEDDING_API_KEY="$(cat secrets/open_ai_api_key.txt)"
+  export DEEPSEEK_API_KEY EMOBOT_MEMORY_EMBEDDING_API_KEY
+  export PYTHONDONTWRITEBYTECODE=1
+  mkdir -p memory_store/mem0
+  run_dir="$PWD/memory_store/mem0/$(date -u +%Y-%m-%d_%H-%M-%S)"
+  mkdir "$run_dir"
+  exec python3.12 ../emobot-main/emobot/run_memory_engine.py mem0 --data "$run_dir"
+)
+```
+
+Once the service is listening on loopback, run from a second terminal with the
+QA Python 3.13 environment:
+
+```sh
+PYTHONPATH=src python3.13 -m exe.qa.run_qa mem0 p17
+```
+
+Start the service with a **new** storage folder for a rerun, and keep old
+folders. The runner checks for existing scoped memories before ingesting and
+never purges. The logical `bench_mem0_p17` scope maps to `prod_mem0_u0_c17` in
+the HTTP payload because the Emobot service requires that format. `--limit`
+limits questions only; ingestion still uses all of the seeker's user turns.
+
+Mem0 adds `memory_text` and `recall_latency` (seconds) to each result row.
+`ingestion_time` (seconds, excluding the empty-scope check) and `failed_writes`
+are recorded once per seeker, on the first row. Writes that still fail after
+three retries are logged and counted. Recall errors are kept as zero-score
+rows without calling the answer model. Regrading preserves these fields.
+
 ### Script Configuration
 
 Besides `common_configurations.py`, to ensure that configuration can be modified independently of other scripts, there will be a `Config` class in any executable script. Its scope is limited to this script.

@@ -1,6 +1,6 @@
 import argparse
 
-from lib.qa.qa_context import CONDITIONS
+from lib.qa.qa_context import CONDITIONS, Mem0SetupError
 from lib.qa.qa_experiment import QaExperiment
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.output_path_builder import OutputPathBuilder
@@ -41,7 +41,10 @@ def main() -> None:
 
     output = OutputPathBuilder.arg0_time(config.output_directory / "qa_baselines" / args.condition, seeker["id"])
     experiment = QaExperiment(QaExperimentParameters(output, CONDITIONS[args.condition]))
-    experiment.start([seeker], config.multiprocessing_workers, condition=args.condition)
+    try:
+        experiment.start([seeker], config.multiprocessing_workers, condition=args.condition)
+    except Mem0SetupError as error:
+        parser.exit(1, f"{error}\n")
     print(output / "result.csv")
 
 

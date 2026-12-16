@@ -1,8 +1,10 @@
+from abc import ABC, abstractmethod
 from collections.abc import Callable, Sequence
 from http.client import HTTPConnection, HTTPException
 from itertools import islice
 import json
 import logging
+from pathlib import Path
 import re
 from time import perf_counter
 
@@ -27,24 +29,27 @@ def full_history(history: Sequence[RawDialogHistory]) -> str:
     )
 
 
-class Mem0RequestError(RuntimeError):
+class MemoryRequestError(RuntimeError):
     pass
 
 
-class Mem0SetupError(Exception):
+class MemorySetupError(Exception):
     pass
 
 
-class Mem0Context:
-    def __init__(self, port: int = 18761) -> None:
+class MemoryContext(ABC):
+    backend: str
+    name: str
+    body: str
+
+    def __init__(self, port: int) -> None:
         self.port = port
 
-    @staticmethod
-    def _scope(seeker_id: str) -> str:
+    def _scope(self, seeker_id: str) -> str:
         match = re.fullmatch(r"p([0-9]+)", seeker_id)
         if match is None:
-            raise Mem0SetupError(f"Cannot map Mem0 scope for seeker {seeker_id}.")
-        return f"prod_mem0_u0_c{match[1]}"
+            raise MemorySetupError(f"Cannot map {self.name} scope for seeker {seeker_id}.")
+        return f"prod_{self.backend}_u0_c{match[1]}"
 
     def _post(self, path: str, payload: dict[str, object]) -> dict[str, object]:
         connection = HTTPConnection("127.0.0.1", self.port, timeout=30)
@@ -52,36 +57,47 @@ class Mem0Context:
             connection.request("POST", path, json.dumps(payload), {"Content-Type": "application/json"})
             with connection.getresponse() as response:
                 if not 200 <= response.status < 300:
-                    raise Mem0RequestError(f"HTTP {response.status}")
+                    raise MemoryRequestError(f"HTTP {response.status}")
                 result = json.loads(response.read())
         except (OSError, HTTPException, ValueError) as error:
-            raise Mem0RequestError(type(error).__name__) from None
+            raise MemoryRequestError(type(error).__name__) from None
         finally:
             connection.close()
         if not isinstance(result, dict) or result.get("success") is False:
-            raise Mem0RequestError("invalid response")
+            raise MemoryRequestError("invalid response")
         return result
 
-    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
-        results = self._post("/search", {"query": query, "user_id": scope, "limit": 5}).get("results")
+    @staticmethod
+    def _scoped_results(results: object, owner: str, scope: str) -> list[dict[str, object]]:
         if not isinstance(results, list) or any(
-            not isinstance(item, dict) or item.get("user_id") != scope for item in results
+            not isinstance(item, dict) or item.get(owner) != scope for item in results
         ):
-            raise Mem0RequestError("invalid or unscoped search results")
+            raise MemoryRequestError("invalid or unscoped search results")
         return results
+
+    @abstractmethod
+    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
+        ...
+
+    @abstractmethod
+    def _write(self, scope: str, text: str) -> None:
+        ...
+
+    def _scope_has_data(self, scope: str) -> bool:
+        return bool(self._search(scope, f"{self.name} benchmark scope check"))
 
     def ingest(self, seeker_id: str, history: Sequence[RawDialogHistory], *,
                limit: int | None = None) -> tuple[float, int]:
         scope = self._scope(seeker_id)
         if any(not isinstance(date := session.get("timestamp"), str) or not date.strip() for session in history):
-            raise Mem0SetupError(f"Missing session date for {seeker_id}; confirm the dates before running Mem0.")
+            raise MemorySetupError(f"Missing session date for {seeker_id}; confirm the dates before running {self.name}.")
         try:
-            existing = self._search(scope, "Mem0 benchmark scope check")
-        except Mem0RequestError as error:
-            raise Mem0SetupError(f"Could not verify an empty Mem0 scope for {seeker_id}: {error}.") from None
+            existing = self._scope_has_data(scope)
+        except MemoryRequestError as error:
+            raise MemorySetupError(f"Could not verify an empty {self.name} scope for {seeker_id}: {error}.") from None
         if existing:
-            raise Mem0SetupError(
-                f"Mem0 scope bench_mem0_{seeker_id} ({scope}) already contains data. "
+            raise MemorySetupError(
+                f"{self.name} scope bench_{self.backend}_{seeker_id} ({scope}) already contains data. "
                 "Ingestion stopped; confirm a fresh run folder before retrying. Nothing was deleted."
             )
 
@@ -90,22 +106,21 @@ class Mem0Context:
         turns = ((session["id"], turn) for session in history
                  for turn in session["dialogue"] if turn["role"] == "seeker")
         for session_id, turn in islice(turns, limit):
-            payload = {"user_id": scope, "messages": [{"role": "user", "content": turn["content"]}]}
             for attempt in range(4):
                 try:
-                    self._post("/memories", payload)
+                    self._write(scope, turn["content"])
                     break
-                except Mem0RequestError as error:
+                except MemoryRequestError as error:
                     if attempt == 3:
                         failed += 1
-                        logging.warning("Mem0 write failed for %s, session %s, turn %s after 4 attempts: %s",
-                                        seeker_id, session_id, turn["idx"], error)
+                        logging.warning("%s write failed for %s, session %s, turn %s after 4 attempts: %s",
+                                        self.name, seeker_id, session_id, turn["idx"], error)
         return perf_counter() - started, failed
 
     def recall(self, seeker_id: str, question: str) -> str:
         results = self._search(self._scope(seeker_id), question)
         text = "\n".join(memory[:400] for item in results[:5]
-                         if isinstance(memory := item.get("memory"), str) and memory.strip())
+                         if isinstance(memory := item.get(self.body), str) and memory.strip())
         if len(text.encode("utf-8")) > 2000:
             encoding = tiktoken.get_encoding("o200k_base")
             while len(tokens := encoding.encode_ordinary(text)) > 2000:
@@ -113,8 +128,64 @@ class Mem0Context:
         return text
 
 
-CONDITIONS: dict[str, HistoryContext | Mem0Context] = {
+class Mem0Context(MemoryContext):
+    backend = "mem0"
+    name = "Mem0"
+    body = "memory"
+
+    def __init__(self, port: int = 18761) -> None:
+        super().__init__(port)
+
+    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
+        results = self._post("/search", {"query": query, "user_id": scope, "limit": 5}).get("results")
+        return self._scoped_results(results, "user_id", scope)
+
+    def _write(self, scope: str, text: str) -> None:
+        self._post("/memories", {"user_id": scope, "messages": [{"role": "user", "content": text}]})
+
+
+class ReMeContext(MemoryContext):
+    backend = "reme"
+    name = "ReMe"
+    body = "content"
+
+    def __init__(self, run_dir: Path | None = None, port: int = 18762) -> None:
+        super().__init__(port)
+        self._run_dir = run_dir
+
+    def _scope_has_data(self, scope: str) -> bool:
+        if self._run_dir is None:
+            raise MemoryRequestError("the ReMe service's run folder is required")
+        # ReMe's ranked recall can omit stored items. Check FlowLLM's local workspace file instead.
+        store = self._run_dir / "reme" / "text-embedding-3-small-1536" / "local_vector_store"
+        try:
+            if not store.is_dir():
+                raise MemoryRequestError("local ReMe vector store not found under the supplied run folder")
+            workspace = store / f"{scope}.jsonl"
+            return workspace.lstat().st_size != 0
+        except FileNotFoundError:
+            return False
+        except OSError as error:
+            raise MemoryRequestError(type(error).__name__) from None
+
+    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
+        result = self._post("/retrieve_personal_memory", {"query": query, "workspace_id": scope, "top_k": 5})
+        metadata = result.get("metadata")
+        return self._scoped_results(
+            metadata.get("memory_list") if isinstance(metadata, dict) else None, "workspace_id", scope
+        )
+
+    def _write(self, scope: str, text: str) -> None:
+        result = self._post("/summary_personal_memory", {
+            "workspace_id": scope, "trajectories": [{"messages": [{"role": "user", "content": text}], "score": 1.0}],
+        })
+        if result.get("success") is not True:
+            raise MemoryRequestError("invalid ReMe write acknowledgement")
+
+
+CONDITIONS: dict[str, HistoryContext | MemoryContext] = {
     "no_memory": no_memory,
     "full_history": full_history,
     "mem0": Mem0Context(),
+    "reme": ReMeContext(),
 }

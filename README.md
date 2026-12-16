@@ -105,7 +105,7 @@ PYTHONPATH=src python -m exe.qa.run_qa full_history p12 --limit 3
 
 Omit `--limit` to run all questions for the seeker. `no_memory` sends no history;
 `full_history` sends every dialogue turn before the question, without truncation.
-Register new context functions in `src/lib/qa/qa_context.py`.
+Register new context functions or memory backends in `src/lib/qa/qa_context.py`.
 
 Each condition writes `result.csv`. A question ID combines the dataset group ID and
 question index. Latency is wall-clock seconds for answer generation; token counts
@@ -166,11 +166,46 @@ never purges. The logical `bench_mem0_p17` scope maps to `prod_mem0_u0_c17` in
 the HTTP payload because the Emobot service requires that format. `--limit`
 limits questions only; ingestion still uses all of the seeker's user turns.
 
-Mem0 adds `memory_text` and `recall_latency` (seconds) to each result row.
+Mem0 and ReMe add `memory_text` and `recall_latency` (seconds) to each result row.
 `ingestion_time` (seconds, excluding the empty-scope check) and `failed_writes`
 are recorded once per seeker, on the first row. Writes that still fail after
 three retries are logged and counted. Recall errors are kept as zero-score
 rows without calling the answer model. Regrading preserves these fields.
+
+### ReMe
+
+Use a dedicated Python 3.12 environment with Emobot's `requirements-memory-reme.txt`
+installed. From the ES-MemEval root:
+
+```sh
+(
+  set +x
+  set -eu
+  umask 077
+  unset RENDER MEMORY_PRIVATE_SERVICE
+  DEEPSEEK_API_KEY="$(cat secrets/deepseek_api_key.txt)"
+  EMOBOT_MEMORY_EMBEDDING_API_KEY="$(cat secrets/open_ai_api_key.txt)"
+  export DEEPSEEK_API_KEY EMOBOT_MEMORY_EMBEDDING_API_KEY
+  export PYTHONDONTWRITEBYTECODE=1 LOGURU_DIAGNOSE=false
+  mkdir -p memory_store/reme
+  run_dir="$PWD/memory_store/reme/$(date -u +%Y-%m-%d_%H-%M-%S)"
+  mkdir "$run_dir"
+  printf 'ReMe run folder: %s\n' "$run_dir"
+  exec python3.12 ../emobot-main/emobot/run_memory_engine.py reme --data "$run_dir" >"$run_dir/service.log" 2>&1
+)
+```
+
+From a second terminal, use the printed `--data` folder:
+
+```sh
+PYTHONPATH=src python3.13 -m exe.qa.run_qa reme p17 --reme-run-dir "memory_store/reme/REPLACE_WITH_RUN_DATE_TIME"
+```
+
+ReMe runs on `127.0.0.1:18762`. Its request shapes are copied from Emobot's lab
+adapter; `bench_reme_p17` maps to `prod_reme_u0_c17`. The runner checks the local
+workspace file before writing because ranked recall can omit stored items. Pass
+the exact folder used by the running service. Always create a fresh run folder
+for a rerun and keep the old one; the runner never calls the purge endpoint.
 
 ### Script Configuration
 

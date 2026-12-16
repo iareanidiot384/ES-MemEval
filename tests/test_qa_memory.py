@@ -11,7 +11,7 @@ from unittest.mock import Mock, patch
 from langchain_core.messages import AIMessage
 
 from exe.qa.regrade_qa import regrade
-from lib.qa.qa_context import Mem0Context, Mem0SetupError
+from lib.qa.qa_context import Mem0Context, MemoryRequestError, MemorySetupError, ReMeContext
 from lib.qa.qa_experiment import QaExperiment
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.data_provider.raw_dialog_history import RawDialogHistory
@@ -29,7 +29,7 @@ HISTORY: list[RawDialogHistory] = [
 
 
 @contextmanager
-def fake_mem0(respond):
+def fake_memory_service(respond, context_at_port=Mem0Context):
     requests = []
 
     class Handler(BaseHTTPRequestHandler):
@@ -50,7 +50,7 @@ def fake_mem0(respond):
         thread = Thread(target=server.serve_forever, kwargs={"poll_interval": 0.01})
         thread.start()
         try:
-            yield Mem0Context(server.server_port), requests
+            yield context_at_port(server.server_port), requests
         finally:
             server.shutdown()
             thread.join()
@@ -67,7 +67,7 @@ class Mem0Test(unittest.TestCase):
                 return 503, {"detail": "must not be logged"}
             return 200, {"results": []}
 
-        with fake_mem0(respond) as (mem0, requests), self.assertLogs(level="WARNING") as logs:
+        with fake_memory_service(respond) as (mem0, requests), self.assertLogs(level="WARNING") as logs:
             elapsed, failed = mem0.ingest("p17", HISTORY)
         self.assertGreater(elapsed, 0)
         self.assertEqual(failed, 1)
@@ -79,23 +79,25 @@ class Mem0Test(unittest.TestCase):
              *[write_payload("Notebook is turquoise.")] * 4,
              write_payload("Notebook label is orchid.")],
         )
-        with fake_mem0(lambda *_: (200, {"results": []})) as (mem0, requests):
+        with fake_memory_service(lambda *_: (200, {"results": []})) as (mem0, requests):
             _, failed = mem0.ingest("p17", HISTORY, limit=1)
         self.assertEqual(failed, 0)
         self.assertEqual(requests[1:], [write_payload("Notebook is turquoise.")])
 
     def test_refuses_missing_dates_and_existing_memory_without_writing(self):
-        with fake_mem0(lambda *_: (200, {"results": [{"user_id": SCOPE, "memory": "Keep me"}]})) as (mem0, requests):
-            with self.assertRaisesRegex(Mem0SetupError, "Missing session date"):
+        with fake_memory_service(
+            lambda *_: (200, {"results": [{"user_id": SCOPE, "memory": "Keep me"}]})
+        ) as (mem0, requests):
+            with self.assertRaisesRegex(MemorySetupError, "Missing session date"):
                 mem0.ingest("p17", [{**HISTORY[0], "timestamp": ""}])
             self.assertFalse(requests)
-            with self.assertRaisesRegex(Mem0SetupError, "already contains data"):
+            with self.assertRaisesRegex(MemorySetupError, "already contains data"):
                 mem0.ingest("p17", HISTORY)
         self.assertEqual([path for path, _ in requests], ["/search"])
 
     def test_recall_limits_items_characters_and_tokens(self):
         hits = [{"user_id": SCOPE, "memory": ch * 401} for ch in "abcdef"]
-        with fake_mem0(lambda *_: (200, {"results": hits})) as (mem0, _):
+        with fake_memory_service(lambda *_: (200, {"results": hits})) as (mem0, _):
             # Simulate an encoding of 1 token per ASCII character, without downloading a vocabulary.
             encoding = Mock()
             encoding.encode_ordinary.side_effect = lambda text: list(text.encode())
@@ -132,7 +134,7 @@ class Mem0Test(unittest.TestCase):
         model, judge = Mock(), Mock()
         model.generate.return_value = ("log", AIMessage(content="Answer: Turquoise"))
         judge.generate.return_value = ("log", AIMessage(content="Score: 2"))
-        with TemporaryDirectory() as directory, fake_mem0(respond) as (mem0, requests):
+        with TemporaryDirectory() as directory, fake_memory_service(respond) as (mem0, requests):
             root = Path(directory)
             experiment = QaExperiment(QaExperimentParameters(root, mem0))
             with patch.object(experiment, "_create_models", return_value=(model, judge)):
@@ -159,3 +161,61 @@ class Mem0Test(unittest.TestCase):
         self.assertEqual(model.generate.call_args.args[0][-1].text(),
                          "Relevant Memory:\nNotebook is turquoise.\n\nQuestion: What color?")
         self.assertEqual(judge.generate.call_count, 3)
+
+
+REME_SCOPE = "prod_reme_u0_c17"
+REME_STORE = Path("reme/text-embedding-3-small-1536/local_vector_store")
+
+
+class ReMeTest(unittest.TestCase):
+    def test_copies_lab_payloads_retries_failed_write_and_clips_recall(self):
+        def respond(path, payload):
+            if path == "/summary_personal_memory":
+                text = payload["trajectories"][0]["messages"][0]["content"]
+                return 200, {"success": text != "Notebook is turquoise."}
+            return 200, {"success": True, "metadata": {"memory_list": [
+                {"workspace_id": REME_SCOPE, "content": ch * (395 if ch == "e" else 401)} for ch in "abcdef"
+            ]}}
+
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / REME_STORE).mkdir(parents=True)
+            with fake_memory_service(respond, lambda port: ReMeContext(root, port)) as (reme, requests):
+                with self.assertLogs(level="WARNING") as logs:
+                    elapsed, failed = reme.ingest("p17", HISTORY)
+                result = reme.recall("p17", "Notebook?")
+        self.assertGreater(elapsed, 0)
+        self.assertEqual(failed, 1)
+        self.assertIn("ReMe write failed for p17, session s1, turn 0 after 4 attempts", logs.output[0])
+
+        def write(text):
+            return "/summary_personal_memory", {
+                "workspace_id": REME_SCOPE,
+                "trajectories": [{"score": 1.0, "messages": [{"role": "user", "content": text}]}],
+            }
+
+        self.assertEqual(requests, [
+            *[write("Notebook is turquoise.")] * 4,
+            write("Notebook label is orchid."),
+            ("/retrieve_personal_memory", {"query": "Notebook?", "workspace_id": REME_SCOPE, "top_k": 5}),
+        ])
+        self.assertEqual(result.splitlines(), [*[ch * 400 for ch in "abcd"], "e" * 395])
+
+    def test_existing_workspace_stops_before_any_request_even_if_search_would_be_empty(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            workspace = root / REME_STORE / f"{REME_SCOPE}.jsonl"
+            workspace.parent.mkdir(parents=True)
+            workspace.write_text('{"content":"Keep me"}\n', encoding="utf8")
+            empty = {"success": True, "metadata": {"memory_list": []}}
+            with fake_memory_service(lambda *_: (200, empty), lambda port: ReMeContext(root, port)) as (reme, requests):
+                with self.assertRaisesRegex(MemorySetupError, "bench_reme_p17 .*already contains data"):
+                    reme.ingest("p17", HISTORY)
+                self.assertFalse(requests)
+            self.assertEqual(workspace.read_text(encoding="utf8"), '{"content":"Keep me"}\n')
+
+    def test_rejects_unscoped_recall(self):
+        result = {"success": True, "metadata": {"memory_list": [{"workspace_id": "other", "content": "Elsewhere"}]}}
+        with fake_memory_service(lambda *_: (200, result), lambda port: ReMeContext(port=port)) as (reme, _):
+            with self.assertRaisesRegex(MemoryRequestError, "unscoped"):
+                reme.recall("p17", "Notebook?")

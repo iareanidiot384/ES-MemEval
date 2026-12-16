@@ -11,7 +11,7 @@ import uuid
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
 from openai import APIError, APIStatusError
 
-from lib.qa.qa_context import Mem0Context, Mem0RequestError
+from lib.qa.qa_context import MemoryContext, MemoryRequestError
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.basic_tools.csv_file_writer import CsvFileWriter
@@ -43,7 +43,7 @@ class QaResult(NamedTuple):
 
 type JudgeScores = tuple[int | None, int | None, int | None]
 
-MEM0_RESULT_FIELDS = ("memory_text", "ingestion_time", "failed_writes", "recall_latency")
+MEMORY_RESULT_FIELDS = ("memory_text", "ingestion_time", "failed_writes", "recall_latency")
 
 
 class QaSummary(NamedTuple):
@@ -142,8 +142,8 @@ Relevant Memory:
 Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends."""
         if memory_text is None:
             context = self.__parameters.context
-            if isinstance(context, Mem0Context):
-                raise ValueError("Mem0 context must be retrieved per question.")
+            if isinstance(context, MemoryContext):
+                raise ValueError(f"{context.name} context must be retrieved per question.")
             memory_text = context(data["dialog_history"])
         prompt = FixedStrategy([SystemMessage(system_prompt_str)], memory_text or None, [])
 
@@ -264,9 +264,9 @@ Score: 1""")],
             logger: ChatLogger = ChatLogger(output_directory / "logs_chat")
     
             context = self.__parameters.context
-            mem0 = context if isinstance(context, Mem0Context) else None
-            if mem0 is not None:
-                ingestion = mem0.ingest(seeker["id"], seeker["dialog_history"])
+            backend = context if isinstance(context, MemoryContext) else None
+            if backend is not None:
+                ingestion = backend.ingest(seeker["id"], seeker["dialog_history"])
                 room = None
             else:
                 ingestion = ()
@@ -274,19 +274,19 @@ Score: 1""")],
             model, judge = self._create_models(logger)
             judge_cache_key = str(uuid.uuid4())
             with CsvFileWriter(output_directory / "result.csv") as output:
-                output.write_row(QaResult._fields + (MEM0_RESULT_FIELDS if mem0 is not None else ()))
+                output.write_row(QaResult._fields + (MEMORY_RESULT_FIELDS if backend is not None else ()))
                 for question_group in seeker["questions"]:
                     for question in question_group["questions"]:
                         metrics = ()
-                        if mem0 is None:
+                        if backend is None:
                             assert room is not None
                             row = self._score_question(seeker["id"], question_group["id"], question, condition,
                                                        room, model, judge, judge_cache_key)
                         else:
                             started = time.perf_counter()
                             try:
-                                memory = mem0.recall(seeker["id"], question["question"])
-                            except Mem0RequestError as error:
+                                memory = backend.recall(seeker["id"], question["question"])
+                            except MemoryRequestError as error:
                                 recall_latency = time.perf_counter() - started
                                 memory = ""
                                 row = QaResult(seeker["id"], f"{question_group['id']}:{question['idx']}", condition,

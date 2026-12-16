@@ -1,0 +1,42 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: Jenny and I had another intense talk... [jenny, i, another]
+__node_content_start__
+Jenny and I had another intense talk about our future, and it left me feeling pretty conflicted.
+__node_content_end__
+
+Node: jenny
+__node_content_start__
+A person with whom the speaker has had tensions, contributing to the speaker questioning readiness.
+__node_content_end__
+
+Node: Not really. My friends
+
+Question: As of January 5, 2025, how has Andrew’s attitude towards addressing communication with Jenny evolved?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot answer this question. The memory fragments only mention a single intense talk with Jenny that left the speaker feeling conflicted, and a note about Jenny being someone with whom the speaker has had tensions. There is no information about Andrew's attitude towards addressing communication with Jenny, nor any indication of how it may have evolved over time. 
+
+Answer: unknown
+

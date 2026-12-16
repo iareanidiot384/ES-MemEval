@@ -1,0 +1,42 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: I've been trying this new self-care routine... [i've, trying, new]
+__node_content_start__
+I've been trying this new self-care routine I started recently.
+__node_content_end__
+
+Node: self-care routine
+__node_content_start__
+The speaker's self-care routine, which has been slipping amid current circumstances.
+__node_content_end__
+
+Node: Yeah, and with everything going on, my... [yeah, ev
+
+Question: Does Charlotte find her new self-care routine consistently beneficial?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine whether Charlotte finds her new self-care routine consistently beneficial. The memory fragments only indicate that she started a new self-care routine and that it "has been slipping amid current circumstances," but there is no clear statement about whether she finds it consistently beneficial.
+
+Answer: unknown
+

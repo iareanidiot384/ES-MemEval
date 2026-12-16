@@ -1,0 +1,44 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: I guess I’ll need to think more... [i, guess, i’ll]
+__node_content_start__
+I guess I’ll need to think more about what I truly want from these friendships.
+__node_content_end__
+
+Node: friendships
+__node_content_start__
+The speaker's friendships, which the speaker is considering in relation to what they truly want.
+__node_content_end__
+
+Node: concept: friendship person: speaker The Spea
+
+Question: As of November 6, 2024, how is Andrew's view on friendships evolving?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I can only partially address this. The memory fragment indicates that the speaker (presumably Andrew) is reflecting: "I guess I'll need to think more about what I truly want from these friendships." This suggests he is in a phase of reconsidering and evaluating his friendships—thinking more deeply about what he wants from them.
+
+However, the memory does not contain a date confirming this reflects his view "as of November 6, 2024," nor does it provide details on how his view has been *evolving* over time. So the specific framing of the question (evolution as of that date) cannot be fully confirmed.
+
+Answer: The available memory suggests Andrew is reconsidering what he truly wants from his friendships, but there is insufficient dated information to confirm how his view was evolving specifically as of November 6, 2024.
+

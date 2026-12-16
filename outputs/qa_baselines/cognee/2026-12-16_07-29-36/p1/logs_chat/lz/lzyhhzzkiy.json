@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: How has the user's approach to managing anxiety evolved over time?\nGold Answer: The user has started painting as a form of meditation to help process emotions and manage anxiety.\nModel Answer: Based on the available information, the user mentions being \"hopeful\" and considering \"a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.\" This suggests they have been learning to cope with everyday anxieties and are now considering sharing that experience through posts.\n\nHowever, the memory fragments do not provide enough detail about how their approach has evolved over time (e.g., specific past vs. present strategies). Therefore, a complete answer cannot be determined.\n\nAnswer: unknown\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 298,
+          "total_tokens": 305,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-Eveea3mLHgOXvbhrEbPvkA0gMAH8P",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27df7-1a70-7032-be7b-39193606cd42-0",
+      "usage_metadata": {
+        "input_tokens": 298,
+        "output_tokens": 7,
+        "total_tokens": 305,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

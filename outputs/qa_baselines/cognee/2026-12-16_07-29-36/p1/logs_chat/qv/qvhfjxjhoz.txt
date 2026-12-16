@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: person: my co-worker, our boss Our boss... [my, co-worker, boss]
+__node_content_start__
+person: my co-worker, our boss
+Our boss behaved with my co-worker in a way that worries the speaker.
+__node_content_end__
+
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she s
+
+Question: Has Sarah already talked to her co-worker about the boss's behavior?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine whether Sarah has already talked to her co-worker about the boss's behavior. The memory fragments only mention that the speaker is worried about their co-worker and that the boss behaved in a concerning way toward her, but there is no mention of Sarah or any conversation between Sarah and the co-worker.
+
+Answer: unknown
+

@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nNodes:\nNode: I guess I\u2019ll need to think more... [i, guess, i\u2019ll]\n__node_content_start__\nI guess I\u2019ll need to think more about what I truly want from these friendships.\n__node_content_end__\n\nNode: friendships\n__node_content_start__\nThe speaker's friendships, which the speaker is considering in relation to what they truly want.\n__node_content_end__\n\nNode: concept: friendship person: speaker The Spea\n\nQuestion: As of July 25, 2024, how does Andrew feel about his friendships throughout the dialogue?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, the only relevant detail is that the speaker (Andrew) says he \"guess[es] I'll need to think more about what I truly want from these friendships.\" This suggests he is uncertain and reflective\u2014still figuring out what he wants from his friendships\u2014rather than expressing a clear positive or negative feeling. Beyond that, the dialogue does not specify his feelings, so a fuller answer is unknown.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 85,
+          "prompt_tokens": 365,
+          "total_tokens": 450,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 237
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "ac0f19d7-5318-44eb-b615-5d202fe217b1",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27de8-63f9-75a0-acf5-a862eac78416-0",
+      "usage_metadata": {
+        "input_tokens": 365,
+        "output_tokens": 85,
+        "total_tokens": 450,
+        "input_token_details": {
+          "cache_read": 128
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

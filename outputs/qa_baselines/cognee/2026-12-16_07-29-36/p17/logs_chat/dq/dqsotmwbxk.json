@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nNodes:\nNode: I guess I\u2019ll need to think more... [i, guess, i\u2019ll]\n__node_content_start__\nI guess I\u2019ll need to think more about what I truly want from these friendships.\n__node_content_end__\n\nNode: friendships\n__node_content_start__\nThe speaker's friendships, which the speaker is considering in relation to what they truly want.\n__node_content_end__\n\nNode: Not in depth. Things have been a... [depth, \n\nQuestion: As of July 25, 2024, has Andrew's perspective on maintaining friendships evolved throughout the conversation?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, I cannot determine whether Andrew's perspective on maintaining friendships has evolved throughout the conversation. The memory fragments only show a single statement (\"I guess I'll need to think more about what I truly want from these friendships\") and a reference to \"friendships,\" but there is no information about Andrew, the timeline of the conversation, or any earlier versus later perspectives to compare.\n\nAnswer: unknown",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 82,
+          "prompt_tokens": 369,
+          "total_tokens": 451,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 369
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "3d32bee6-54dd-463a-8c87-08bbd7a7b054",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27de8-15af-744f-a814-be741b3a8038-0",
+      "usage_metadata": {
+        "input_tokens": 369,
+        "output_tokens": 82,
+        "total_tokens": 451,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

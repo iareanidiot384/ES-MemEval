@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nNodes:\nNode: I'm hopeful that it will. I\u2019m also... [i'm, hopeful, i\u2019m]\n__node_content_start__\nI'm hopeful that it will. I\u2019m also considering doing a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.\n__node_content_end__\n\nNode: everyday anxieties\n__node_content_start__\nAnxieties the speaker has been learning to cope with and is considering addressin\n\nQuestion: How has the user's approach to managing anxiety evolved over time?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, the user mentions being \"hopeful\" and considering \"a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.\" This suggests they have been learning to cope with everyday anxieties and are now considering sharing that experience through posts.\n\nHowever, the memory fragments do not provide enough detail about how their approach has evolved over time (e.g., specific past vs. present strategies). Therefore, a complete answer cannot be determined.\n\nAnswer: unknown",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 99,
+          "prompt_tokens": 357,
+          "total_tokens": 456,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 357
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "930272a5-219a-4c94-a7d0-84b62ebd315c",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27df7-0f7b-7018-952e-cb595e86db47-0",
+      "usage_metadata": {
+        "input_tokens": 357,
+        "output_tokens": 99,
+        "total_tokens": 456,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

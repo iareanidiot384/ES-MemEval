@@ -1,0 +1,41 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: timestamp: new years topic: career and family... [career, family, plans]
+__node_content_start__
+timestamp: new years
+topic: career and family plans
+condition: anxiety
+The speaker tried talking about career and family plans after New Year's, but it did not go too well.
+Being on different pages regarding career and family plans adds pressure that is not helping the speaker's anxiety.
+__
+
+Question: As of June 25, 2024, what stressful situation is approaching for Andrew while he is talking with the supporter?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available memory, the only relevant detail is that the speaker (presumably Andrew) tried talking about career and family plans after New Year's, and it "did not go too well," with being on different pages regarding those plans adding pressure that worsens his anxiety.
+
+However, the memory does not specify what stressful situation is *approaching* as of June 25, 2024, nor does it confirm the speaker's name is Andrew. Therefore, the specific approaching stressful situation cannot be determined.
+
+Answer: unknown.
+

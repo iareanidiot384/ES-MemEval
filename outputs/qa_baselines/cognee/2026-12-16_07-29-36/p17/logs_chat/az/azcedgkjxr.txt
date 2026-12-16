@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: activity: online gaming, socializing feeling: isolation Socializing... [socializing, online, gaming]
+__node_content_start__
+activity: online gaming, socializing
+feeling: isolation
+Socializing does not alleviate the speaker's feeling of being isolated.
+Online gaming is a form of socializing the speaker tries but says it is not the same.
+__node_content_end__
+
+Node: That makes sense. I c
+
+Question: As of November 6, 2024, what event led Andrew to feel isolated?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the event that led Andrew to feel isolated was socializing through online gaming, which he found did not alleviate his feelings of isolation and was "not the same" as in-person interaction.
+
+**Answer:** Online gaming/socializing (which he found did not alleviate his isolation).
+

@@ -1,0 +1,799 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency
+p17,timeline:1,cognee,information extraction,unknown,0,yes,1.572653374998481,346,1,,0,0,0,"Nodes:
+Node: person: speaker concept: career, personal life The... [speaker, career, personal]
+__node_content_start__
+person: speaker
+concept: career, personal life
+The speaker says their career is important to them.
+The speaker does not want to lose sight of their personal life.
+The speaker is conflicted between the importance of their career and not losing sight of their personal life.
+__node_co",475.5929363749892,0,5.794586457996047
+p17,timeline:2,cognee,temporal reasoning,"Based on the available information, the conversation about final exam stress went on a tangent, but the specific event that occurred afterward is not described. Therefore, the answer is unknown.",0,no,0.789842750004027,354,35,,0,0,0,"Nodes:
+Node: yeah I mean the topic was about... [yeah, i, mean]
+__node_content_start__
+yeah I mean the topic was about final exam stress but we got on a tangent
+__node_content_end__
+
+Node: final exam stress
+__node_content_start__
+The topic of the conversation, which was discussed before the conversation went on a tangent.
+__node_content_end__
+
+Node: topic: final exam stress, tangent The conversati",,,0.9165137920062989
+p17,timeline:3,cognee,conflict detection,unknown,0,yes,0.5537112080055522,340,1,,0,0,0,"Nodes:
+Node: person: user, professors, parents organization: high school... [user, parents, high]
+__node_content_start__
+person: user, professors, parents
+organization: high school
+place: home
+User does not feel support from Professors to care either way about User's successes.
+User felt encouraged and supported full-heartedly by Parents in high school and at home.
+Parents encouraged and supported",,,0.8415916660014773
+p17,timeline:4,cognee,abstention,unknown,2,yes,0.4495083329966292,349,1,,2,2,2,"Nodes:
+Node: discouragement from thesis advisor
+__node_content_start__
+Discouragement the speaker received from their thesis advisor.
+__node_content_end__
+
+Node: thesis advisor
+__node_content_start__
+A person who provided discouragement to the speaker regarding their thesis.
+__node_content_end__
+
+Node: A few things, I guess. There was... [few, things, i]
+__node_content_start__
+A few things, I gues",,,1.1720769579987973
+p17,timeline:5,cognee,user modeling,unknown,0,yes,0.5413077080011135,356,1,,0,0,0,"Nodes:
+Node: I have a spouse but they weren't... [i, spouse, weren't]
+__node_content_start__
+I have a spouse but they weren't around when this series of unfortunate events occurred.
+__node_content_end__
+
+Node: spouse
+__node_content_start__
+The speaker's spouse, to whom the speaker may share more.
+__node_content_end__
+
+Node: person: spouse, speaker event: series of unfortunate... [spouse, speaker, ",,,0.9973766670009354
+p17,esc85:1,cognee,information extraction,"Based on the available information, the user is experiencing stress from school. However, the specific cause of that stress is not detailed in the memory fragments provided.
+
+**Answer:** The user is experiencing stress from school, but the specific cause is unknown.",1,no,0.6237808750011027,360,49,,1,1,1,"Nodes:
+Node: Ok. Thank you so much for the... [ok, thank, so]
+__node_content_start__
+Ok. Thank you so much for the ideas. It seems like you have had similar experiences with stress from school.
+__node_content_end__
+
+Node: stress from school
+__node_content_start__
+Stress experienced by the user, which the assistant appears to have experienced similarly.
+__node_content_end__
+
+Node: concept: stress a",,,0.9552104580070591
+p17,esc85:2,cognee,temporal reasoning,unknown,0,yes,0.6379463330085855,359,1,,0,0,0,"Nodes:
+Node: Not in depth. Things have been a... [depth, things, bit]
+__node_content_start__
+Not in depth. Things have been a bit tense between us since we had that conversation about our future plans.
+__node_content_end__
+
+Node: conversation about future plans
+__node_content_start__
+A conversation between the speaker and the other person about their future plans.
+__node_content_end__
+
+Node: event",,,2.2267707499995595
+p17,esc85:3,cognee,user modeling,"Based on the available memory fragments, I cannot answer this question. The memory nodes only contain a request for ""ways to alleviate stress while studying"" and a definition of studying as the activity during which the user wants stress relief. There is no information about how the user's approach to studying evolves over the course of the conversation, nor any dated content establishing a timeline as of June 10, 2024.
+
+Answer: unknown",0,no,1.1519658339966554,359,85,,0,0,0,"Nodes:
+Node: I need ways alleviate stress while studying... [i, need, ways]
+__node_content_start__
+I need ways alleviate stress while studying 
+__node_content_end__
+
+Node: studying
+__node_content_start__
+The activity during which the user wants ways to alleviate stress.
+__node_content_end__
+
+Node: concept: stress activity: studying stress is experienced... [stress, studying, concept]
+__node_conten",,,1.111755167003139
+p17,esc215:1,cognee,information extraction,"Based on the available information, Andrew is experiencing stress from a situation where, despite making some progress, there is still a lot to unpack—an added ""layer"" of stress that makes it difficult to decide what is best. The specific source of the stress is not identified beyond this.",0,no,0.7227669999992941,365,57,,0,0,0,"Nodes:
+Node: We've made some progress, I think, but... [we've, made, some]
+__node_content_start__
+We've made some progress, I think, but there's still a lot to unpack. It's just another layer added to the stress, making it difficult to decide what's best.
+__node_content_end__
+
+Node: stress
+__node_content_start__
+A stress layer that makes it difficult to decide what is best.
+__node_content_end__
+
+N",,,1.26080100001127
+p17,esc215:2,cognee,temporal reasoning,"Based on the available memory, the only relevant detail is that the speaker (presumably Andrew) tried talking about career and family plans after New Year's, and it ""did not go too well,"" with being on different pages regarding those plans adding pressure that worsens his anxiety.
+
+However, the memory does not specify what stressful situation is *approaching* as of June 25, 2024, nor does it confirm the speaker's name is Andrew. Therefore, the specific approaching stressful situation cannot be determined.
+
+Answer: unknown.",0,no,0.8642814160120906,359,107,,0,0,0,"Nodes:
+Node: timestamp: new years topic: career and family... [career, family, plans]
+__node_content_start__
+timestamp: new years
+topic: career and family plans
+condition: anxiety
+The speaker tried talking about career and family plans after New Year's, but it did not go too well.
+Being on different pages regarding career and family plans adds pressure that is not helping the speaker's anxiety.
+__",,,1.0698598339949967
+p17,esc215:3,cognee,conflict detection,"Based on the available information, I cannot answer this question. The memory fragments discuss a conversation about ""final exam stress"" getting on a tangent, but they contain no information about Andrew, his stress, or any shift in his focus of stress. Therefore, the answer is unknown.",0,no,0.8399535839998862,367,56,,0,0,0,"Nodes:
+Node: topic: final exam stress, tangent The conversation... [topic, final, exam]
+__node_content_start__
+topic: final exam stress, tangent
+The conversation got on a tangent from the topic of final exam stress.
+__node_content_end__
+
+Node: yeah I mean the topic was about... [yeah, i, mean]
+__node_content_start__
+yeah I mean the topic was about final exam stress but we got on a tangent
+__node_c",,,0.9819235839968314
+p17,esc215:4,cognee,abstention,unknown,2,yes,0.5327986249903915,368,1,,2,2,2,"Nodes:
+Node: yeah I mean the topic was about... [yeah, i, mean]
+__node_content_start__
+yeah I mean the topic was about final exam stress but we got on a tangent
+__node_content_end__
+
+Node: final exam stress
+__node_content_start__
+The topic of the conversation, which was discussed before the conversation went on a tangent.
+__node_content_end__
+
+Node: topic: final exam stress, tangent The conversati",,,1.5708674159977818
+p17,esc215:5,cognee,user modeling,"Based on the available information, Andrew perceives his schoolwork with worry and a sense of lacking support. He is worried about failing because he doesn't feel his professors care about his successes, which contrasts with the encouragement and support he received from his parents in high school and at home.",1,no,0.8755430840101326,360,56,,1,1,1,"Nodes:
+Node: I'm so worried about failing because I... [my, so, me]
+__node_content_start__
+I'm so worried about failing because I just don't feel the support from my professors to care either way for my successes.  It's so different from high school and home when my parents encouraged me and supported me full-heartedly.  
+__node_content_end__
+
+Node: high school
+__node_content_start__
+The user's pr",,,1.4859752079937607
+p17,esc67:1,cognee,information extraction,Andrew is experiencing a tough life due to having a lot of exams and not hanging out with friends much lately.,1,no,0.3821841249882709,362,24,,1,1,1,"Nodes:
+Node: concept: exams, life person: friends Having a... [life, exams, friends]
+__node_content_start__
+concept: exams, life
+person: friends
+Having a lot of exams makes the speaker's life tough.
+Not hanging out with friends a lot lately contributes to the speaker's life being tough.
+__node_content_end__
+
+Node: Yes, I have a lot of exams... [lot, yes, i]
+__node_content_start__
+Yes, I have a lot",,,1.3389271250052843
+p17,esc67:2,cognee,temporal reasoning,"Andrew sought advice in June 2024 because he was feeling anxious and under pressure, as he and his partner were on different pages regarding their career and family plans, and an attempt to talk about these plans after New Year's did not go well.",1,no,0.9348357919952832,345,50,,1,0,1,"Nodes:
+Node: timestamp: new years topic: career and family... [career, family, plans]
+__node_content_start__
+timestamp: new years
+topic: career and family plans
+condition: anxiety
+The speaker tried talking about career and family plans after New Year's, but it did not go too well.
+Being on different pages regarding career and family plans adds pressure that is not helping the speaker's anxiety.
+__",,,1.3381114579970017
+p17,esc67:3,cognee,conflict detection,"Based on the available information, I cannot answer this question. The memory fragments only contain a conversation about how many best friends the Assistant has, which is unrelated to Andrew or his beliefs about his importance to his friends.
+
+Answer: unknown",0,no,1.399360915995203,361,46,,0,0,0,"Nodes:
+Node: person: user, assistant User asked Assistant how... [assistant, user, person]
+__node_content_start__
+person: user, assistant
+User asked Assistant how many best friends Assistant has.
+__node_content_end__
+
+Node: How many best friends do you have... [many, best, friends]
+__node_content_start__
+How many best friends do you have ?
+__node_content_end__
+
+Node: concept: friendship person: sp",,,1.1108436249924125
+p17,esc67:4,cognee,abstention,unknown,2,yes,0.49829795899859164,349,1,,2,2,2,"Nodes:
+Node: person: user, assistant User asked Assistant how... [assistant, user, person]
+__node_content_start__
+person: user, assistant
+User asked Assistant how many best friends Assistant has.
+__node_content_end__
+
+Node: How many best friends do you have... [many, best, friends]
+__node_content_start__
+How many best friends do you have ?
+__node_content_end__
+
+Node: assistant
+__node_content_start",,,1.0437424160045339
+p17,esc67:5,cognee,user modeling,"Based on the available memory, I cannot answer this question. The memory fragments reference ""The Speaker"" questioning the value of friendship after some people reached out and others did not, but there is no information identifying this person as Andrew, nor any details about how his perspective evolved over the course of a dialogue as of July 12, 2024.
+
+Answer: unknown.",0,no,1.352348374988651,364,74,,0,0,0,"Nodes:
+Node: concept: friendship person: speaker The Speaker questions... [friendship, speaker, concept]
+__node_content_start__
+concept: friendship
+person: speaker
+The Speaker questions the value of friendship after some people reached out and others did not.
+__node_content_end__
+
+Node: Not much. Some reached out, others didn't.... [much, some, reached]
+__node_content_start__
+Not much. Some reache",,,0.948234625000623
+p17,esc629:1,cognee,temporal reasoning,unknown.,0,yes,0.5054464580025524,364,2,,0,0,0,"Nodes:
+Node: concept: career emotion: anxiety Anxiety about the... [career, anxiety, concept]
+__node_content_start__
+concept: career
+emotion: anxiety
+Anxiety about the future career has been weighing on the speaker.
+__node_content_end__
+
+Node: Hey, thanks for checking in. Honestly, I've... [hey, thanks, checking]
+__node_content_start__
+Hey, thanks for checking in. Honestly, I've been feeling reall",,,1.134262208986911
+p17,esc629:2,cognee,conflict detection,"Based on the available information, the memory fragment indicates that the speaker (Andrew) feels the professors do not encourage or support them and see them as a number. Therefore, as of July 15, 2024, Andrew does not feel supported by his professors.
+
+Answer: No, Andrew does not feel supported by his professors; he feels they do not encourage or support him and see him as a number.",2,no,0.9887356250110315,360,82,,2,2,2,"Nodes:
+Node: person: professors, speaker The speaker feels the... [professors, speaker, person]
+__node_content_start__
+person: professors, speaker
+The speaker feels the professors do not encourage or support them and see them as a number.
+__node_content_end__
+
+Node: I have testing all the time and... [i, me, testing]
+__node_content_start__
+I have testing all the time and study non-stop, but the pr",,,0.9161869999952614
+p17,esc629:3,cognee,abstention,unknown,2,yes,0.3490288330067415,349,1,,2,2,2,"Nodes:
+Node: Ok. Thank you so much for the... [ok, thank, so]
+__node_content_start__
+Ok. Thank you so much for the ideas. It seems like you have had similar experiences with stress from school.
+__node_content_end__
+
+Node: stress from school
+__node_content_start__
+Stress experienced by the user, which the assistant appears to have experienced similarly.
+__node_content_end__
+
+Node: yeah I mean the t",,,0.8543872080044821
+p17,esc629:4,cognee,user modeling,unknown,0,yes,0.5615515829995275,354,1,,0,0,0,"Nodes:
+Node: timestamp: new years topic: career and family... [career, family, plans]
+__node_content_start__
+timestamp: new years
+topic: career and family plans
+condition: anxiety
+The speaker tried talking about career and family plans after New Year's, but it did not go too well.
+Being on different pages regarding career and family plans adds pressure that is not helping the speaker's anxiety.
+__",,,0.9592461249994813
+p17,p17_conv_1:1,cognee,user modeling,"Based on the available information, I cannot determine whether Andrew's perspective on maintaining friendships has evolved throughout the conversation. The memory fragments only show a single statement (""I guess I'll need to think more about what I truly want from these friendships"") and a reference to ""friendships,"" but there is no information about Andrew, the timeline of the conversation, or any earlier versus later perspectives to compare.
+
+Answer: unknown",1,no,1.1701540409994777,369,82,,1,1,1,"Nodes:
+Node: I guess I’ll need to think more... [i, guess, i’ll]
+__node_content_start__
+I guess I’ll need to think more about what I truly want from these friendships.
+__node_content_end__
+
+Node: friendships
+__node_content_start__
+The speaker's friendships, which the speaker is considering in relation to what they truly want.
+__node_content_end__
+
+Node: Not in depth. Things have been a... [depth, ",,,0.9158185830019647
+p17,p17_conv_1:2,cognee,conflict detection,"Based on the available information, I cannot determine whether Andrew is feeling supported by his college professors. The memory fragment mentions a speaker who feels professors do not encourage or support them and see them as a number, but it does not identify this person as Andrew.
+
+Answer: unknown",1,no,0.7486356670124223,351,54,,1,1,1,"Nodes:
+Node: person: professors, speaker The speaker feels the... [professors, speaker, person]
+__node_content_start__
+person: professors, speaker
+The speaker feels the professors do not encourage or support them and see them as a number.
+__node_content_end__
+
+Node: I have testing all the time and... [i, me, testing]
+__node_content_start__
+I have testing all the time and study non-stop, but the pr",,,0.8442834579909686
+p17,p17_conv_1:3,cognee,abstention,unknown,2,yes,0.5005201249878155,356,1,,2,2,2,"Nodes:
+Node: Well, some of them seemed surprised and... [well, some, seemed]
+__node_content_start__
+Well, some of them seemed surprised and apologetic, but others kind of brushed it off or got defensive.
+__node_content_end__
+
+Node: brushed off or defensive people
+__node_content_start__
+Other people who brushed it off or got defensive.
+__node_content_end__
+
+Node: I feel really hurt by the ones... [",,,0.8076406250038417
+p17,p17_conv_1:4,cognee,user modeling,"Based on the available information, the only relevant detail is that the speaker (Andrew) says he ""guess[es] I'll need to think more about what I truly want from these friendships."" This suggests he is uncertain and reflective—still figuring out what he wants from his friendships—rather than expressing a clear positive or negative feeling. Beyond that, the dialogue does not specify his feelings, so a fuller answer is unknown.",1,no,1.2459903749986552,365,85,,1,1,1,"Nodes:
+Node: I guess I’ll need to think more... [i, guess, i’ll]
+__node_content_start__
+I guess I’ll need to think more about what I truly want from these friendships.
+__node_content_end__
+
+Node: friendships
+__node_content_start__
+The speaker's friendships, which the speaker is considering in relation to what they truly want.
+__node_content_end__
+
+Node: concept: friendship person: speaker The Spea",,,0.8633883749862434
+p17,esc904:1,cognee,temporal reasoning,"Based on the available information, the memory fragment mentions that ""the loss of the speaker's high school friends drove the speaker into mild depression,"" but it does not identify Andrew or specify that this occurred during college. Therefore, the question cannot be answered with the available information.
+
+Answer: unknown",1,no,0.8630482500011567,353,57,,1,1,1,"Nodes:
+Node: person: high school friends condition: mild depression... [high, school, friends]
+__node_content_start__
+person: high school friends
+condition: mild depression
+The loss of the speaker's high school friends drove the speaker into mild depression.
+__node_content_end__
+
+Node: It did - I had to figure... [i, figure, out]
+__node_content_start__
+It did - I had to figure out what was importa",,,1.4675660409993725
+p17,esc904:2,cognee,conflict detection,"Based on the available information, I cannot determine whether Andrew feels supported by a social network. The memory fragments reference ""The Speaker"" questioning the value of friendship after some people reached out and others did not, but there is no clear indication that this person is Andrew, nor is there enough context to conclude how Andrew feels about his social support as of August 5, 2024.
+
+Answer: unknown",0,no,1.2071822500001872,357,80,,0,0,0,"Nodes:
+Node: concept: friendship person: speaker The Speaker questions... [friendship, speaker, concept]
+__node_content_start__
+concept: friendship
+person: speaker
+The Speaker questions the value of friendship after some people reached out and others did not.
+__node_content_end__
+
+Node: Not much. Some reached out, others didn't.... [much, some, reached]
+__node_content_start__
+Not much. Some reache",,,0.9151630419946741
+p17,esc904:3,cognee,abstention,unknown,2,yes,0.47447179099253844,351,3,,2,2,2,"Nodes:
+Node: It's the uncertainty, I guess. I'm worried... [it's, uncertainty, i]
+__node_content_start__
+It's the uncertainty, I guess. I'm worried about making the wrong choice and derailing my entire career path. And with everything else going on with Jenny, it's just a lot to handle.
+__node_content_end__
+
+Node: career path
+__node_content_start__
+The speaker's professional trajectory, which the ",,,0.8528306249936577
+p17,esc904:4,cognee,user modeling,unknown,0,yes,0.6152696250064764,366,1,,0,0,0,"Nodes:
+Node: person: speaker, other participant Speaker says that... [speaker, other, participant]
+__node_content_start__
+person: speaker, other participant
+Speaker says that approaching the matter with more openness might even help both Speaker and Other Participant.
+__node_content_end__
+
+Node: That’s a good point. I'll try to... [that’s, good, point]
+__node_content_start__
+That’s a good point. I",,,1.1245049170101993
+p17,p17_conv_2:1,cognee,information extraction,unknown,0,yes,0.4009649579966208,367,1,,0,0,0,"Nodes:
+Node: disagreement with jenny
+__node_content_start__
+A disagreement between the speaker and Jenny that occurred a few weeks ago.
+__node_content_end__
+
+Node: jenny
+__node_content_start__
+A person with whom the speaker has had tensions, contributing to the speaker questioning readiness.
+__node_content_end__
+
+Node: Yeah, and it's just on top of... [yeah, it's, just]
+__node_content_start__
+Yeah",,,1.090615124994656
+p17,p17_conv_2:2,cognee,temporal reasoning,unknown,0,yes,0.5309699579956941,363,1,,0,0,0,"Nodes:
+Node: We've made some progress, I think, but... [we've, made, some]
+__node_content_start__
+We've made some progress, I think, but there's still a lot to unpack. It's just another layer added to the stress, making it difficult to decide what's best.
+__node_content_end__
+
+Node: stress
+__node_content_start__
+A stress layer that makes it difficult to decide what is best.
+__node_content_end__
+
+N",,,0.8967475840036059
+p17,p17_conv_2:3,cognee,abstention,unknown,2,yes,0.41022229100053664,352,1,,2,2,2,"Nodes:
+Node: person: jenny concept: career path Concerns about... [jenny, career, path]
+__node_content_start__
+person: jenny
+concept: career path
+Concerns about Jenny add to the speaker's difficulty handling the uncertainty around the speaker's career path.
+__node_content_end__
+
+Node: It's the uncertainty, I guess. I'm worried... [it's, uncertainty, i]
+__node_content_start__
+It's the uncertainty, ",,,0.9729466659919126
+p17,p17_conv_2:4,cognee,user modeling,unknown,0,yes,0.4835767920012586,362,1,,0,0,0,"Nodes:
+Node: I hope so. I've also been reflecting... [i, hope, so]
+__node_content_start__
+I hope so. I've also been reflecting on my social circle, especially since that confrontation.
+__node_content_end__
+
+Node: confrontation
+__node_content_start__
+A confrontation the speaker mentions having occurred
+__node_content_end__
+
+Node: person: jenny concept: career path Concerns about... [jenny, career, ",,,0.9419865000090795
+p17,p17_conv_3:1,cognee,information extraction,unknown,0,yes,0.4032995000015944,352,1,,0,0,0,"Nodes:
+Node: timestamp: new years topic: career and family... [career, family, plans]
+__node_content_start__
+timestamp: new years
+topic: career and family plans
+condition: anxiety
+The speaker tried talking about career and family plans after New Year's, but it did not go too well.
+Being on different pages regarding career and family plans adds pressure that is not helping the speaker's anxiety.
+__",,,0.9522749580064556
+p17,p17_conv_3:2,cognee,temporal reasoning,"Based on the available information, Andrew's current feelings of being down and discouraged were triggered by a disagreement with Jenny a few weeks ago and discouragement from his thesis advisor.
+
+Answer: Andrew's feelings of being down and discouraged were triggered by a disagreement with Jenny a few weeks prior and discouragement from his thesis advisor.",1,no,0.6388888750079786,364,63,,1,1,1,"Nodes:
+Node: A few things, I guess. There was... [few, things, i]
+__node_content_start__
+A few things, I guess. There was the disagreement with Jenny a few weeks ago, then some discouragement from my thesis advisor.
+__node_content_end__
+
+Node: discouragement from thesis advisor
+__node_content_start__
+Discouragement the speaker received from their thesis advisor.
+__node_content_end__
+
+Node: timesta",,,0.8809181670076214
+p17,p17_conv_3:3,cognee,conflict detection,"Based on the available information, I cannot determine whether Andrew is satisfied with the support he receives from his friends. The memory fragments only contain a question about how many best friends the assistant has and a concept node about friendship—neither mentions Andrew or his satisfaction with support.
+
+Answer: unknown.",0,no,0.720957208002801,363,58,,0,0,0,"Nodes:
+Node: person: user, assistant User asked Assistant how... [assistant, user, person]
+__node_content_start__
+person: user, assistant
+User asked Assistant how many best friends Assistant has.
+__node_content_end__
+
+Node: How many best friends do you have... [many, best, friends]
+__node_content_start__
+How many best friends do you have ?
+__node_content_end__
+
+Node: concept: friendship person: sp",,,0.9526455000013812
+p17,p17_conv_3:4,cognee,abstention,unknown,2,yes,0.4591944579879055,359,1,,2,2,2,"Nodes:
+Node: I need ways alleviate stress while studying... [i, need, ways]
+__node_content_start__
+I need ways alleviate stress while studying 
+__node_content_end__
+
+Node: studying
+__node_content_start__
+The activity during which the user wants ways to alleviate stress.
+__node_content_end__
+
+Node: concept: stress activity: studying stress is experienced... [stress, studying, concept]
+__node_conten",,,1.488143000009586
+p17,p17_conv_3:5,cognee,user modeling,"unknown. The available memory only mentions a general ""stress layer"" making it difficult to decide what is best, and does not contain any information about Andrew or how his approach to dealing with stress and overwhelming situations has evolved.",0,no,0.7907500839937711,362,46,,0,0,0,"Nodes:
+Node: We've made some progress, I think, but... [we've, made, some]
+__node_content_start__
+We've made some progress, I think, but there's still a lot to unpack. It's just another layer added to the stress, making it difficult to decide what's best.
+__node_content_end__
+
+Node: stress
+__node_content_start__
+A stress layer that makes it difficult to decide what is best.
+__node_content_end__
+
+N",,,0.951047041991842
+p17,p17_conv_4:1,cognee,information extraction,"As of October 28, 2024, Andrew is facing a disagreement/tension with his partner Jenny — they had a ""huge fight"" a few weeks prior, which has contributed to him questioning his readiness.",1,no,0.9125012920121662,359,44,,1,1,1,"Nodes:
+Node: disagreement with jenny
+__node_content_start__
+A disagreement between the speaker and Jenny that occurred a few weeks ago.
+__node_content_end__
+
+Node: jenny
+__node_content_start__
+A person with whom the speaker has had tensions, contributing to the speaker questioning readiness.
+__node_content_end__
+
+Node: Jenny and I had this huge fight... [jenny, i, huge]
+__node_content_start__
+Jenn",,,1.6382195839978522
+p17,p17_conv_4:2,cognee,temporal reasoning,"Based on the available information, Andrew's feeling of conflict regarding his relationship with Jenny was contributed to by ""another intense talk"" he had with Jenny about their future. No other specific conversations are mentioned in the memory fragments.",1,no,0.9059557500004303,367,44,,1,1,1,"Nodes:
+Node: Jenny and I had another intense talk... [jenny, i, another]
+__node_content_start__
+Jenny and I had another intense talk about our future, and it left me feeling pretty conflicted.
+__node_content_end__
+
+Node: jenny
+__node_content_start__
+A person with whom the speaker has had tensions, contributing to the speaker questioning readiness.
+__node_content_end__
+
+Node: A few things, I guess.",,,0.9171636249957373
+p17,p17_conv_4:3,cognee,conflict detection,unknown,0,yes,0.47053487499943003,360,1,,0,0,0,"Nodes:
+Node: person: jenny concept: counseling Jenny may be... [jenny, counseling, person]
+__node_content_start__
+person: jenny
+concept: counseling
+Jenny may be approached to discuss counseling with the speaker.
+__node_content_end__
+
+Node: Thanks, I think I'll try to find... [thanks, i, think]
+__node_content_start__
+Thanks, I think I'll try to find some space for myself. And maybe talk to Jenny ab",,,0.961966584000038
+p17,p17_conv_4:4,cognee,abstention,unknown,2,yes,0.4172625000064727,361,1,,2,2,2,"Nodes:
+Node: person: jenny concept: counseling Jenny may be... [jenny, counseling, person]
+__node_content_start__
+person: jenny
+concept: counseling
+Jenny may be approached to discuss counseling with the speaker.
+__node_content_end__
+
+Node: Thanks, I think I'll try to find... [thanks, i, think]
+__node_content_start__
+Thanks, I think I'll try to find some space for myself. And maybe talk to Jenny ab",,,1.2356583749933634
+p17,p17_conv_4:5,cognee,user modeling,unknown,0,yes,0.9094852080015698,364,1,,0,0,0,"Nodes:
+Node: Not in depth. Things have been a... [depth, things, bit]
+__node_content_start__
+Not in depth. Things have been a bit tense between us since we had that conversation about our future plans.
+__node_content_end__
+
+Node: conversation about future plans
+__node_content_start__
+A conversation between the speaker and the other person about their future plans.
+__node_content_end__
+
+Node: Not r",,,0.9283902919996763
+p17,p17_conv_5:1,cognee,information extraction,"Based on the available information, I cannot determine who Andrew's partner is. The memory fragments reference a speaker's spouse but do not identify Andrew or connect him to any partner. 
+
+Answer: unknown",0,no,0.7508924169960665,350,39,,0,0,0,"Nodes:
+Node: I have a spouse but they weren't... [i, spouse, weren't]
+__node_content_start__
+I have a spouse but they weren't around when this series of unfortunate events occurred.
+__node_content_end__
+
+Node: spouse
+__node_content_start__
+The speaker's spouse, to whom the speaker may share more.
+__node_content_end__
+
+Node: person: spouse, speaker event: series of unfortunate... [spouse, speaker, ",,,0.9546277500048745
+p17,p17_conv_5:2,cognee,temporal reasoning,"Based on the available information, the event that led Andrew to feel isolated was socializing through online gaming, which he found did not alleviate his feelings of isolation and was ""not the same"" as in-person interaction.
+
+**Answer:** Online gaming/socializing (which he found did not alleviate his isolation).",0,no,0.6758331250021001,355,61,,0,0,0,"Nodes:
+Node: activity: online gaming, socializing feeling: isolation Socializing... [socializing, online, gaming]
+__node_content_start__
+activity: online gaming, socializing
+feeling: isolation
+Socializing does not alleviate the speaker's feeling of being isolated.
+Online gaming is a form of socializing the speaker tries but says it is not the same.
+__node_content_end__
+
+Node: That makes sense. I c",,,1.0159433340013493
+p17,p17_conv_5:3,cognee,user modeling,"Andrew has been trying online gaming and socializing to combat his feelings of isolation, though he notes that socializing does not alleviate the feeling and online gaming ""is not the same.""",2,no,0.4854420420015231,361,36,,2,2,2,"Nodes:
+Node: activity: online gaming, socializing feeling: isolation Socializing... [socializing, online, gaming]
+__node_content_start__
+activity: online gaming, socializing
+feeling: isolation
+Socializing does not alleviate the speaker's feeling of being isolated.
+Online gaming is a form of socializing the speaker tries but says it is not the same.
+__node_content_end__
+
+Node: That makes sense. I c",,,0.9030037500051549
+p17,p17_conv_5:4,cognee,user modeling,"Based on the available information, I can only partially address this. The memory fragment indicates that the speaker (presumably Andrew) is reflecting: ""I guess I'll need to think more about what I truly want from these friendships."" This suggests he is in a phase of reconsidering and evaluating his friendships—thinking more deeply about what he wants from them.
+
+However, the memory does not contain a date confirming this reflects his view ""as of November 6, 2024,"" nor does it provide details on how his view has been *evolving* over time. So the specific framing of the question (evolution as of that date) cannot be fully confirmed.
+
+Answer: The available memory suggests Andrew is reconsidering what he truly wants from his friendships, but there is insufficient dated information to confirm how his view was evolving specifically as of November 6, 2024.",1,no,3.9470813750085654,363,175,,1,1,1,"Nodes:
+Node: I guess I’ll need to think more... [i, guess, i’ll]
+__node_content_start__
+I guess I’ll need to think more about what I truly want from these friendships.
+__node_content_end__
+
+Node: friendships
+__node_content_start__
+The speaker's friendships, which the speaker is considering in relation to what they truly want.
+__node_content_end__
+
+Node: concept: friendship person: speaker The Spea",,,0.9624173749907641
+p17,p17_conv_5:5,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments provided discuss Jenny's career path and general uncertainty, but contain no information about Andrew or his specific concerns as of November 6, 2024.
+
+Answer: unknown",0,no,0.736532333001378,369,48,,0,0,0,"Nodes:
+Node: person: jenny concept: career path Concerns about... [jenny, career, path]
+__node_content_start__
+person: jenny
+concept: career path
+Concerns about Jenny add to the speaker's difficulty handling the uncertainty around the speaker's career path.
+__node_content_end__
+
+Node: It's the uncertainty, I guess. I'm worried... [it's, uncertainty, i]
+__node_content_start__
+It's the uncertainty, ",,,1.0666134159982903
+p17,p17_conv_5:6,cognee,conflict detection,unknown,0,yes,0.5739176249917364,366,1,,0,0,0,"Nodes:
+Node: A few things, I guess. There was... [few, things, i]
+__node_content_start__
+A few things, I guess. There was the disagreement with Jenny a few weeks ago, then some discouragement from my thesis advisor.
+__node_content_end__
+
+Node: disagreement with jenny
+__node_content_start__
+A disagreement between the speaker and Jenny that occurred a few weeks ago.
+__node_content_end__
+
+Node: jenny",,,0.9592284579994157
+p17,p17_conv_6:1,cognee,information extraction,unknown,0,yes,0.5399411670077825,362,1,,0,0,0,"Nodes:
+Node: research focus
+__node_content_start__
+The speaker's research focus, which the speaker changed because they felt stuck in a rut with their own research.
+__node_content_end__
+
+Node: Yeah, it's like I was already feeling... [i, my, yeah]
+__node_content_start__
+Yeah, it's like I was already feeling a bit uncertain after the feedback I got on my thesis a while ago, and now I'm considering ",,,0.9893563329969766
+p17,p17_conv_6:2,cognee,temporal reasoning,unknown,0,yes,0.5156882080045762,355,1,,0,0,0,"Nodes:
+Node: work: thesis event: feedback on thesis concept:... [thesis, user, feedback]
+__node_content_start__
+work: thesis
+event: feedback on thesis
+concept: research focus
+person: user
+The user owns the thesis.
+The feedback is on the thesis.
+The user received the feedback on the thesis a while ago.
+The user is considering changing their research focus due to feeling stuck and uninterested.
+__no",,,0.9554331670078682
+p17,p17_conv_6:3,cognee,user modeling,unknown.,0,yes,0.4919840829970781,338,2,,0,0,0,"Nodes:
+Node: person: advisor concept: research focus The advisor... [speaker, research, focus]
+__node_content_start__
+person: advisor
+concept: research focus
+The advisor gave feedback after the speaker changed research focus, and that feedback made the speaker doubt themselves further.
+The speaker changed their research focus, but the change made the speaker doubt themselves further.
+__node_conten",,,0.9747885830001906
+p17,p17_conv_6:4,cognee,conflict detection,"Based on the available information, this cannot be confirmed. The memory fragment only mentions that concerns about Jenny add to the speaker's difficulty handling uncertainty around the speaker's career path — it does not mention Andrew, a relationship tension, or differences about future plans. Therefore, the answer is **unknown**.",0,no,0.8567206669977168,366,59,,0,0,0,"Nodes:
+Node: person: jenny concept: career path Concerns about... [jenny, career, path]
+__node_content_start__
+person: jenny
+concept: career path
+Concerns about Jenny add to the speaker's difficulty handling the uncertainty around the speaker's career path.
+__node_content_end__
+
+Node: It's the uncertainty, I guess. I'm worried... [it's, uncertainty, i]
+__node_content_start__
+It's the uncertainty, ",,,1.0266627919918392
+p17,p17_conv_6:5,cognee,abstention,Andrew is interested in exploring renewable energy sources.,1,no,0.6401136249914998,335,11,,1,1,1,"Nodes:
+Node: I've been considering exploring alternative energy sources,... [i've, considering, exploring]
+__node_content_start__
+I've been considering exploring alternative energy sources, like renewables. It's something that aligns with my values and seems rewarding.
+__node_content_end__
+
+Node: alternative energy sources
+__node_content_start__
+Energy sources considered as alternatives, such as r",,,1.586274625005899
+p17,p17_conv_6:6,cognee,user modeling,"Based on the available information, I cannot determine how Andrew's perception of his research has changed as of January 1, 2025. The memory fragment refers to ""the user"" (not specifically Andrew) receiving feedback on a thesis and considering changing their research focus due to feeling stuck and uninterested, but it does not provide a timeline or comparison of perception changes, nor does it confirm the user is Andrew.
+
+Answer: unknown",1,no,1.0815053330006776,359,86,,1,1,1,"Nodes:
+Node: work: thesis event: feedback on thesis concept:... [thesis, user, feedback]
+__node_content_start__
+work: thesis
+event: feedback on thesis
+concept: research focus
+person: user
+The user owns the thesis.
+The feedback is on the thesis.
+The user received the feedback on the thesis a while ago.
+The user is considering changing their research focus due to feeling stuck and uninterested.
+__no",,,1.019829041993944
+p17,p17_conv_7:1,cognee,information extraction,"As of January 5, 2025, Andrew is feeling anxious about his future career.",2,no,0.43115062499418855,362,19,,2,2,2,"Nodes:
+Node: concept: career emotion: anxiety Anxiety about the... [career, anxiety, concept]
+__node_content_start__
+concept: career
+emotion: anxiety
+Anxiety about the future career has been weighing on the speaker.
+__node_content_end__
+
+Node: Hey, thanks for checking in. Honestly, I've... [hey, thanks, checking]
+__node_content_start__
+Hey, thanks for checking in. Honestly, I've been feeling reall",,,0.9441843749955297
+p17,p17_conv_7:2,cognee,conflict detection,"Based on the available information, the memory fragment indicates that the speaker (likely Andrew) experiences a feeling of isolation and that socializing (including online gaming) does not alleviate this isolation. There is no information stating that Andrew feels supported by his friends.
+
+Answer: False",2,no,0.6435341670003254,351,53,,2,2,2,"Nodes:
+Node: activity: online gaming, socializing feeling: isolation Socializing... [socializing, online, gaming]
+__node_content_start__
+activity: online gaming, socializing
+feeling: isolation
+Socializing does not alleviate the speaker's feeling of being isolated.
+Online gaming is a form of socializing the speaker tries but says it is not the same.
+__node_content_end__
+
+Node: That makes sense. I c",,,0.9678948749933625
+p17,p17_conv_7:3,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments only mention a single intense talk with Jenny that left the speaker feeling conflicted, and a note about Jenny being someone with whom the speaker has had tensions. There is no information about Andrew's attitude towards addressing communication with Jenny, nor any indication of how it may have evolved over time. 
+
+Answer: unknown",0,no,1.1109697920037434,363,76,,0,0,0,"Nodes:
+Node: Jenny and I had another intense talk... [jenny, i, another]
+__node_content_start__
+Jenny and I had another intense talk about our future, and it left me feeling pretty conflicted.
+__node_content_end__
+
+Node: jenny
+__node_content_start__
+A person with whom the speaker has had tensions, contributing to the speaker questioning readiness.
+__node_content_end__
+
+Node: Not really. My friends",,,0.9819868329941528
+p17,p17_conv_7:4,cognee,abstention,unknown,2,yes,0.42971579200821,364,1,,2,2,2,"Nodes:
+Node: work: thesis event: feedback on thesis concept:... [thesis, user, feedback]
+__node_content_start__
+work: thesis
+event: feedback on thesis
+concept: research focus
+person: user
+The user owns the thesis.
+The feedback is on the thesis.
+The user received the feedback on the thesis a while ago.
+The user is considering changing their research focus due to feeling stuck and uninterested.
+__no",,,1.0170845829998143
+p17,p17_conv_8:1,cognee,information extraction,Andrew received an offer to collaborate on a new project.,2,no,0.8744260410021525,355,13,,2,2,2,"Nodes:
+Node: I just received this offer to collaborate... [i, just, received]
+__node_content_start__
+I just received this offer to collaborate on a new project, which is good, but I'm feeling really anxious about it.
+__node_content_end__
+
+Node: collaboration offer
+__node_content_start__
+An offer to collaborate on a new project, received by the user.
+__node_content_end__
+
+Node: person: user project",,,0.9516535830043722
+p17,p17_conv_8:2,cognee,temporal reasoning,unknown,0,yes,0.5714598749909783,357,1,,0,0,0,"Nodes:
+Node: person: user project: new project event: collaboration... [project, collaboration, offer]
+__node_content_start__
+person: user
+project: new project
+event: collaboration offer
+User received a collaboration offer for a new project.
+The collaboration offer concerns a new project.
+User feels anxious about the collaboration offer, despite considering it good.
+__node_content_end__
+
+Node: I j",,,1.233549332988332
+p17,p17_conv_8:3,cognee,conflict detection,"Based on the available memory, there is no information about Andrew or whether he felt fully supported by his friends. The memory fragments reference ""The Speaker"" questioning the value of friendship after some people reached out and others did not, but this does not identify Andrew or confirm his feelings of support.
+
+Answer: unknown",1,no,0.7363747089984827,361,61,,0,1,1,"Nodes:
+Node: concept: friendship person: speaker The Speaker questions... [friendship, speaker, concept]
+__node_content_start__
+concept: friendship
+person: speaker
+The Speaker questions the value of friendship after some people reached out and others did not.
+__node_content_end__
+
+Node: Not much. Some reached out, others didn't.... [much, some, reached]
+__node_content_start__
+Not much. Some reache",,,1.4737883340130793
+p17,p17_conv_8:4,cognee,conflict detection,"Based on the available information, no — the change was not stress-free. The memory indicates that after the speaker (Andrew) changed his research focus, the change made him doubt himself further, and the advisor's feedback after the change also made him doubt himself further. This suggests the decision was accompanied by self-doubt and stress rather than being stress-free.",2,no,0.7096095840097405,339,71,,2,2,2,"Nodes:
+Node: person: advisor concept: research focus The advisor... [speaker, research, focus]
+__node_content_start__
+person: advisor
+concept: research focus
+The advisor gave feedback after the speaker changed research focus, and that feedback made the speaker doubt themselves further.
+The speaker changed their research focus, but the change made the speaker doubt themselves further.
+__node_conten",,,0.9445901250001043
+p17,p17_conv_8:5,cognee,abstention,unknown,2,yes,0.468000499997288,355,1,,2,2,2,"Nodes:
+Node: It's the uncertainty, I guess. I'm worried... [it's, uncertainty, i]
+__node_content_start__
+It's the uncertainty, I guess. I'm worried about making the wrong choice and derailing my entire career path. And with everything else going on with Jenny, it's just a lot to handle.
+__node_content_end__
+
+Node: career path
+__node_content_start__
+The speaker's professional trajectory, which the ",,,0.9676497089967597
+p17,p17_conv_8:6,cognee,user modeling,unknown,0,yes,0.611809333000565,360,1,,0,0,0,"Nodes:
+Node: concept: stress activity: studying stress is experienced... [stress, studying, concept]
+__node_content_start__
+concept: stress
+activity: studying
+stress is experienced during studying
+__node_content_end__
+
+Node: I need ways alleviate stress while studying... [i, need, ways]
+__node_content_start__
+I need ways alleviate stress while studying 
+__node_content_end__
+
+Node: stress
+__node_co",,,1.0636835409968626
+p17,p17_conv_8:7,cognee,user modeling,unknown,0,yes,0.503858374999254,355,1,,0,0,0,"Nodes:
+Node: I guess I’ll need to think more... [i, guess, i’ll]
+__node_content_start__
+I guess I’ll need to think more about what I truly want from these friendships.
+__node_content_end__
+
+Node: friendships
+__node_content_start__
+The speaker's friendships, which the speaker is considering in relation to what they truly want.
+__node_content_end__
+
+Node: concept: friendship person: speaker The Spea",,,0.9170564580126666

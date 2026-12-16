@@ -1,0 +1,38 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: Thank you. I think I'll try setting... [thank, i, think]
+__node_content_start__
+Thank you. I think I'll try setting up a time every day to meditate and maybe even talk to someone at work about easing my workload.
+__node_content_end__
+
+Node: conversation about easing workload
+__node_content_start__
+A planned conversation with someone at work about easing the speaker's workload.
+__node_
+
+Question: How has Charlotte's approach to managing her workload changed over the course of the dialogue?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: unknown. The available memory only mentions the speaker's intention to try daily meditation and to talk to someone at work about easing their workload; it does not identify Charlotte or describe how her approach changed over the dialogue.
+

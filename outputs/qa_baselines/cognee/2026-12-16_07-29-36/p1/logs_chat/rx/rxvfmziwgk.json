@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: As of Jenuary 25, 2025, how is the seeker\u2019s relationship with her therapist affecting her approach to workplace anxiety?\nGold Answer: The seeker finds therapy helpful, though progress feels slow. The guidance encourages her to overcome discomfort and take a step-by-step approach to building rapport at work.\nModel Answer: Based on the available information, I can only partially address this question.\n\nThe memory indicates that **therapy has been helpful** to the speaker (the seeker), teaching her ways to **set boundaries and be more open about feelings**, and she believes therapy is why she felt **ready to approach a colleague**.\n\nHowever, the memory does not specifically address how her relationship with her therapist is affecting her approach to **workplace anxiety** as of January 25, 2025. The connection to workplace anxiety specifically is not detailed in the available information.\n\nSo, while therapy appears to have positively influenced her willingness to approach colleagues and set boundaries, the specific effect on her approach to workplace anxiety is **unknown** based on the provided memory.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 371,
+          "total_tokens": 378,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EveYvrqeYqTrG0Iop62MLUlSYNba9",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27df1-c11b-7238-91ef-88d7eb4637e8-0",
+      "usage_metadata": {
+        "input_tokens": 371,
+        "output_tokens": 7,
+        "total_tokens": 378,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

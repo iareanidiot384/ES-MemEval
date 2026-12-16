@@ -1,0 +1,42 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: person: speaker group: family, people who matter... [speaker, family, people]
+__node_content_start__
+person: speaker
+group: family, people who matter
+The speaker is worried about their family.
+The speaker feels like they are losing touch with people who matter.
+__node_content_end__
+
+Node: It is. I'm not just worried about... [i'm, just, worried]
+__node_content_start__
+It is. I'm not j
+
+Question: How has Charlotte's sense of connection with her family changed in recent times?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot answer this question. The memory fragments refer to an unnamed "speaker" who is worried about their family and feels like they are losing touch with people who matter, but there is no mention of anyone named Charlotte. Therefore, the question about Charlotte's sense of connection with her family cannot be answered from the provided information.
+
+Answer: unknown
+

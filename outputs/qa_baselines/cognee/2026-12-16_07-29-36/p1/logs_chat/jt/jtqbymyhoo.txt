@@ -1,0 +1,42 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: I guess I need to be more... [i, myself, guess]
+__node_content_start__
+I guess I need to be more patient with myself. And with Mark, too. I just want to be able to support him without losing myself in the process.
+__node_content_end__
+
+Node: mark
+__node_content_start__
+A friend the speaker wants to support.
+__node_content_end__
+
+Node: True, although sometimes I wonder if I'm... [true,
+
+Question: How is Sarah's approach to supporting Mark evolving?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah is working on being more patient with herself and with Mark, aiming to support him without losing herself in the process. However, the memory fragments do not provide enough detail to fully describe how her approach is evolving over time.
+
+Answer: Sarah is trying to be more patient with herself and with Mark, wanting to support him without losing herself in the process, though the available information is limited regarding how her approach is evolving.
+

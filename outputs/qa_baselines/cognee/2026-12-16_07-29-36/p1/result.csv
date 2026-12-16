@@ -1,0 +1,1800 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency
+p1,timeline:1,cognee,temporal reasoning,"Based on the available information, I cannot determine the sequence of events that led Sarah to start attending therapy. The memory fragment discusses therapy being helpful to ""the speaker"" and mentions that therapy taught the speaker to set boundaries and be more open about feelings, which made the speaker feel ready to approach a colleague. However, it does not identify Sarah, nor does it describe any sequence of events leading to the start of therapy.
+
+Answer: unknown",0,no,0.8409092079964466,347,87,,0,0,0,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",1150.5272793340118,0,4.885278708010446
+p1,timeline:2,cognee,conflict detection,unknown,0,yes,0.4448021670104936,346,1,,0,0,0,"Nodes:
+Node: group: colleagues relationship: relationship colleagues may perceive... [relationship, colleagues, group]
+__node_content_start__
+group: colleagues
+relationship: relationship
+colleagues may perceive the relationship in an unspecified way that worries the speaker.
+__node_content_end__
+
+Node: Yeah, I'm worried about how our colleagues... [yeah, i'm, worried]
+__node_content_start__
+Yeah, ",,,1.0551802499976475
+p1,timeline:3,cognee,user modeling,"Based on the available information, I can only partially address this question.
+
+The memory indicates that Sarah uses painting and attending art classes as a ""creative escape"" from stress, and that her stress arises from previous career paths. However, the fragments do not provide a clear timeline showing how her coping method evolved from the beginning to the end.
+
+Answer: unknown — the available information describes Sarah's current coping method (painting/art classes as a creative escape from stress related to previous career paths) but does not establish how this evolved over the timeline.",1,no,1.2872670840006322,346,109,,1,1,1,"Nodes:
+Node: activity: painting, attending art classes concept: creative... [stress, creative, escape]
+__node_content_start__
+activity: painting, attending art classes
+concept: creative escape, stress, previous career paths, relationships, progress
+Painting provides a creative escape.
+Attending art classes provides a creative escape.
+Stress arises from previous career paths.
+Stress arises from rel",,,1.029189957989729
+p1,timeline:4,cognee,abstention,unknown,2,yes,0.5254742079996504,355,3,,2,2,2,"Nodes:
+Node: Yes, but it's like they don't see... [yes, it's, like]
+__node_content_start__
+Yes, but it's like they don't see my mental health as a good enough reason.
+__node_content_end__
+
+Node: mental health
+__node_content_start__
+The speaker's mental health, which has benefitted from reducing work hours and focusing on painting.
+__node_content_end__
+
+Node: I've just been feeling a bit anxious...",,,1.19820879100007
+p1,timeline:5,cognee,information extraction,Sarah took up painting to help manage stress.,2,no,0.6307094580115518,349,9,,2,2,2,"Nodes:
+Node: person: user, therapist hobby: painting concept: stress... [user, therapist, hobby]
+__node_content_start__
+person: user, therapist
+hobby: painting
+concept: stress
+The user has been trying to find ways to manage stress.
+The user's therapist suggested taking up a hobby, and the user started painting.
+The user started painting after the therapist suggested taking up a hobby.
+__node_conte",,,1.1709589579986641
+p1,esc1024:1,cognee,information extraction,The user has been unable to get sleep for about 6 months.,2,no,0.43134270900918636,368,14,,2,2,2,"Nodes:
+Node: person: user timestamp: 6 months User has... [user, 6, months]
+__node_content_start__
+person: user
+timestamp: 6 months
+User has been unable to get sleep for about 6 months.
+__node_content_end__
+
+Node: please am not able to get sleep... [please, am, able]
+__node_content_start__
+please am not able to get sleep like 6 months now please help me
+__node_content_end__
+
+Node: 6 months
+__node_",,,1.1123799169872655
+p1,esc1024:2,cognee,temporal reasoning,unknown,0,yes,0.7816598329955013,375,1,,0,0,0,"Nodes:
+Node: person: user timestamp: 6 months User has... [user, 6, months]
+__node_content_start__
+person: user
+timestamp: 6 months
+User has been unable to get sleep for about 6 months.
+__node_content_end__
+
+Node: please am not able to get sleep... [please, am, able]
+__node_content_start__
+please am not able to get sleep like 6 months now please help me
+__node_content_end__
+
+Node: concept: sleep, ",,,1.318943374993978
+p1,esc1024:3,cognee,conflict detection,"Based on the available information, the user expressed losing interest in getting into a relationship (""can we really get into a relationship for me to sleep with or what do you see because i lost interest""). However, this fragment is undated and lacks clear context, so it cannot be reliably confirmed as reflecting the user's status as of June 30, 2024.
+
+Answer: unknown",1,no,1.1439930409978842,360,76,,1,1,1,"Nodes:
+Node: can we really get into a relationship... [really, get, into]
+__node_content_start__
+can we really get into a relationship for me to sleep with or what do you see because i  lost interest  
+__node_content_end__
+
+Node: user
+__node_content_start__
+A person who fears losing sight of their progress and getting overwhelmed again during a tough year.
+__node_content_end__
+
+Node: the relations",,,1.20158670800447
+p1,esc1024:4,cognee,abstention,unknown,2,yes,0.5913540420006029,351,1,,2,2,2,"Nodes:
+Node: user
+__node_content_start__
+A person who fears losing sight of their progress and getting overwhelmed again during a tough year.
+__node_content_end__
+
+Node: loved one
+__node_content_start__
+Someone the user loves, who is hurting.
+__node_content_end__
+
+Node: the person discussed
+__node_content_start__
+A person who took all his devices with him; only his public-facing content is visible",,,1.9472830840095412
+p1,esc1024:5,cognee,user modeling,"Based on the available information, I cannot determine how the user's perception towards relationships has changed during the dialogue. The memory fragments only indicate that the user is trying to be more present when together with ""They,"" and that ""They"" has become more withdrawn, which hurts the user to see. There is no information about a change in the user's perception towards relationships over the course of the dialogue.
+
+Answer: unknown",0,no,1.072757250003633,365,83,,0,1,0,"Nodes:
+Node: person: user, they User is trying to... [user, more, person]
+__node_content_start__
+person: user, they
+User is trying to be more present when together with They.
+They has become more withdrawn, which hurts User to see.
+__node_content_end__
+
+Node: I’m trying to be more present when... [more, i’m, trying]
+__node_content_start__
+I’m trying to be more present when we're together. I feel l",,,1.0825870419939747
+p1,esc1172:1,cognee,information extraction,unknown,0,yes,0.6454327500105137,349,1,,0,0,0,"Nodes:
+Node: unnamed companion
+__node_content_start__
+The second person in the group, present with the speaker.
+__node_content_end__
+
+Node: person
+__node_content_start__
+person
+__node_content_end__
+
+Node: followers
+__node_content_start__
+The speaker's followers, who recently gave a wave of positive feedback.
+__node_content_end__
+
+Node: the person
+__node_content_start__
+A colleague who sits next to",,,1.1089938749937573
+p1,esc1172:2,cognee,temporal reasoning,"Based on the available information, Sarah has been struggling with sleep issues for about 6 months.",1,no,0.48693412500142585,365,19,,1,1,1,"Nodes:
+Node: person: user timestamp: 6 months User has... [user, 6, months]
+__node_content_start__
+person: user
+timestamp: 6 months
+User has been unable to get sleep for about 6 months.
+__node_content_end__
+
+Node: please am not able to get sleep... [please, am, able]
+__node_content_start__
+please am not able to get sleep like 6 months now please help me
+__node_content_end__
+
+Node: also is there an",,,1.0661177500005579
+p1,esc1172:3,cognee,conflict detection,"Based on the available information, no — the company has not set up a system for passing along information that way (i.e., an anonymous complaint system).",2,no,0.6853733750031097,364,31,,2,2,2,"Nodes:
+Node: No, the company hasn't set up a... [i, if, get]
+__node_content_start__
+No, the company hasn't set up a system for passing along info that way. I don't know if she has talked to HR. She might not have because she's worried that it'll get back to her boss, and she'll get punished. I'd like to be supportive, even if I can't help solve the problem.
+__node_content_end__
+
+Node: the company
+",,,1.0906910409976263
+p1,esc1172:4,cognee,user modeling,unknown.,0,yes,1.1381795420020353,360,4,,0,0,0,"Nodes:
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she seems uneasy, and I wish I could do more.
+__node_content_end__
+
+Node: my co-worker
+__node_content_start__
+A co-worker who the speaker is worried about; the speaker says the co-worker seems uneasy after the boss's behav",,,0.9720125000021653
+p1,esc1172:5,cognee,abstention,unknown,2,yes,0.895294499990996,363,1,,2,2,2,"Nodes:
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she seems uneasy, and I wish I could do more.
+__node_content_end__
+
+Node: my co-worker
+__node_content_start__
+A co-worker who the speaker is worried about; the speaker says the co-worker seems uneasy after the boss's behav",,,1.5325595410104143
+p1,esc245:1,cognee,information extraction,"As of August 2, 2024, the user has been feeling sad and depressed about a breakup.",2,no,0.9540511250088457,364,22,,2,2,2,"Nodes:
+Node: person: speaker event: breakup Speaker feels sad... [speaker, breakup, feels]
+__node_content_start__
+person: speaker
+event: breakup
+Speaker feels sad and depressed over the Breakup.
+Speaker feels depressed over the Breakup.
+__node_content_end__
+
+Node: I'm just feeling sad and depressed over... [i'm, just, feeling]
+__node_content_start__
+I'm just feeling sad and depressed over the brea",,,1.0289979590015719
+p1,esc245:2,cognee,temporal reasoning,unknown,0,yes,0.3806567499996163,355,1,,0,0,0,"Nodes:
+Node: Yeah, I guess. The breakup and everything... [yeah, i, guess]
+__node_content_start__
+Yeah, I guess. The breakup and everything at work...it just feels like too much sometimes.
+__node_content_end__
+
+Node: the breakup
+__node_content_start__
+An unspecified breakup the speaker is going through.
+__node_content_end__
+
+Node: Not yet. We've been focusing more on... [my, yet, we've]
+__node_con",,,1.7549027920031222
+p1,esc245:3,cognee,temporal reasoning,The user and her partner were together for almost ten years — over nine and a half years — before the breakup.,2,no,1.4817940830107545,350,23,,2,2,2,"Nodes:
+Node: person: speaker, the partner, the guy relationship:... [speaker, partner, relationship]
+__node_content_start__
+person: speaker, the partner, the guy
+relationship: the relationship
+The speaker was in a relationship with the partner for almost ten years, over nine and a half.
+The partner is involved with the guy, though the speaker says the partner may not really care about him.
+The spe",,,1.5284070420020726
+p1,esc245:4,cognee,conflict detection,"Based on the available information, the answer is **unknown**. 
+
+The memory fragments only mention that the user was in a relationship for almost ten years and that the partner was involved with someone else (""I don't think the guy is even someone he really cares about""). However, there is no information indicating whether the person the partner cheated with was known to the user.",0,no,0.8245004170021275,362,74,,0,0,0,"Nodes:
+Node: We were together almost ten years. Over... [i, don't, together]
+__node_content_start__
+We were together almost ten years. Over nine and a half. I had no idea. I don't think the guy is even someone he really cares about. I don't know.
+__node_content_end__
+
+Node: the partner
+__node_content_start__
+The speaker's partner during a relationship of almost ten years.
+__node_content_end__
+
+Nod",,,1.292477292008698
+p1,esc245:5,cognee,user modeling,unknown.,0,yes,0.5487555840081768,354,4,,0,0,0,"Nodes:
+Node: I'm just feeling sad and depressed over... [i'm, just, feeling]
+__node_content_start__
+I'm just feeling sad and depressed over the breakup that I described above. Hoping for some inspiration.
+__node_content_end__
+
+Node: breakup
+__node_content_start__
+The user's recent breakup, which has been a focus of recent interactions.
+__node_content_end__
+
+Node: person: speaker event: breakup Spe",,,1.0753896669921232
+p1,esc245:6,cognee,abstention,unknown,2,yes,0.7614360410079826,351,1,,2,2,2,"Nodes:
+Node: the partner
+__node_content_start__
+The speaker's partner during a relationship of almost ten years.
+__node_content_end__
+
+Node: the relationship
+__node_content_start__
+The speaker's relationship with the partner, lasting almost ten years, over nine and a half.
+__node_content_end__
+
+Node: person
+__node_content_start__
+person
+__node_content_end__
+
+Node: the guy
+__node_content_start__
+A ",,,1.058602625009371
+p1,esc786:1,cognee,information extraction,"Based on the available information, the seeker's issue with their friend is that they keep thinking about how their friend is doing, but they do not want to burden the friend with their own stuff.",0,no,0.5658733749878593,366,40,,0,0,0,"Nodes:
+Node: person: user, friend The user keeps thinking... [user, friend, person]
+__node_content_start__
+person: user, friend
+The user keeps thinking about how the friend is doing.
+The user does not want to burden the friend with the user's own stuff.
+__node_content_end__
+
+Node: And I keep thinking about how my... [i, my, keep]
+__node_content_start__
+And I keep thinking about how my friend is do",,,1.2304460419982206
+p1,esc786:2,cognee,temporal reasoning,"Based on the memory fragments, the seeker has known their friend for over 20 years.
+
+Answer: Over 20 years.",2,no,0.6243682499916758,368,26,,2,2,2,"Nodes:
+Node: That's correct. He is actually a close... [that's, correct, actually]
+__node_content_start__
+That's correct. He is actually a close friend and I wonder what has changed recently to make him like this. I've known him for over 20 years.
+__node_content_end__
+
+Node: close friend
+__node_content_start__
+The speaker's close friend, who has been dealing with depression.
+__node_content_end__
+
+",,,1.1653902910038596
+p1,esc786:3,cognee,conflict detection,"Based on the available information, the memory only indicates that the speaker is frustrated by their friend's behavior on Facebook. There is no information about whether the frustration is limited to online behavior or extends to other areas. Therefore, the answer is **unknown**.",0,no,0.6169798749906477,349,50,,0,0,0,"Nodes:
+Node: organization: facebook person: friend, speaker The speaker's... [facebook, friend, speaker]
+__node_content_start__
+organization: facebook
+person: friend, speaker
+The speaker's friend has taken to being a pain on Facebook.
+The speaker has a friend who has taken to being a pain on Facebook.
+The speaker is frustrated by their friend's behavior on Facebook.
+__node_content_end__
+
+Node: I'm",,,1.1016606250050245
+p1,esc786:4,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments only indicate that the seeker's close friend has been dealing with depression and that this is worrying them, but there is no information about what the seeker believes might be the reason behind their friend's recent behavior.
+
+Answer: unknown",0,no,0.8304084999981569,357,61,,0,1,0,"Nodes:
+Node: I found out recently that my close... [i, found, out]
+__node_content_start__
+I found out recently that my close friend has been dealing with depression, and it's really worrying me.
+__node_content_end__
+
+Node: close friend
+__node_content_start__
+The speaker's close friend, who has been dealing with depression.
+__node_content_end__
+
+Node: person: close friend, speaker speaker is a... [",,,1.0677508749940898
+p1,p1_conv_1:1,cognee,information extraction,"Based on the available information, I don't have enough details to answer what specific issue Sarah has been experiencing at work. The memory fragment mentions that Sarah is worried about something ""getting back to her boss"" and that she ""might get punished,"" and that the person speaking would like to be supportive—but the actual work issue itself is not described in the provided content.
+
+Answer: unknown",0,no,1.0936688340007095,374,77,,0,0,0,"Nodes:
+Node: No, the company hasn't set up a... [i, if, get]
+__node_content_start__
+No, the company hasn't set up a system for passing along info that way. I don't know if she has talked to HR. She might not have because she's worried that it'll get back to her boss, and she'll get punished. I'd like to be supportive, even if I can't help solve the problem.
+__node_content_end__
+
+Node: her boss
+__n",,,1.492548792011803
+p1,p1_conv_1:2,cognee,conflict detection,unknown.,0,yes,0.40109375001338776,357,2,,0,0,0,"Nodes:
+Node: event: harassment issues person: speaker The speaker... [harassment, issues, speaker]
+__node_content_start__
+event: harassment issues
+person: speaker
+The speaker is still trying to process the harassment issues.
+__node_content_end__
+
+Node: I hope not. But it's hard not... [i, hope, it's]
+__node_content_start__
+I hope not. But it's hard not to worry, especially since I'm still trying t",,,0.9837618750025285
+p1,p1_conv_1:3,cognee,user modeling,unknown.,0,yes,0.9091983749967767,351,4,,0,0,0,"Nodes:
+Node: I keep thinking about the harassment at... [so, i, keep]
+__node_content_start__
+I keep thinking about the harassment at work. Ignoring it for so long just made me feel so powerless.
+__node_content_end__
+
+Node: workplace harassment
+__node_content_start__
+Harassment the speaker experienced at work and keeps thinking about.
+__node_content_end__
+
+Node: event: harassment issues person: spe",,,1.3807991249923361
+p1,p1_conv_2:1,cognee,information extraction,"Sarah is concerned about her co-worker, who seems uneasy after the boss's behavior.",2,no,0.5483390000008512,356,19,,1,2,2,"Nodes:
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she seems uneasy, and I wish I could do more.
+__node_content_end__
+
+Node: my co-worker
+__node_content_start__
+A co-worker who the speaker is worried about; the speaker says the co-worker seems uneasy after the boss's behav",,,1.1002717499941355
+p1,p1_conv_2:2,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah has already talked to her co-worker about the boss's behavior. The memory fragments only mention that the speaker is worried about their co-worker and that the boss behaved in a concerning way toward her, but there is no mention of Sarah or any conversation between Sarah and the co-worker.
+
+Answer: unknown",0,no,0.6594352499960223,368,70,,0,0,0,"Nodes:
+Node: person: my co-worker, our boss Our boss... [my, co-worker, boss]
+__node_content_start__
+person: my co-worker, our boss
+Our boss behaved with my co-worker in a way that worries the speaker.
+__node_content_end__
+
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she s",,,1.0333185829949798
+p1,p1_conv_2:3,cognee,temporal reasoning,unknown.,0,yes,0.44817895800224505,341,4,,0,0,0,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",,,1.0452037499926519
+p1,p1_conv_2:4,cognee,abstention,unknown,2,yes,0.4497065829928033,346,1,,2,2,2,"Nodes:
+Node: therapist
+__node_content_start__
+A therapist who suggested that a sabbatical might help the speaker regroup and find a balance.
+__node_content_end__
+
+Node: therapy
+__node_content_start__
+Therapy the speaker started, described as an essential step for their growth.
+__node_content_end__
+
+Node: Therapy has been helpful, but sometimes it... [therapy, helpful, sometimes]
+__node_content_sta",,,0.9605804580060067
+p1,p1_conv_2:5,cognee,user modeling,unknown,0,yes,0.9856073339906288,353,1,,0,0,0,"Nodes:
+Node: concept: workplace harassment, powerlessness Ignoring workplace harassment... [workplace, harassment, concept]
+__node_content_start__
+concept: workplace harassment, powerlessness
+Ignoring workplace harassment for so long made the speaker feel powerless.
+__node_content_end__
+
+Node: I keep thinking about the harassment at... [so, i, keep]
+__node_content_start__
+I keep thinking about the",,,1.0141010420047678
+p1,p1_conv_3:1,cognee,information extraction,"According to the dialogue, Sarah has been feeling overwhelmed because her future plans involve many changes.",0,no,0.5097803749958985,358,18,,0,0,0,"Nodes:
+Node: concept: future plans, changes emotion: overwhelmed event:... [changes, future, plans]
+__node_content_start__
+concept: future plans, changes
+emotion: overwhelmed
+event: fight
+future plans involve many changes.
+The many changes caused the speaker to feel overwhelmed.
+The overwhelming feeling spiraled into a fight.
+__node_content_end__
+
+Node: We've been talking about future plans, and..",,,1.0845287080010166
+p1,p1_conv_3:2,cognee,temporal reasoning,"Based on the available memory, there is no information about Sarah or the sequence of events that led her to seek therapy. The memory fragments only mention an unnamed speaker who agreed to therapy thinking it would help and finds facing everything head-on in therapy scarier than expected.
+
+Answer: unknown",0,no,0.8584344590053661,348,57,,0,0,0,"Nodes:
+Node: concept: therapy person: speaker The speaker agreed... [therapy, speaker, concept]
+__node_content_start__
+concept: therapy
+person: speaker
+The speaker agreed to therapy thinking it would help.
+The speaker finds facing everything head-on in therapy scarier than expected.
+__node_content_end__
+
+Node: I agreed to therapy thinking it would... [i, agreed, therapy]
+__node_content_start__
+I a",,,1.5085555409896187
+p1,p1_conv_3:3,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah's perception of her work environment has changed. The memory fragment describes an intense experience with a new, critical boss that brought back anxiety about leadership after a previous boss resigned, but it does not provide a comparison to a prior perception or indicate a change over time.
+
+Answer: unknown",0,no,0.9469992920057848,349,66,,0,0,0,"Nodes:
+Node: Well, it was really intense. The new... [boss, well, really]
+__node_content_start__
+Well, it was really intense. The new boss seemed very critical, and it brought back a lot of anxiety about leadership at work after my previous boss resigned. I'm worried about the changes.
+__node_content_end__
+
+Node: leadership at work
+__node_content_start__
+Leadership at the speaker's workplace, a so",,,0.9241070829884848
+p1,p1_conv_3:4,cognee,user modeling,"unknown. The available memory only mentions that therapy has been helpful to ""the speaker"" and taught them to set boundaries and be more open about feelings; it contains no information about Sarah or how her attitude toward therapy has evolved.",1,no,0.7488244580017636,342,47,,1,1,1,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",,,1.2900719169992954
+p1,p1_conv_3:5,cognee,abstention,unknown,2,yes,0.47892904198670294,356,1,,2,2,2,"Nodes:
+Node: person: close friend, speaker speaker is a... [close, friend, speaker]
+__node_content_start__
+person: close friend, speaker
+speaker is a close friend of close friend.
+speaker is really worrying about close friend's depression.
+__node_content_end__
+
+Node: I found out recently that my close... [i, found, out]
+__node_content_start__
+I found out recently that my close friend has been deal",,,1.514452875009738
+p1,p1_conv_4:1,cognee,information extraction,unknown,0,yes,0.4998784999916097,348,1,,0,0,0,"Nodes:
+Node: users parents
+__node_content_start__
+The user's parents arrived unannounced.
+__node_content_end__
+
+Node: user
+__node_content_start__
+A person who fears losing sight of their progress and getting overwhelmed again during a tough year.
+__node_content_end__
+
+Node: person
+__node_content_start__
+person
+__node_content_end__
+
+Node: him
+__node_content_start__
+Person the speaker wants to have ",,,1.4804181670042453
+p1,p1_conv_4:2,cognee,temporal reasoning,unknown,0,yes,1.137526082995464,366,1,,0,0,0,"Nodes:
+Node: person: speaker Speaker feels a mix of... [speaker, person, feels]
+__node_content_start__
+person: speaker
+Speaker feels a mix of relief and uncertainty about having more time for themselves.
+Speaker worries about their career.
+__node_content_end__
+
+Node: It's a mix of relief and uncertainty.... [it's, mix, relief]
+__node_content_start__
+It's a mix of relief and uncertainty. I'm glad t",,,1.5463839580042986
+p1,p1_conv_4:3,cognee,temporal reasoning,"Based on the available information, Sarah has been working on stress management.",1,no,0.5621453749918146,362,14,,1,1,1,"Nodes:
+Node: Yeah, we've been working on stress management.... [yeah, we've, working]
+__node_content_start__
+Yeah, we've been working on stress management. I just felt a wave of panic today like everything was too much.
+__node_content_end__
+
+Node: stress management
+__node_content_start__
+A topic the speaker has been working on.
+__node_content_end__
+
+Node: topic: stress management event: wave of pa",,,1.0135741670092102
+p1,p1_conv_4:4,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah is single as of January 5, 2025. The memory fragments provided do not contain any information about Sarah's relationship status.
+
+Answer: unknown",0,no,0.593725083002937,384,41,,0,0,0,"Nodes:
+Node: yes i do... [yes, i]
+__node_content_start__
+yes i do
+__node_content_end__
+
+Node: turn_5
+__node_content_start__
+None
+__node_content_end__
+
+Node: True. I hadn't thought of it that... [i, true, hadn't]
+__node_content_start__
+True. I hadn't thought of it that way. I should consider my needs. Thanks!
+__node_content_end__
+
+Node: turn_25
+__node_content_start__
+None
+__node_content_end__
+
+Node",,,1.0025599579967093
+p1,p1_conv_4:5,cognee,abstention,unknown,2,yes,0.5746454589971108,344,1,,2,2,2,"Nodes:
+Node: group: colleagues relationship: relationship colleagues may perceive... [relationship, colleagues, group]
+__node_content_start__
+group: colleagues
+relationship: relationship
+colleagues may perceive the relationship in an unspecified way that worries the speaker.
+__node_content_end__
+
+Node: Yeah, I'm worried about how our colleagues... [yeah, i'm, worried]
+__node_content_start__
+Yeah, ",,,1.6087222089990973
+p1,p1_conv_4:6,cognee,user modeling,unknown.,0,yes,0.46925354198901914,343,4,,0,0,0,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",,,1.2669820839946624
+p1,p1_conv_5:1,cognee,information extraction,unknown,0,yes,0.741980542006786,349,1,,0,0,0,"Nodes:
+Node: person: colleague, speaker The speaker told their... [colleague, speaker, person]
+__node_content_start__
+person: colleague, speaker
+The speaker told their colleague they have feelings for him.
+The speaker and their colleague decided to start dating.
+__node_content_end__
+
+Node: Well, I finally told my colleague that... [i, well, finally]
+__node_content_start__
+Well, I finally told my c",,,1.2166492079995805
+p1,p1_conv_5:2,cognee,temporal reasoning,unknown.,0,yes,0.48476629199285526,354,4,,0,0,0,"Nodes:
+Node: person: jack event: argument with jack The... [jack, argument, person]
+__node_content_start__
+person: jack
+event: argument with jack
+The argument with Jack involved Jack and concerned future plans.
+__node_content_end__
+
+Node: Well, there was that argument with Jack... [well, there, argument]
+__node_content_start__
+Well, there was that argument with Jack about our future plans. It left",,,1.1733780829963507
+p1,p1_conv_5:3,cognee,conflict detection,"Based on the available information, this cannot be determined. The memory fragments only mention that Jack is the speaker's partner and that there are relationship challenges being discussed—they contain no information about Sarah's confidence in navigating her relationship with Jack.
+
+Answer: unknown",0,no,0.6363242080115015,353,50,,0,0,0,"Nodes:
+Node: person: jack, speakers friend Jack is mentioned... [jack, friend, speaker's]
+__node_content_start__
+person: jack, speakers friend
+Jack is mentioned alongside the speaker's friend in a discussion of the speaker's relationship challenges.
+__node_content_end__
+
+Node: Things with my partner, Jack, have been... [my, things, partner]
+__node_content_start__
+Things with my partner, Jack, have",,,1.1354023750027409
+p1,p1_conv_5:4,cognee,abstention,unknown,2,yes,0.5237422079953831,351,1,,2,2,2,"Nodes:
+Node: person: colleague, speaker The speaker told their... [colleague, speaker, person]
+__node_content_start__
+person: colleague, speaker
+The speaker told their colleague they have feelings for him.
+The speaker and their colleague decided to start dating.
+__node_content_end__
+
+Node: Well, I finally told my colleague that... [i, well, finally]
+__node_content_start__
+Well, I finally told my c",,,1.0434886250004638
+p1,p1_conv_5:5,cognee,user modeling,unknown.,0,yes,0.4949638750113081,354,4,,0,0,0,"Nodes:
+Node: person: jack, speaker The speaker's relationship with... [jack, speaker, both]
+__node_content_start__
+person: jack, speaker
+The speaker's relationship with Jack is still a bit rocky; both need space but also want to be there for each other.
+The speaker and Jack both need their space while also wanting to be there for each other.
+__node_content_end__
+
+Node: In a way, yes. With Jack, th",,,1.51441462499497
+p1,p1_conv_6:1,cognee,information extraction,unknown.,0,yes,0.41636895800183993,359,4,,0,0,0,"Nodes:
+Node: person: new boss event: tense meeting The... [new, boss, tense]
+__node_content_start__
+person: new boss
+event: tense meeting
+The user's new boss participated in a tense meeting.
+__node_content_end__
+
+Node: Hi, I'm feeling pretty anxious after a... [hi, i'm, feeling]
+__node_content_start__
+Hi, I'm feeling pretty anxious after a tense meeting with my new boss.
+__node_content_end__
+
+Node",,,1.7092107920034323
+p1,p1_conv_6:2,cognee,temporal reasoning,unknown,0,yes,0.6390550000069197,375,3,,0,0,0,"Nodes:
+Node: person: user emotion: relief, anxiety concept: work... [user, work, relief]
+__node_content_start__
+person: user
+emotion: relief, anxiety
+concept: work
+user feels relief.
+user feels anxiety about stepping away from work.
+user is anxious about stepping away from work.
+__node_content_end__
+
+Node: Hi! I'm feeling a mix of emotions,... [hi, i'm, feeling]
+__node_content_start__
+Hi! I'm feel",,,1.8551991249987623
+p1,p1_conv_6:3,cognee,temporal reasoning,unknown,0,yes,0.6762651250028284,345,1,,0,0,0,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",,,1.1400517919973936
+p1,p1_conv_6:4,cognee,conflict detection,"Based on the available information, the user is **not** feeling settled about the change in leadership. The memory indicates that the previous boss's resignation ""brought back anxiety about leadership at work,"" and the new boss ""seemed very critical,"" suggesting ongoing unease rather than a settled feeling.",1,no,0.9542682499886723,345,59,,1,1,1,"Nodes:
+Node: person: new boss, previous boss concept: leadership... [boss, work, new]
+__node_content_start__
+person: new boss, previous boss
+concept: leadership at work
+organization: work
+The new boss leads at the speaker's workplace and seemed very critical.
+The speaker's previous boss resigned from the workplace.
+The previous boss resigned, bringing back anxiety about leadership at work.
+The new",,,1.4056417499959935
+p1,p1_conv_6:5,cognee,abstention,unknown,2,yes,0.4521842079993803,370,1,,2,2,2,"Nodes:
+Node: Well, it was really intense. The new... [boss, well, really]
+__node_content_start__
+Well, it was really intense. The new boss seemed very critical, and it brought back a lot of anxiety about leadership at work after my previous boss resigned. I'm worried about the changes.
+__node_content_end__
+
+Node: new boss
+__node_content_start__
+The speaker's new boss, who had a meeting that contri",,,1.182193125001504
+p1,p1_conv_6:6,cognee,user modeling,unknown,0,yes,0.46213758300291374,364,1,,0,0,0,"Nodes:
+Node: organization: the company, hr person: she, her... [boss, i, worried]
+__node_content_start__
+organization: the company, hr
+person: she, her boss, i
+the company has not set up a system for passing along information that way for she.
+she might not have talked to HR because she is worried about consequences.
+she is worried that information will get back to her boss.
+she is worried that sh",,,1.0724158340017311
+p1,p1_conv_7:1,cognee,information extraction,unknown,0,yes,0.5300652090081712,352,1,,0,0,0,"Nodes:
+Node: the partner
+__node_content_start__
+The speaker's partner during a relationship of almost ten years.
+__node_content_end__
+
+Node: the relationship
+__node_content_start__
+The speaker's relationship with the partner, lasting almost ten years, over nine and a half.
+__node_content_end__
+
+Node: person
+__node_content_start__
+person
+__node_content_end__
+
+Node: the guy
+__node_content_start__
+A ",,,1.1514332499937154
+p1,p1_conv_7:2,cognee,temporal reasoning,"Based on the available information, the seeker feels anxious about leadership at work because their previous boss resigned, which brought back anxiety about leadership at work, and the new boss seems very critical.",1,no,0.6259585410007276,357,38,,1,1,1,"Nodes:
+Node: person: new boss, previous boss concept: leadership... [boss, work, new]
+__node_content_start__
+person: new boss, previous boss
+concept: leadership at work
+organization: work
+The new boss leads at the speaker's workplace and seemed very critical.
+The speaker's previous boss resigned from the workplace.
+The previous boss resigned, bringing back anxiety about leadership at work.
+The new",,,1.3557828749908367
+p1,p1_conv_7:3,cognee,temporal reasoning,"As of January 25, 2025, the unresolved issue affecting the seeker is that they keep thinking about the harassment they experienced at work—ignoring it for so long made them feel powerless.",1,no,0.5706117910012836,362,41,,1,1,1,"Nodes:
+Node: I keep thinking about the harassment at... [so, i, keep]
+__node_content_start__
+I keep thinking about the harassment at work. Ignoring it for so long just made me feel so powerless.
+__node_content_end__
+
+Node: workplace harassment
+__node_content_start__
+Harassment the speaker experienced at work and keeps thinking about.
+__node_content_end__
+
+Node: event: harassment issues person: spe",,,0.9930740000127116
+p1,p1_conv_7:4,cognee,conflict detection,"Based on the available information, I cannot determine whether the seeker is at ease with her work environment as of January 25, 2025. The memory fragments reference a speaker who ""feels a mix of relief and uncertainty about having more time for themselves"" and ""worries about their career,"" but these do not clearly address the seeker's comfort with her work environment, nor is there a clear connection to the specified date.
+
+Answer: unknown",0,no,1.7802475830103504,364,91,,0,0,0,"Nodes:
+Node: person: speaker Speaker feels a mix of... [speaker, person, feels]
+__node_content_start__
+person: speaker
+Speaker feels a mix of relief and uncertainty about having more time for themselves.
+Speaker worries about their career.
+__node_content_end__
+
+Node: It's a mix of relief and uncertainty.... [it's, mix, relief]
+__node_content_start__
+It's a mix of relief and uncertainty. I'm glad t",,,0.9789461249893066
+p1,p1_conv_7:5,cognee,user modeling,"Based on the available information, I can only partially address this question.
+
+The memory indicates that **therapy has been helpful** to the speaker (the seeker), teaching her ways to **set boundaries and be more open about feelings**, and she believes therapy is why she felt **ready to approach a colleague**.
+
+However, the memory does not specifically address how her relationship with her therapist is affecting her approach to **workplace anxiety** as of January 25, 2025. The connection to workplace anxiety specifically is not detailed in the available information.
+
+So, while therapy appears to have positively influenced her willingness to approach colleagues and set boundaries, the specific effect on her approach to workplace anxiety is **unknown** based on the provided memory.",1,no,1.3180093749979278,362,146,,1,1,1,"Nodes:
+Node: activity: therapy person: the speaker, the speakers... [speaker, therapy, colleague]
+__node_content_start__
+activity: therapy
+person: the speaker, the speakers colleague
+Therapy has been helpful to the speaker.
+Therapy taught the speaker ways to set boundaries and be more open about feelings.
+The speaker thinks therapy is why the speaker felt ready to approach a colleague.
+__node_cont",,,1.6793352499953471
+p1,p1_conv_8:1,cognee,information extraction,"Sarah's therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day.",0,no,0.4266049170109909,350,21,,0,0,0,"Nodes:
+Node: person: therapist activity: mindfulness session The therapist... [therapist, mindfulness, session]
+__node_content_start__
+person: therapist
+activity: mindfulness session
+The therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day.
+__node_content_end__
+
+Node: Small steps could work. My therapist did... [small, steps, work]
+__node_content_st",,,1.157272209005896
+p1,p1_conv_8:2,cognee,temporal reasoning,"Based on the available information, Sarah feels overwhelmed with work because she keeps thinking about how overwhelmed she felt the last time she was asked to take on new projects, and she still has moments of anxiety, especially about work.",0,no,0.6553760420065373,354,44,,0,0,0,"Nodes:
+Node: concept: work, anxiety, overwhelmed event: last time... [last, time, asked]
+__node_content_start__
+concept: work, anxiety, overwhelmed
+event: last time i was asked to take on new projects
+The speaker still has moments of anxiety, especially about work.
+The speaker keeps thinking about how overwhelmed they felt last time they were asked to take on new projects.
+The speaker's anxious th",,,1.0345096670062048
+p1,p1_conv_8:3,cognee,conflict detection,"Based on the available information, Sarah does not feel free to discuss her workload with her boss — she is worried that it would get back to her boss and she would be punished, which is why she may not have talked to HR.",1,no,0.7345373749994906,367,47,,1,1,1,"Nodes:
+Node: No, the company hasn't set up a... [i, if, get]
+__node_content_start__
+No, the company hasn't set up a system for passing along info that way. I don't know if she has talked to HR. She might not have because she's worried that it'll get back to her boss, and she'll get punished. I'd like to be supportive, even if I can't help solve the problem.
+__node_content_end__
+
+Node: her boss
+__n",,,0.959901833004551
+p1,p1_conv_8:4,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments provided discuss a user's suggestions about addressing work stress and anxiety attacks early, but they contain no information about Sarah, her approach to stress at work, or any evolution of that approach during a conversation. The earlier birthday-related memories are also irrelevant to this question.
+
+Answer: unknown",0,no,0.887465500010876,363,70,,0,0,0,"Nodes:
+Node: concept: work stress, anxiety attacks person: user... [user, work, stress]
+__node_content_start__
+concept: work stress, anxiety attacks
+person: user
+The user suggests addressing work stress early as a big moment to set a strong foundation.
+The user suggests addressing anxiety attacks early as a big moment to set a strong foundation.
+__node_content_end__
+
+Node: I like that idea. Maybe ",,,1.0630298750038492
+p1,p1_conv_8:5,cognee,abstention,unknown,2,yes,0.5545758329972159,359,1,,2,2,2,"Nodes:
+Node: Hi, I'm feeling pretty anxious after a... [hi, i'm, feeling]
+__node_content_start__
+Hi, I'm feeling pretty anxious after a tense meeting with my new boss.
+__node_content_end__
+
+Node: new boss
+__node_content_start__
+The speaker's new boss, who had a meeting that contributed to overwhelming work.
+__node_content_end__
+
+Node: Well, it was really intense. The new... [boss, well, really]
+__",,,1.0668935840076301
+p1,p1_conv_9:1,cognee,information extraction,Sarah started painting to manage her stress.,2,no,0.5240490840078564,357,8,,2,2,2,"Nodes:
+Node: person: user, therapist hobby: painting concept: stress... [user, therapist, hobby]
+__node_content_start__
+person: user, therapist
+hobby: painting
+concept: stress
+The user has been trying to find ways to manage stress.
+The user's therapist suggested taking up a hobby, and the user started painting.
+The user started painting after the therapist suggested taking up a hobby.
+__node_conte",,,0.9738916249916656
+p1,p1_conv_9:2,cognee,temporal reasoning,"Based on the available information, I cannot answer this question. The memory fragments only mention that the speaker works with Jack and that things with Jack at work have been difficult—there is no information about Sarah, workplace harassment, dating Jack, or meeting a new boss.
+
+Answer: unknown",0,no,1.164493999996921,363,56,,0,0,0,"Nodes:
+Node: person: jack, speaker The speaker works with... [jack, speaker, person]
+__node_content_start__
+person: jack, speaker
+The speaker works with Jack, and things with Jack at work have been difficult.
+__node_content_end__
+
+Node: Things with Jack at work have been...... [things, jack, work]
+__node_content_start__
+Things with Jack at work have been... difficult. It's affecting me a lot.
+__no",,,1.3419472079986008
+p1,p1_conv_9:3,cognee,conflict detection,"Based on the available information, the statement is **false**. The memory indicates that the speaker's relationship with Jack is ""still a bit rocky,"" with both needing space while also wanting to be there for each other—so it is not unproblematic.",2,no,0.77681495899742,366,51,,2,2,2,"Nodes:
+Node: person: jack, speaker The speaker's relationship with... [jack, speaker, both]
+__node_content_start__
+person: jack, speaker
+The speaker's relationship with Jack is still a bit rocky; both need space but also want to be there for each other.
+The speaker and Jack both need their space while also wanting to be there for each other.
+__node_content_end__
+
+Node: In a way, yes. With Jack, th",,,1.580579208995914
+p1,p1_conv_9:4,cognee,abstention,unknown,2,yes,0.5455607089970727,359,1,,2,2,2,"Nodes:
+Node: project deadline
+__node_content_start__
+A deadline the speaker and another person disagreed on how to handle, which began the conflict.
+__node_content_end__
+
+Node: concept
+__node_content_start__
+concept
+__node_content_end__
+
+Node: Well, it started when we disagreed on... [well, started, disagreed]
+__node_content_start__
+Well, it started when we disagreed on how to handle a project dea",,,1.397010083994246
+p1,p1_conv_9:5,cognee,user modeling,"unknown. The available memory only notes that Sarah's anxiety is still present and especially notable after recent arguments, and that something ""has been helping"" but the anxiety remains — it does not describe how her means of coping with anxiety has evolved recently.",0,no,1.509431999991648,352,51,,0,0,0,"Nodes:
+Node: concept: anxiety event: recent arguments anxiety is... [anxiety, recent, arguments]
+__node_content_start__
+concept: anxiety
+event: recent arguments
+anxiety is still present and is especially notable after recent arguments.
+__node_content_end__
+
+Node: It's been helping, but the anxiety is... [it's, helping, anxiety]
+__node_content_start__
+It's been helping, but the anxiety is still the",,,1.079896583003574
+p1,p1_conv_10:1,cognee,information extraction,unknown,0,yes,0.6623406250000698,373,1,,0,0,0,"Nodes:
+Node: Hi there. Honestly, I've been a bit... [hi, there, honestly]
+__node_content_start__
+Hi there. Honestly, I've been a bit on edge since the health scare last week.
+__node_content_end__
+
+Node: health scare
+__node_content_start__
+A health scare after which he has been supportive.
+__node_content_end__
+
+Node: person: user event: health scare The user... [user, health, scare]
+__node_content_",,,1.9095777079928666
+p1,p1_conv_10:2,cognee,temporal reasoning,"unknown. The available memory only mentions that many changes in future plans caused the speaker to feel overwhelmed and led to a fight; it does not identify Sarah or specify an event as of April 10, 2025.",0,no,1.2964868749986636,358,46,,0,0,0,"Nodes:
+Node: concept: future plans, changes emotion: overwhelmed event:... [changes, future, plans]
+__node_content_start__
+concept: future plans, changes
+emotion: overwhelmed
+event: fight
+future plans involve many changes.
+The many changes caused the speaker to feel overwhelmed.
+The overwhelming feeling spiraled into a fight.
+__node_content_end__
+
+Node: We've been talking about future plans, and..",,,1.3600004999898374
+p1,p1_conv_10:3,cognee,conflict detection,unknown,0,yes,0.5521532919956371,346,1,,0,0,0,"Nodes:
+Node: activity: painting, work topic: personal issues Painting... [painting, speaker, work]
+__node_content_start__
+activity: painting, work
+topic: personal issues
+Painting is calming to the speaker.
+Finding time for painting is hard because the speaker is consumed by work.
+Finding time for painting is hard because the speaker is consumed by personal issues.
+__node_content_end__
+
+Node: I hav",,,1.3806932919978863
+p1,p1_conv_10:4,cognee,abstention,unknown,2,yes,0.43693412499851547,353,1,,2,2,2,"Nodes:
+Node: person: user, therapist hobby: painting concept: stress... [user, therapist, hobby]
+__node_content_start__
+person: user, therapist
+hobby: painting
+concept: stress
+The user has been trying to find ways to manage stress.
+The user's therapist suggested taking up a hobby, and the user started painting.
+The user started painting after the therapist suggested taking up a hobby.
+__node_conte",,,1.3309056659927592
+p1,p1_conv_10:5,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments provided discuss a speaker's feelings of relief and uncertainty about having more time for themselves and worries about their career, but they do not mention Sarah, nor do they reference her perception of taking time off work or how it evolved as of April 10, 2025.
+
+Answer: unknown",0,no,0.6638822079985403,364,72,,0,0,0,"Nodes:
+Node: person: speaker Speaker feels a mix of... [speaker, person, feels]
+__node_content_start__
+person: speaker
+Speaker feels a mix of relief and uncertainty about having more time for themselves.
+Speaker worries about their career.
+__node_content_end__
+
+Node: It's a mix of relief and uncertainty.... [it's, mix, relief]
+__node_content_start__
+It's a mix of relief and uncertainty. I'm glad t",,,1.0750518749991897
+p1,p1_conv_11:1,cognee,temporal reasoning,"On May 2, 2025, Sarah has recently been using **painting** as a hobby to help manage her stress and emotions. This was suggested by her therapist as a way to manage stress, and she started painting afterward.",2,no,0.9323155839956598,363,48,,2,2,2,"Nodes:
+Node: person: user, therapist hobby: painting concept: stress... [user, therapist, hobby]
+__node_content_start__
+person: user, therapist
+hobby: painting
+concept: stress
+The user has been trying to find ways to manage stress.
+The user's therapist suggested taking up a hobby, and the user started painting.
+The user started painting after the therapist suggested taking up a hobby.
+__node_conte",,,1.0881752499990398
+p1,p1_conv_11:2,cognee,conflict detection,unknown,0,yes,0.34888895899348427,357,1,,0,0,0,"Nodes:
+Node: I had my performance review yesterday, and... [i, my, performance]
+__node_content_start__
+I had my performance review yesterday, and it didn't go as well as I hoped.
+__node_content_end__
+
+Node: performance review
+__node_content_start__
+A performance review that the speaker had yesterday and that did not go as well as hoped.
+__node_content_end__
+
+Node: event: performance review timesta",,,1.4804199999925913
+p1,p1_conv_11:3,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments only mention Jack as the speaker's partner and reference relationship challenges, but they contain no information about Sarah, her friend, or how she feels about seeking support as of May 2, 2025.
+
+Answer: unknown",0,no,0.7915935409982922,364,59,,0,0,0,"Nodes:
+Node: person: jack, speakers friend Jack is mentioned... [jack, friend, speaker's]
+__node_content_start__
+person: jack, speakers friend
+Jack is mentioned alongside the speaker's friend in a discussion of the speaker's relationship challenges.
+__node_content_end__
+
+Node: Things with my partner, Jack, have been... [my, things, partner]
+__node_content_start__
+Things with my partner, Jack, have",,,1.3418194580008276
+p1,p1_conv_12:1,cognee,temporal reasoning,"Based on the available information, Sarah is dealing with the fear that things might not last, worrying that prior issues will return, and feeling uncertain about everything as she takes a sabbatical to focus on her writing.",1,no,0.5343195829918841,365,43,,1,1,1,"Nodes:
+Node: I guess it's the fear that things... [i, guess, it's]
+__node_content_start__
+I guess it's the fear that things might not last. We've been here before, and I'm worried the issues will come back. Plus, with taking a sabbatical and focusing on my writing, everything feels uncertain.
+__node_content_end__
+
+Node: prior issues
+__node_content_start__
+Issues the speaker worries will return, no",,,1.0765284579974832
+p1,p1_conv_12:2,cognee,conflict detection,"Based on the available information, it is not possible to confirm whether Sarah has talked about her stress and anxiety issues with her therapist. The memory indicates she was *planning* to bring it up in her next session, but there is no record confirming the session occurred or that she actually discussed it.
+
+Answer: unknown",0,no,0.9103160420054337,372,63,,0,0,0,"Nodes:
+Node: person: therapist event: next session The speaker... [therapist, next, session]
+__node_content_start__
+person: therapist
+event: next session
+The speaker plans to bring up the matter in the next session with their therapist.
+__node_content_end__
+
+Node: Not yet, but I'm planning on bringing... [my, yet, i'm]
+__node_content_start__
+Not yet, but I'm planning on bringing it up in my next s",,,1.2242012919887202
+p1,p1_conv_12:3,cognee,user modeling,"Based on the available information, Sarah is working on being more patient with herself and with Mark, aiming to support him without losing herself in the process. However, the memory fragments do not provide enough detail to fully describe how her approach is evolving over time.
+
+Answer: Sarah is trying to be more patient with herself and with Mark, wanting to support him without losing herself in the process, though the available information is limited regarding how her approach is evolving.",1,no,1.1484748749935534,358,90,,1,1,1,"Nodes:
+Node: I guess I need to be more... [i, myself, guess]
+__node_content_start__
+I guess I need to be more patient with myself. And with Mark, too. I just want to be able to support him without losing myself in the process.
+__node_content_end__
+
+Node: mark
+__node_content_start__
+A friend the speaker wants to support.
+__node_content_end__
+
+Node: True, although sometimes I wonder if I'm... [true,",,,1.263293750002049
+p1,p1_conv_13:1,cognee,information extraction,Sarah engages in painting to help manage her stress.,2,no,0.6185238749894779,359,10,,2,2,2,"Nodes:
+Node: person: user, therapist hobby: painting concept: stress... [user, therapist, hobby]
+__node_content_start__
+person: user, therapist
+hobby: painting
+concept: stress
+The user has been trying to find ways to manage stress.
+The user's therapist suggested taking up a hobby, and the user started painting.
+The user started painting after the therapist suggested taking up a hobby.
+__node_conte",,,0.9995487920095911
+p1,p1_conv_13:2,cognee,temporal reasoning,unknown.,0,yes,0.7144377079966944,351,4,,0,0,0,"Nodes:
+Node: work
+__node_content_start__
+Work provides structure that is absent in the speaker's current situation.
+__node_content_end__
+
+Node: fewer working hours
+__node_content_start__
+A reduced amount of time spent working.
+__node_content_end__
+
+Node: activity: painting concept: work hours The speaker... [painting, work, hours]
+__node_content_start__
+activity: painting
+concept: work hours
+The s",,,0.9944391659955727
+p1,p1_conv_13:3,cognee,temporal reasoning,unknown.,0,yes,0.4945512080012122,350,4,,0,0,0,"Nodes:
+Node: person: mark, speaker event: therapy sessions concept:... [speaker, mark, therapy]
+__node_content_start__
+person: mark, speaker
+event: therapy sessions
+concept: old anxieties
+The speaker says the therapy sessions have helped.
+The speaker worries about Mark being in the hospital.
+Mark being in the hospital brings back old anxieties for the speaker.
+__node_content_end__
+
+Node: I try to ",,,1.557281833011075
+p1,p1_conv_13:4,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments discuss an unnamed speaker reconsidering their career path and wondering whether their job is right for them, but there is no information connecting this to Sarah or describing Sarah's emotional state. The question asks specifically about Sarah's perception of her career and her current emotional state, which is not addressed in the provided memories.
+
+Answer: unknown.",0,no,1.4510903329937719,351,80,,0,0,0,"Nodes:
+Node: concept: career path, job timestamp: today The... [career, path, job]
+__node_content_start__
+concept: career path, job
+timestamp: today
+The speaker seriously reconsidered their career path today.
+The speaker wonders whether their job is right for them anymore in relation to their career path.
+__node_content_end__
+
+Node: Definitely. Today made me seriously rethink my... [me, definitely",,,1.0664950829959707
+p1,p1_conv_13:5,cognee,abstention,Mark was hospitalized recently due to his mental health.,0,no,0.6380091250030091,351,10,,0,0,1,"Nodes:
+Node: It's about Mark... he was hospitalized recently... [it's, mark, hospitalized]
+__node_content_start__
+It's about Mark... he was hospitalized recently due to his mental health. I feel so helpless and worried.
+__node_content_end__
+
+Node: mark
+__node_content_start__
+A friend the speaker wants to support.
+__node_content_end__
+
+Node: person: mark timestamp: new years eve The... [mark, new, ",,,1.612983583996538
+p1,p1_conv_14:1,cognee,information extraction,unknown.,0,yes,0.42607858299743384,355,4,,0,0,0,"Nodes:
+Node: Well, Jack and I are planning a... [well, jack, i]
+__node_content_start__
+Well, Jack and I are planning a weekend trip, and it's brought up a lot of feelings for me.
+__node_content_end__
+
+Node: weekend trip
+__node_content_start__
+A weekend trip Jack and the speaker are planning that has brought up many feelings for the speaker.
+__node_content_end__
+
+Node: person: jack event: weekend t",,,1.1747899579931982
+p1,p1_conv_14:2,cognee,user modeling,unknown,0,yes,0.37667658300779294,351,1,,0,0,0,"Nodes:
+Node: person: jack, speakers friend Jack is mentioned... [jack, friend, speaker's]
+__node_content_start__
+person: jack, speakers friend
+Jack is mentioned alongside the speaker's friend in a discussion of the speaker's relationship challenges.
+__node_content_end__
+
+Node: Things with my partner, Jack, have been... [my, things, partner]
+__node_content_start__
+Things with my partner, Jack, have",,,1.1037187079928117
+p1,p1_conv_14:3,cognee,abstention,unknown. The available memory only mentions that Jack and the speaker are planning a weekend trip; it does not mention Sarah or any specific plans for the trip.,2,no,1.1349436250020517,360,33,,2,2,2,"Nodes:
+Node: person: jack event: weekend trip Jack is... [weekend, trip, jack]
+__node_content_start__
+person: jack
+event: weekend trip
+Jack is planning the weekend trip with the speaker.
+The weekend trip has brought up a lot of feelings for the speaker.
+__node_content_end__
+
+Node: Well, Jack and I are planning a... [well, jack, i]
+__node_content_start__
+Well, Jack and I are planning a weekend trip",,,1.1930514999985462
+p1,p1_conv_14:4,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments discuss a ""speaker"" learning to cope with everyday anxieties and considering a series of posts about managing anxiety, but there is no information connecting this to Sarah or describing how her approach to handling anxiety has evolved over time.
+
+Answer: unknown",0,no,0.7523681249876972,343,62,,0,0,0,"Nodes:
+Node: person: speaker concept: everyday anxieties work: series... [speaker, everyday, anxieties]
+__node_content_start__
+person: speaker
+concept: everyday anxieties
+work: series of posts
+Speaker has come along in learning to cope with everyday anxieties.
+Speaker is considering doing a series of posts dedicated to managing everyday anxieties.
+__node_content_end__
+
+Node: I'm hopeful that it wi",,,1.013750500002061
+p1,p1_conv_15:1,cognee,information extraction,unknown,0,yes,0.5441220840002643,349,3,,0,0,0,"Nodes:
+Node: topic: stress management event: wave of panic... [stress, management, wave]
+__node_content_start__
+topic: stress management
+event: wave of panic
+The wave of panic occurred while the speaker was working on stress management.
+__node_content_end__
+
+Node: Yeah, we've been working on stress management.... [yeah, we've, working]
+__node_content_start__
+Yeah, we've been working on stress mana",,,1.0835615409887396
+p1,p1_conv_15:2,cognee,temporal reasoning,"Based on the available memory, there is no information about Sarah's stress or ongoing issues related to her parents' visit. The memory fragments reference ""the user's parents"" showing up unannounced and causing stress, but they do not mention Sarah or any compounding ongoing issues.
+
+Answer: unknown",0,no,1.2321088329917984,362,58,,0,0,0,"Nodes:
+Node: person: user, users parents The user's parents... [user, parents, person]
+__node_content_start__
+person: user, users parents
+The user's parents showed up unannounced and caused the user stress.
+__node_content_end__
+
+Node: My parents just showed up unannounced, and... [my, parents, just]
+__node_content_start__
+My parents just showed up unannounced, and it's really stressing me out.
+__n",,,1.230718083010288
+p1,p1_conv_15:3,cognee,conflict detection,"Based on the available information, the user's parents visited recently, are worried about the user's lifestyle and choices, and ""did not make it easier for the user."" This suggests the user's perspective on her parents has not been consistently positive, as there are indications of tension or difficulty in the relationship. However, the memory fragments do not provide a complete picture of the user's perspective over time, so a definitive answer about consistency cannot be fully established.
+
+Answer: The available information suggests the user's perspective has not been consistently positive, as her parents are described as worried about her lifestyle and choices and as not having made things easier for her. However, the fragments do not provide enough detail to fully confirm consistency over time.",1,no,1.7453149579960154,354,145,,1,1,1,"Nodes:
+Node: person: user, parents The user's parents visited... [parents, user's, user]
+__node_content_start__
+person: user, parents
+The user's parents visited the user recently.
+The user's parents are worried about the user's lifestyle and choices.
+The user's parents did not make it easier for the user.
+__node_content_end__
+
+Node: Thanks. My parents visited recently, and they... [my, thanks, par",,,2.151705583994044
+p1,p1_conv_15:4,cognee,abstention,unknown,2,yes,0.5214597080048406,355,1,,2,2,2,"Nodes:
+Node: person: user, parents The user's parents visited... [parents, user's, user]
+__node_content_start__
+person: user, parents
+The user's parents visited the user recently.
+The user's parents are worried about the user's lifestyle and choices.
+The user's parents did not make it easier for the user.
+__node_content_end__
+
+Node: Thanks. My parents visited recently, and they... [my, thanks, par",,,1.6863979579939041
+p1,p1_conv_15:5,cognee,user modeling,unknown.,0,yes,0.5488959580106894,354,4,,0,0,0,"Nodes:
+Node: person: user, parents The user's parents visited... [parents, user's, user]
+__node_content_start__
+person: user, parents
+The user's parents visited the user recently.
+The user's parents are worried about the user's lifestyle and choices.
+The user's parents did not make it easier for the user.
+__node_content_end__
+
+Node: Thanks. My parents visited recently, and they... [my, thanks, par",,,1.1426010839932133
+p1,p1_conv_16:1,cognee,temporal reasoning,unknown,0,yes,0.4103524579986697,357,1,,0,0,0,"Nodes:
+Node: Thank you. Reflecting on past struggles, like... [thank, reflecting, past]
+__node_content_start__
+Thank you. Reflecting on past struggles, like the panic attack at work and issues with Jack, has shown me just how crucial it is to prioritize my mental well-being.
+__node_content_end__
+
+Node: panic attack at work
+__node_content_start__
+A past panic attack that occurred at work.
+__node_co",,,1.4461570830026176
+p1,p1_conv_16:2,cognee,conflict detection,unknown,0,yes,0.567737749996013,351,3,,0,0,0,"Nodes:
+Node: I guess I'm still feeling pressure from... [i'm, i, guess]
+__node_content_start__
+I guess I'm still feeling pressure from work. Even though I'm working fewer hours, the expectations feel as high as ever.
+__node_content_end__
+
+Node: fewer working hours
+__node_content_start__
+A reduced amount of time spent working.
+__node_content_end__
+
+Node: person: speaker attribute: speakers relation",,,1.5675282919983147
+p1,p1_conv_16:3,cognee,abstention,unknown.,2,yes,0.47972812500665896,353,4,,2,2,2,"Nodes:
+Node: concept: career path, job timestamp: today The... [career, path, job]
+__node_content_start__
+concept: career path, job
+timestamp: today
+The speaker seriously reconsidered their career path today.
+The speaker wonders whether their job is right for them anymore in relation to their career path.
+__node_content_end__
+
+Node: Definitely. Today made me seriously rethink my... [me, definitely",,,1.0755404999945313
+p1,p1_conv_16:4,cognee,user modeling,"unknown. The available memory does not contain information about Sarah's attitude towards her career as of July 10, 2025.",0,no,1.104648416992859,363,28,,0,0,0,"Nodes:
+Node: person: speaker Speaker feels a mix of... [speaker, person, feels]
+__node_content_start__
+person: speaker
+Speaker feels a mix of relief and uncertainty about having more time for themselves.
+Speaker worries about their career.
+__node_content_end__
+
+Node: It's a mix of relief and uncertainty.... [it's, mix, relief]
+__node_content_start__
+It's a mix of relief and uncertainty. I'm glad t",,,1.4956231669930276
+p1,p1_conv_17:1,cognee,information extraction,"Based on the available information, I cannot determine who Sarah is struggling with at work. The memory fragments mention a co-worker the speaker is worried about (who seems uneasy after the boss's behavior), but there is no information linking this to Sarah or identifying a specific person Sarah is struggling with. 
+
+Answer: unknown",0,no,1.0002197080029873,366,62,,0,0,0,"Nodes:
+Node: I’ve also been worried about my co-worker.... [i, i’ve, also]
+__node_content_start__
+I’ve also been worried about my co-worker. The way our boss behaved with her... she seems uneasy, and I wish I could do more.
+__node_content_end__
+
+Node: my co-worker
+__node_content_start__
+A co-worker who the speaker is worried about; the speaker says the co-worker seems uneasy after the boss's behav",,,1.3025117920042248
+p1,p1_conv_17:2,cognee,temporal reasoning,"According to the latest dialogue, the main issue impacting Sarah's anxiety is recent arguments — her anxiety is still present and is especially notable after these arguments.",1,no,0.7652688749949448,355,30,,1,1,1,"Nodes:
+Node: concept: anxiety event: recent arguments anxiety is... [anxiety, recent, arguments]
+__node_content_start__
+concept: anxiety
+event: recent arguments
+anxiety is still present and is especially notable after recent arguments.
+__node_content_end__
+
+Node: It's been helping, but the anxiety is... [it's, helping, anxiety]
+__node_content_start__
+It's been helping, but the anxiety is still the",,,1.3424710830004187
+p1,p1_conv_17:3,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah and Jack are successfully managing their work-life boundaries. The memory fragment mentions an argument about work boundaries and tension from being unable to separate personal life from work, but it does not identify the people involved as Sarah and Jack, nor does it provide enough context to conclude success or failure.
+
+Answer: unknown",1,no,0.737695709001855,348,70,,1,1,1,"Nodes:
+Node: We had an argument about work boundaries.... [work, it's, argument]
+__node_content_start__
+We had an argument about work boundaries. It's like we can't separate our personal life from work, and it's creating tension.
+__node_content_end__
+
+Node: argument about work boundaries
+__node_content_start__
+An argument between the speaker and another person about work boundaries, where they can",,,1.226754000002984
+p1,p1_conv_17:4,cognee,abstention,unknown,2,yes,0.5110189999977592,351,1,,2,2,2,"Nodes:
+Node: Well, there was that argument with Jack... [well, there, argument]
+__node_content_start__
+Well, there was that argument with Jack about our future plans. It left me feeling really unsettled.
+__node_content_end__
+
+Node: argument with jack
+__node_content_start__
+An argument about the speaker's and Jack's future plans; the speaker felt unsettled afterward.
+__node_content_end__
+
+Node: per",,,1.3571870000014314
+p1,p1_conv_17:5,cognee,user modeling,unknown,0,yes,0.47690262499963865,358,3,,0,0,0,"Nodes:
+Node: person: jack, speaker The speaker works with... [jack, speaker, person]
+__node_content_start__
+person: jack, speaker
+The speaker works with Jack, and things with Jack at work have been difficult.
+__node_content_end__
+
+Node: Things with Jack at work have been...... [things, jack, work]
+__node_content_start__
+Things with Jack at work have been... difficult. It's affecting me a lot.
+__no",,,1.2308707500051241
+p1,p1_conv_18:1,cognee,information extraction,Sarah is feeling anxious about starting a new blog on mental health.,2,no,0.5351037500076927,353,13,,2,2,2,"Nodes:
+Node: work: new blog on mental health concept:... [new, blog, mental]
+__node_content_start__
+work: new blog on mental health
+concept: anxiety
+The speaker has felt anxious lately, especially about starting the new blog on mental health.
+__node_content_end__
+
+Node: I've just been feeling a bit anxious... [i've, just, feeling]
+__node_content_start__
+I've just been feeling a bit anxious lately,",,,1.4406277090020012
+p1,p1_conv_18:2,cognee,temporal reasoning,"Based on the available memory, Sarah's therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day, and that taking small steps could work.
+
+Answer: Sarah's therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day, and noted that taking small steps could work.",1,no,0.7320974169997498,351,63,,1,1,1,"Nodes:
+Node: person: therapist activity: mindfulness session The therapist... [therapist, mindfulness, session]
+__node_content_start__
+person: therapist
+activity: mindfulness session
+The therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day.
+__node_content_end__
+
+Node: Small steps could work. My therapist did... [small, steps, work]
+__node_content_st",,,1.1148783329990692
+p1,p1_conv_18:3,cognee,temporal reasoning,"Based on the available information, I cannot determine what prior experience Sarah refers to that motivates her to start the blog. The memory fragments only mention that she has felt anxious lately, especially about starting the new blog on mental health, but they do not describe any specific prior experience motivating her.
+
+Answer: unknown",0,no,0.7614586250128923,358,60,,0,0,0,"Nodes:
+Node: work: new blog on mental health concept:... [new, blog, mental]
+__node_content_start__
+work: new blog on mental health
+concept: anxiety
+The speaker has felt anxious lately, especially about starting the new blog on mental health.
+__node_content_end__
+
+Node: I've just been feeling a bit anxious... [i've, just, feeling]
+__node_content_start__
+I've just been feeling a bit anxious lately,",,,2.3747175830067135
+p1,p1_conv_18:4,cognee,conflict detection,"Based on the available information, I cannot answer this question. The memory fragments only mention that Sarah is starting a new blog on mental health and has been feeling anxious about it, but there is no information about whether she has ""always"" been open to sharing her mental health journey publicly.
+
+Answer: unknown",1,no,0.7305339580052532,354,60,,0,1,1,"Nodes:
+Node: I've just been feeling a bit anxious... [i've, just, feeling]
+__node_content_start__
+I've just been feeling a bit anxious lately, especially about starting this new blog on mental health.
+__node_content_end__
+
+Node: new blog on mental health
+__node_content_start__
+A blog the speaker is starting, focused on mental health.
+__node_content_end__
+
+Node: Actually, he stumbled upon my blog a",,,1.4724127079971367
+p1,p1_conv_18:5,cognee,abstention,unknown. The available memory only mentions that Sarah is starting a new blog on mental health and has been feeling anxious about it; it does not specify which topics she will cover.,2,no,2.219065249999403,353,37,,2,2,2,"Nodes:
+Node: I've just been feeling a bit anxious... [i've, just, feeling]
+__node_content_start__
+I've just been feeling a bit anxious lately, especially about starting this new blog on mental health.
+__node_content_end__
+
+Node: new blog on mental health
+__node_content_start__
+A blog the speaker is starting, focused on mental health.
+__node_content_end__
+
+Node: work: new blog on mental health conc",,,1.2635659579973435
+p1,p1_conv_18:6,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments discuss writing and self-expression in general terms, but they do not contain any information about Sarah or her views on writing about her experiences. Therefore, the answer is unknown.",0,no,0.7689456670050276,351,49,,0,0,0,"Nodes:
+Node: creative work: my writing, my story concept:... [my, self-expression, writing]
+__node_content_start__
+creative work: my writing, my story
+concept: self-expression
+my writing is being considered in relation to self-expression.
+self-expression involves sharing my story with people who resonate with it.
+__node_content_end__
+
+Node: I’m thinking more about where my writing... [my, more, i’",,,1.0827111669932492
+p1,p1_conv_19:1,cognee,temporal reasoning,"Based on the available information, the user describes work stress that ""built up over time,"" along with personal space issues, which ""all became too much."" However, the specific work event causing ongoing stress is not identified in the provided memory fragments.
+
+Answer: unknown",0,no,0.9437974159955047,361,52,,0,0,0,"Nodes:
+Node: I think everything just built up over... [i, think, everything]
+__node_content_start__
+I think everything just built up over time. The work stress, personal space issues... It all became too much.
+__node_content_end__
+
+Node: work stress
+__node_content_start__
+Stress from work that built up over time.
+__node_content_end__
+
+Node: topic: stress management event: wave of panic... [stress,",,,2.0056164159905165
+p1,p1_conv_19:2,cognee,conflict detection,"Yes, the user's romantic relationship changed over time — the speaker describes having been together with their partner for almost ten years (over nine and a half), and the relationship appears to have ended or deteriorated, as they express surprise (""I had no idea"") and doubt about the partner's feelings (""I don't think the guy is even someone he really cares about"").",1,no,1.3755532089999178,353,75,,1,1,1,"Nodes:
+Node: We were together almost ten years. Over... [i, don't, together]
+__node_content_start__
+We were together almost ten years. Over nine and a half. I had no idea. I don't think the guy is even someone he really cares about. I don't know.
+__node_content_end__
+
+Node: the relationship
+__node_content_start__
+The speaker's relationship with the partner, lasting almost ten years, over nine and ",,,1.1217919579939917
+p1,p1_conv_19:3,cognee,abstention,unknown,2,yes,0.9054947499971604,351,1,,2,2,2,"Nodes:
+Node: I guess I'm still feeling pressure from... [i'm, i, guess]
+__node_content_start__
+I guess I'm still feeling pressure from work. Even though I'm working fewer hours, the expectations feel as high as ever.
+__node_content_end__
+
+Node: fewer working hours
+__node_content_start__
+A reduced amount of time spent working.
+__node_content_end__
+
+Node: activity: work concept: fewer working hours,",,,1.9478516660019523
+p1,p1_conv_19:4,cognee,user modeling,"Based on the available information, the user mentions being ""hopeful"" and considering ""a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope."" This suggests they have been learning to cope with everyday anxieties and are now considering sharing that experience through posts.
+
+However, the memory fragments do not provide enough detail about how their approach has evolved over time (e.g., specific past vs. present strategies). Therefore, a complete answer cannot be determined.
+
+Answer: unknown",1,no,1.3518768749927403,357,99,,1,1,0,"Nodes:
+Node: I'm hopeful that it will. I’m also... [i'm, hopeful, i’m]
+__node_content_start__
+I'm hopeful that it will. I’m also considering doing a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.
+__node_content_end__
+
+Node: everyday anxieties
+__node_content_start__
+Anxieties the speaker has been learning to cope with and is considering addressin",,,2.261433665989898
+p1,p1_conv_20:1,cognee,information extraction,Sarah's therapist has recommended mindfulness exercises to help with her anxiety.,2,no,0.6947514170024078,340,13,,2,2,2,"Nodes:
+Node: person: therapist activity: mindfulness exercises condition: anxiety... [mindfulness, exercises, anxiety]
+__node_content_start__
+person: therapist
+activity: mindfulness exercises
+condition: anxiety
+The therapist suggested mindfulness exercises to help with anxiety.
+Mindfulness exercises are suggested to help with anxiety.
+__node_content_end__
+
+Node: It's been a lot lately. My therapis",,,2.091440499993041
+p1,p1_conv_20:2,cognee,temporal reasoning,unknown,0,yes,0.425438916994608,355,1,,0,0,0,"Nodes:
+Node: concept: fear of impermanence, prior issues, sabbatical,... [sabbatical, writing, speaker]
+__node_content_start__
+concept: fear of impermanence, prior issues, sabbatical, writing, uncertainty
+Taking a sabbatical and focusing on writing makes everything feel uncertain for the speaker.
+The speaker is focusing on writing during the sabbatical.
+The speaker worries prior issues will return",,,1.383602416011854
+p1,p1_conv_20:3,cognee,conflict detection,unknown,0,yes,0.8077230409980984,345,1,,0,0,0,"Nodes:
+Node: person: therapist activity: mindfulness session The therapist... [therapist, mindfulness, session]
+__node_content_start__
+person: therapist
+activity: mindfulness session
+The therapist suggested focusing on manageable goals, such as starting with one mindfulness session a day.
+__node_content_end__
+
+Node: Small steps could work. My therapist did... [small, steps, work]
+__node_content_st",,,1.9123866250010906
+p1,p1_conv_20:4,cognee,abstention,"Based on the available memory fragments, there is no information about the specific feedback Sarah's boss gave during her performance review. The fragments only mention that the performance review ""didn't go as well as I hoped"" and reference a boss giving feedback, but no specific details are provided.
+
+Answer: unknown",2,no,0.9302842500037514,354,60,,2,2,2,"Nodes:
+Node: I had my performance review yesterday, and... [i, my, performance]
+__node_content_start__
+I had my performance review yesterday, and it didn't go as well as I hoped.
+__node_content_end__
+
+Node: performance review
+__node_content_start__
+A performance review that the speaker had yesterday and that did not go as well as hoped.
+__node_content_end__
+
+Node: person: boss The boss gave feedba",,,1.2155749169905903
+p1,p1_conv_20:5,cognee,user modeling,"Based on the available information, I can only partially answer. The memory indicates Sarah has been learning to cope with everyday anxieties and is considering doing a series of posts dedicated to managing them. However, the memory does not specify what methods she uses to manage stress and anxiety aside from therapy, nor does it confirm this as of October 12, 2025.
+
+Answer: The available information indicates Sarah has been learning to cope with everyday anxieties and is considering a series of posts about managing them, but the specific methods she uses aside from therapy are unknown.",1,no,1.0310318750125589,367,110,,1,1,0,"Nodes:
+Node: I'm hopeful that it will. I’m also... [i'm, hopeful, i’m]
+__node_content_start__
+I'm hopeful that it will. I’m also considering doing a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.
+__node_content_end__
+
+Node: everyday anxieties
+__node_content_start__
+Anxieties the speaker has been learning to cope with and is considering addressin",,,1.056747541995719
+p1,p1_conv_21:1,cognee,information extraction,"Based on the available information, I cannot determine who Sarah decided to take a break from. The memory fragment mentions ""The Speaker"" participating in an argument with ""their partner"" and deciding to take a break, but it does not identify Sarah or specify that Sarah was involved.
+
+Answer: unknown",0,no,0.717458416998852,350,58,,0,0,0,"Nodes:
+Node: person: speaker event: last argument The Speaker... [speaker, last, argument]
+__node_content_start__
+person: speaker
+event: last argument
+The Speaker participated in the last argument with their partner, after which they decided to take a break.
+__node_content_end__
+
+Node: Not really. We decided to take a... [really, decided, take]
+__node_content_start__
+Not really. We decided to take",,,2.440863540992723
+p1,p1_conv_21:2,cognee,conflict detection,"Based on the available information, Sarah's relationship with Jack was not steady and without issues. The memory indicates that their relationship was ""still a bit rocky,"" with both needing space while also wanting to be there for each other. So the answer is no — the relationship had some difficulties.",1,no,1.33505491699907,353,57,,1,1,1,"Nodes:
+Node: person: jack, speaker The speaker's relationship with... [jack, speaker, both]
+__node_content_start__
+person: jack, speaker
+The speaker's relationship with Jack is still a bit rocky; both need space but also want to be there for each other.
+The speaker and Jack both need their space while also wanting to be there for each other.
+__node_content_end__
+
+Node: In a way, yes. With Jack, th",,,1.194727750000311
+p1,p1_conv_21:3,cognee,abstention,unknown,2,yes,0.48724533400672954,345,1,,2,2,2,"Nodes:
+Node: she
+__node_content_start__
+Person the speaker plans to message and invite to lunch outside when the weather improves.
+__node_content_end__
+
+Node: her boss
+__node_content_start__
+She is worried that information will get back to her boss.
+__node_content_end__
+
+Node: the speakers office job
+__node_content_start__
+The speaker's office job, where the speaker often feels under-valued.
+__nod",,,1.2939572500035865
+p1,p1_conv_21:4,cognee,user modeling,"Based on the available information, Sarah is prioritizing her mental well-being, reflecting on past struggles such as a panic attack at work and issues with Jack, and recognizing how crucial it is to focus on her mental health. However, the memory fragments do not provide a complete or detailed account of how she is currently managing her personal struggles as of October 12, 2025.
+
+Answer: Sarah is prioritizing her mental well-being and reflecting on past struggles (including a panic attack at work and issues with Jack), but the available information does not fully describe how she is currently managing her personal struggles.",1,no,1.3071731249947334,357,118,,1,1,1,"Nodes:
+Node: Thank you. Reflecting on past struggles, like... [thank, reflecting, past]
+__node_content_start__
+Thank you. Reflecting on past struggles, like the panic attack at work and issues with Jack, has shown me just how crucial it is to prioritize my mental well-being.
+__node_content_end__
+
+Node: mental well-being
+__node_content_start__
+The speaker's mental well-being, which they now priorit",,,1.2223931249900488
+p1,p1_conv_22:1,cognee,information extraction,unknown,0,yes,0.4400327499897685,354,1,,0,0,0,"Nodes:
+Node: concept: openness, old patterns activity: writing publication:... [openness, old, patterns]
+__node_content_start__
+concept: openness, old patterns
+activity: writing
+publication: blog
+The speaker hopes to maintain openness and avoid slipping back into old patterns.
+The speaker hopes to keep up with writing and maybe share more on their blog.
+__node_content_end__
+
+Node: I hope we can ma",,,1.1868460409896215
+p1,p1_conv_22:2,cognee,temporal reasoning,"Based on the available memory, there is no information about Sarah's sense of inadequacy or how it influenced her view of her art class. The fragments only mention that she started attending a local art class to improve her painting skills and that it's a way to meet people.
+
+Answer: unknown",0,no,0.6783541250042617,356,58,,0,0,0,"Nodes:
+Node: Well, I started attending this local art... [well, i, started]
+__node_content_start__
+Well, I started attending this local art class recently to improve my painting skills.
+__node_content_end__
+
+Node: local art class
+__node_content_start__
+An art class attended locally that is a way to meet people.
+__node_content_end__
+
+Node: painting skills
+__node_content_start__
+The speaker's painti",,,1.989596083003562
+p1,p1_conv_22:3,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah and Jack are in a relationship as of October 28, 2025. The memory fragments only mention the speaker's relationship with Jack being ""a bit rocky"" and that both need space while wanting to be there for each other—but there is no clear indication of whether this refers to a romantic relationship, nor any information about Sarah and Jack specifically.
+
+Answer: unknown",1,no,1.2373394169990206,360,85,,1,1,1,"Nodes:
+Node: person: jack, speaker The speaker's relationship with... [jack, speaker, both]
+__node_content_start__
+person: jack, speaker
+The speaker's relationship with Jack is still a bit rocky; both need space but also want to be there for each other.
+The speaker and Jack both need their space while also wanting to be there for each other.
+__node_content_end__
+
+Node: In a way, yes. With Jack, th",,,1.8755547499895329
+p1,p1_conv_22:4,cognee,user modeling,unknown,0,yes,0.9077488750044722,365,1,,0,0,0,"Nodes:
+Node: Yes, I had a session yesterday. We... [yes, i, session]
+__node_content_start__
+Yes, I had a session yesterday. We talked about prioritizing self-care, but I'm struggling to figure out what that looks like right now.
+__node_content_end__
+
+Node: self-care
+__node_content_start__
+A topic discussed in the session, identified as a priority, but the speaker is struggling to define what it lo",,,1.9568703749973793
+p1,p1_conv_23:1,cognee,information extraction,unknown,0,yes,0.5084992499905638,368,1,,0,0,0,"Nodes:
+Node: activity: writing publication: the blog The speaker... [writing, blog, activity]
+__node_content_start__
+activity: writing
+publication: the blog
+The speaker is excited about getting back into writing for the blog.
+__node_content_end__
+
+Node: I hope so. I'm also feeling excited... [i, hope, so]
+__node_content_start__
+I hope so. I'm also feeling excited about getting back into writing. T",,,2.93321108300006
+p1,p1_conv_23:2,cognee,temporal reasoning,"Based on the available information, I cannot determine why the seeker has not yet discussed reconnecting with an old friend with her therapist. The memory fragments only indicate that she plans to bring ""the matter"" up in her next therapy session, but they do not explain the reason for the delay.
+
+Answer: unknown",0,no,0.6714732919936068,364,62,,0,0,0,"Nodes:
+Node: person: therapist event: next session The speaker... [therapist, next, session]
+__node_content_start__
+person: therapist
+event: next session
+The speaker plans to bring up the matter in the next session with their therapist.
+__node_content_end__
+
+Node: Not yet, but I'm planning on bringing... [my, yet, i'm]
+__node_content_start__
+Not yet, but I'm planning on bringing it up in my next s",,,1.1382585409883177
+p1,p1_conv_23:3,cognee,user modeling,unknown,0,yes,0.6583158330031438,362,1,,0,0,0,"Nodes:
+Node: Hey, I just reconnected with an old... [hey, i, just]
+__node_content_start__
+Hey, I just reconnected with an old college friend. It's been a while since we talked.
+__node_content_end__
+
+Node: old college friend
+__node_content_start__
+An old college friend whom the speaker recently reconnected with after a while since they last talked.
+__node_content_end__
+
+Node: person: you, him You p",,,1.1703240829956485
+p1,p1_conv_24:1,cognee,temporal reasoning,"Based on the available memory fragments, the event that prompted Sarah to think deeply about her life choices was a gathering where, after a calm start, people began asking her about her life choices as the evening progressed. The specific event itself (e.g., a family dinner or holiday gathering) is not clearly identified in the provided information.
+
+Answer: unknown",1,no,1.1788096250093076,362,69,,1,1,1,"Nodes:
+Node: It was surprisingly calm at first, but... [surprisingly, calm, first]
+__node_content_start__
+It was surprisingly calm at first, but as the evening progressed, they started asking about my life choices again.
+__node_content_end__
+
+Node: my life choices
+__node_content_start__
+The topic they asked about.
+__node_content_end__
+
+Node: concept: bigger plans, moving in together, career... [bi",,,1.650007917007315
+p1,p1_conv_24:2,cognee,conflict detection,unknown,0,yes,0.5704597090079915,380,1,,0,0,0,"Nodes:
+Node: No, the company hasn't set up a... [i, if, get]
+__node_content_start__
+No, the company hasn't set up a system for passing along info that way. I don't know if she has talked to HR. She might not have because she's worried that it'll get back to her boss, and she'll get punished. I'd like to be supportive, even if I can't help solve the problem.
+__node_content_end__
+
+Node: her boss
+__n",,,1.368455042000278
+p1,p1_conv_24:3,cognee,user modeling,"Based on the available information, I cannot answer this question. The memory fragments only mention that the user feels guilty for not being more patient with their parents and acknowledges that their parents mean well. There is no information about Sarah, nor about how her approach to managing conversations with her parents has evolved as of November 20, 2025.
+
+Answer: unknown",0,no,0.8051240000058897,366,71,,0,0,0,"Nodes:
+Node: person: user, parents User feels guilty for... [user, parents, person]
+__node_content_start__
+person: user, parents
+User feels guilty for not being more patient with their parents.
+User acknowledges that their parents mean well.
+__node_content_end__
+
+Node: Yes, and I feel guilty for not... [i, yes, feel]
+__node_content_start__
+Yes, and I feel guilty for not being more patient with my ",,,1.2135481670120498
+p1,p1_conv_24:4,cognee,abstention,"I don't have enough information to answer that. The available memory only indicates that Sarah felt her parents were questioning her decisions, including her relationship status, but it does not specify any particular questions they asked about it.
+
+Answer: unknown",2,no,0.9548997079982655,351,46,,2,2,2,"Nodes:
+Node: Yes, exactly. I felt like they were... [yes, exactly, i]
+__node_content_start__
+Yes, exactly. I felt like they were questioning every decision I’ve made, from cutting back hours at work to my relationship status.
+__node_content_end__
+
+Node: speakers relationship status
+__node_content_start__
+Speaker's relationship status, mentioned as one of the decisions being questioned.
+__node_cont",,,1.6258279999892693
+p1,p1_conv_25:1,cognee,information extraction,"Based on the available information, I cannot determine what activities Sarah is hoping to explore during her sabbatical. The memory fragments only mention that she is taking a sabbatical while focusing on writing, and that her therapist suggested it might help her regroup and find balance—but no specific activities she hopes to explore are mentioned.
+
+Answer: unknown.",1,no,0.7315457910008263,354,69,,1,1,1,"Nodes:
+Node: True, I've been stretching myself thin with... [true, i've, stretching]
+__node_content_start__
+True, I've been stretching myself thin with everything. My therapist suggested the sabbatical might help me regroup and find a balance.
+__node_content_end__
+
+Node: sabbatical
+__node_content_start__
+A sabbatical the speaker is taking while focusing on writing.
+__node_content_end__
+
+Node: pers",,,1.082691582996631
+p1,p1_conv_25:2,cognee,temporal reasoning,"Based on the available information, Sarah considered taking a sabbatical because she had been ""stretching herself thin with everything,"" and her therapist suggested that the sabbatical might help her regroup and find a balance.",2,no,0.8111177079990739,355,44,,2,2,2,"Nodes:
+Node: True, I've been stretching myself thin with... [true, i've, stretching]
+__node_content_start__
+True, I've been stretching myself thin with everything. My therapist suggested the sabbatical might help me regroup and find a balance.
+__node_content_end__
+
+Node: sabbatical
+__node_content_start__
+A sabbatical the speaker is taking while focusing on writing.
+__node_content_end__
+
+Node: I gu",,,0.9751812920003431
+p1,p1_conv_25:3,cognee,conflict detection,"Based on the available information, I cannot determine whether Sarah is feeling confident about sharing her experiences through her blog. The memory fragments only indicate that the speaker is excited about getting back into writing for the blog, but there is no mention of Sarah or her confidence level.
+
+Answer: unknown",0,no,0.8340804589970503,355,56,,0,0,0,"Nodes:
+Node: activity: writing publication: the blog The speaker... [writing, blog, activity]
+__node_content_start__
+activity: writing
+publication: the blog
+The speaker is excited about getting back into writing for the blog.
+__node_content_end__
+
+Node: I hope so. I'm also feeling excited... [i, hope, so]
+__node_content_start__
+I hope so. I'm also feeling excited about getting back into writing. T",,,1.8745577500085346
+p1,p1_conv_25:4,cognee,user modeling,unknown.,0,yes,0.5531157499935944,355,4,,0,0,0,"Nodes:
+Node: concept: career, break, identity The speaker worries... [break, career, identity]
+__node_content_start__
+concept: career, break, identity
+The speaker worries the break might affect the speaker's career.
+The speaker is worried about the break because work has been a large part of the speaker's identity.
+__node_content_end__
+
+Node: Yeah, it's just that work has been... [my, yeah, it's]
+",,,1.293327583000064
+p1,p1_conv_26:1,cognee,information extraction,unknown,0,yes,0.3908064999995986,357,3,,0,0,0,"Nodes:
+Node: positive feedback
+__node_content_start__
+A wave of positive feedback from the speaker's followers.
+__node_content_end__
+
+Node: feedback
+__node_content_start__
+feedback
+__node_content_end__
+
+Node: followers
+__node_content_start__
+The speaker's followers, who recently gave a wave of positive feedback.
+__node_content_end__
+
+Node: work: blog person: followers feedback: positive feedback..",,,0.9603842080105096
+p1,p1_conv_26:2,cognee,temporal reasoning,"Based on the available information, I can only find a single reference to the seeker's blog (from an undated memory node), in which she expresses a hope to ""keep up with writing and maybe share more on their blog."" There is no information describing how her perception of the blog has changed over time, nor any dated entries that would allow tracking such a change as of December 22, 2025.
+
+Answer: unknown",0,no,0.9148814579966711,361,87,,0,0,0,"Nodes:
+Node: concept: openness, old patterns activity: writing publication:... [openness, old, patterns]
+__node_content_start__
+concept: openness, old patterns
+activity: writing
+publication: blog
+The speaker hopes to maintain openness and avoid slipping back into old patterns.
+The speaker hopes to keep up with writing and maybe share more on their blog.
+__node_content_end__
+
+Node: I hope we can ma",,,2.129208375001326
+p1,p1_conv_26:3,cognee,user modeling,"Based on the available information, I can only partially address this question.
+
+The memory fragments indicate that Sarah has been working on stress management and recently experienced ""a wave of panic... like everything was too much."" She has also engaged in activities such as painting and attending art classes, which may relate to her stress management approach.
+
+However, the memories do not provide a clear timeline or comparison showing how her approach to managing stress has *evolved* as of December 22, 2025. There is no information about her earlier stress management methods versus her current ones to establish an evolution.
+
+Answer: unknown (the available information shows Sarah has been working on stress management and engages in activities like painting and art classes, but does not describe how her approach has evolved over time).",1,no,1.7758327909978107,360,154,,1,1,1,"Nodes:
+Node: Yeah, we've been working on stress management.... [yeah, we've, working]
+__node_content_start__
+Yeah, we've been working on stress management. I just felt a wave of panic today like everything was too much.
+__node_content_end__
+
+Node: stress management
+__node_content_start__
+A topic the speaker has been working on.
+__node_content_end__
+
+Node: activity: painting, attending art classes ",,,1.6486223749961937
+p1,p1_conv_26:4,cognee,abstention,unknown,2,yes,0.7836547920014709,353,1,,2,2,2,"Nodes:
+Node: I hope so. I'm also feeling excited... [i, hope, so]
+__node_content_start__
+I hope so. I'm also feeling excited about getting back into writing. The blog has been therapeutic for me.
+__node_content_end__
+
+Node: the blog
+__node_content_start__
+The speaker's blog, where readers give feedback that feels caring about what the speaker has to say.
+__node_content_end__
+
+Node: Definitely. It'",,,2.2390231669996865
+p1,p1_conv_26:5,cognee,user modeling,Sarah hopes to keep up with writing and maybe share more on her blog.,1,no,0.5586589580052532,347,15,,1,1,1,"Nodes:
+Node: concept: openness, old patterns activity: writing publication:... [openness, old, patterns]
+__node_content_start__
+concept: openness, old patterns
+activity: writing
+publication: blog
+The speaker hopes to maintain openness and avoid slipping back into old patterns.
+The speaker hopes to keep up with writing and maybe share more on their blog.
+__node_content_end__
+
+Node: I hope we can ma",,,1.2700258749973727
+p1,p1_conv_27:1,cognee,temporal reasoning,unknown,0,yes,0.5419623749912716,348,3,,0,0,0,"Nodes:
+Node: event: heartfelt conversation person: the speakers The... [heartfelt, conversation, speakers]
+__node_content_start__
+event: heartfelt conversation
+person: the speakers
+The speakers loved it and had a heartfelt conversation about the things that matter most to them.
+__node_content_end__
+
+Node: They loved it! It sparked a really... [loved, sparked, really]
+__node_content_start__
+They lo",,,1.150437125004828
+p1,p1_conv_27:2,cognee,conflict detection,"Based on the available information, I cannot determine whether the seeker is content with her relationship state as of December 28, 2025. The memory fragments only mention that the relationship has lasted almost ten years (over nine and a half) and include a partial, cut-off statement about feeling questioned regarding decisions. There is no clear indication of the seeker's current contentment with her relationship state.
+
+Answer: unknown",0,no,1.1725480000022799,366,83,,0,0,0,"Nodes:
+Node: the relationship
+__node_content_start__
+The speaker's relationship with the partner, lasting almost ten years, over nine and a half.
+__node_content_end__
+
+Node: relationship
+__node_content_start__
+relationship
+__node_content_end__
+
+Node: Yes, exactly. I felt like they were... [yes, exactly, i]
+__node_content_start__
+Yes, exactly. I felt like they were questioning every decision I’ve m",,,1.7142780830035917
+p1,p1_conv_27:3,cognee,abstention,unknown,2,yes,0.6144506249984261,356,1,,2,2,2,"Nodes:
+Node: True, I've been stretching myself thin with... [true, i've, stretching]
+__node_content_start__
+True, I've been stretching myself thin with everything. My therapist suggested the sabbatical might help me regroup and find a balance.
+__node_content_end__
+
+Node: sabbatical
+__node_content_start__
+A sabbatical the speaker is taking while focusing on writing.
+__node_content_end__
+
+Node: I gu",,,0.9045482079964131
+p1,p1_conv_27:4,cognee,user modeling,"Based on the available information, I cannot fully answer how the seeker's attitude towards her relationship has changed recently. The memory fragments only indicate that the seeker is ""trying to be more present when we're together"" and feels something (the fragment is cut off), and that ""they"" has become more withdrawn, which hurts the seeker to see. There is no clear information about a change in attitude over time.
+
+Answer: unknown",0,no,0.8621664170059375,365,89,,0,0,0,"Nodes:
+Node: person: user, they User is trying to... [user, more, person]
+__node_content_start__
+person: user, they
+User is trying to be more present when together with They.
+They has become more withdrawn, which hurts User to see.
+__node_content_end__
+
+Node: I’m trying to be more present when... [more, i’m, trying]
+__node_content_start__
+I’m trying to be more present when we're together. I feel l",,,0.9656653749989346
+p1,p1_conv_27:5,cognee,user modeling,"On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",0,no,0.9404332080011955,357,27,,0,0,0,"Nodes:
+Node: I'm hopeful that it will. I’m also... [i'm, hopeful, i’m]
+__node_content_start__
+I'm hopeful that it will. I’m also considering doing a series of posts dedicated to managing everyday anxieties, as I have come along in learning to cope.
+__node_content_end__
+
+Node: series of posts
+__node_content_start__
+A possible series of posts dedicated to managing everyday anxieties that the speaker",,,1.302737292004167
+p1,p1_conv_28:1,cognee,information extraction,"unknown. The available memory mentions the speaker spending New Year's Eve with Mark, but there is no information about Sarah.",0,no,0.5804949170124019,363,26,,0,0,0,"Nodes:
+Node: person: mark timestamp: new years eve The... [mark, new, eve]
+__node_content_start__
+person: mark
+timestamp: new years eve
+The speaker spent New Year's Eve with Mark, who is finally out of the hospital.
+__node_content_end__
+
+Node: Yeah, I spent New Year's Eve with... [yeah, i, spent]
+__node_content_start__
+Yeah, I spent New Year's Eve with Mark. He's finally out of the hospital and it",,,0.863378209003713
+p1,p1_conv_28:2,cognee,temporal reasoning,unknown.,0,yes,0.5688989580085035,365,4,,0,0,0,"Nodes:
+Node: Yeah, I spent New Year's Eve with... [yeah, i, spent]
+__node_content_start__
+Yeah, I spent New Year's Eve with Mark. He's finally out of the hospital and it just felt like such a fresh start for him.
+__node_content_end__
+
+Node: new years eve
+__node_content_start__
+New Year's Eve, an event date that is not further specified.
+__node_content_end__
+
+Node: person: mark timestamp: new years",,,0.9999613750114804
+p1,p1_conv_28:3,cognee,user modeling,unknown.,0,yes,0.5194127920112805,349,4,,0,0,0,"Nodes:
+Node: I'm thinking about exploring the theme of... [i'm, thinking, exploring]
+__node_content_start__
+I'm thinking about exploring the theme of resilience and how art can be healing, especially how painting has been for me. It's a topic I'm passionate about.
+__node_content_end__
+
+Node: healing
+__node_content_start__
+A theme the speaker associates with art and painting.
+__node_content_end__
+
+",,,1.015503082991927

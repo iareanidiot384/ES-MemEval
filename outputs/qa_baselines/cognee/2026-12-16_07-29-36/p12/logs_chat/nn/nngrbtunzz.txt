@@ -1,0 +1,42 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: We have talked a lot, and it... [like, talked, lot]
+__node_content_start__
+We have talked a lot, and it seems like we're both open to supportive friendship. It's nice to feel connected like that.
+__node_content_end__
+
+Node: supportive friendship
+__node_content_start__
+A mutually open, supportive friendship between the speaker and the other person.
+__node_content_end__
+
+Node: concept: 
+
+Question: Has Charlotte been talking about her feelings with others? True or false?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine whether Charlotte has been talking about her feelings with others. The memory fragments reference a conversation about "supportive friendship" and feeling connected, but they do not identify Charlotte or confirm that she has been discussing her feelings with others.
+
+Answer: unknown
+

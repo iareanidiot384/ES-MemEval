@@ -1,0 +1,39 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: Thank you. Reflecting on past struggles, like... [thank, reflecting, past]
+__node_content_start__
+Thank you. Reflecting on past struggles, like the panic attack at work and issues with Jack, has shown me just how crucial it is to prioritize my mental well-being.
+__node_content_end__
+
+Node: mental well-being
+__node_content_start__
+The speaker's mental well-being, which they now priorit
+
+Question: As of October 12, 2025, how is Sarah currently managing her personal struggles?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah is prioritizing her mental well-being, reflecting on past struggles such as a panic attack at work and issues with Jack, and recognizing how crucial it is to focus on her mental health. However, the memory fragments do not provide a complete or detailed account of how she is currently managing her personal struggles as of October 12, 2025.
+
+Answer: Sarah is prioritizing her mental well-being and reflecting on past struggles (including a panic attack at work and issues with Jack), but the available information does not fully describe how she is currently managing her personal struggles.
+

@@ -1,0 +1,41 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: Not really. I spoke briefly to my... [really, i, spoke]
+__node_content_start__
+Not really. I spoke briefly to my therapist about the stress and career concerns, but we haven't gotten into the family stuff yet.
+__node_content_end__
+
+Node: therapist
+__node_content_start__
+The speaker's therapist, with whom the speaker spoke briefly about stress and career concerns.
+__node_content_end__
+
+
+Question: Who is Charlotte's therapist?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine who Charlotte's therapist is. The memory fragments reference "the speaker's therapist" but do not provide a name or identify the therapist as Charlotte's.
+
+Answer: unknown
+

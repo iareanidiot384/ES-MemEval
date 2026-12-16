@@ -1,0 +1,36 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: person: unnamed speaker, unnamed partner timestamp: 5... [unnamed, speaker, partner]
+__node_content_start__
+person: unnamed speaker, unnamed partner
+timestamp: 5 years
+The speaker and the unnamed partner have been together for 5 years.
+The speaker has been in a relationship with the unnamed partner for 5 years.
+The unnamed partner has been in a relationship with the speaker for 5 year
+
+Question: How long had the user been with their partner?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+The user had been with their partner for 5 years.
+

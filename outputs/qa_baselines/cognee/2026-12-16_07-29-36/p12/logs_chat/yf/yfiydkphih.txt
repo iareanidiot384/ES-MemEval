@@ -1,0 +1,34 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Charlotte's approach to handling personal and professional stress evolved?
+Gold Answer: Initially, she struggled with sleep and panic due to work stress, but now she acknowledges overwhelming emotions and considers opening communication with her friend and boss.
+Model Answer: Based on the available information, I can only partially address this question. The memory indicates that Charlotte has been working through stress management techniques in her sessions, but describes this as "a slow process." 
+
+However, the memory fragments do not provide enough detail about how her approach to handling personal and professional stress has *evolved* over time—there is no before-and-after comparison or description of specific changes in her approach. Therefore, a complete answer about the evolution of her stress-handling approach cannot be determined from the available information.
+
+Answer: unknown (the available memory only notes that Charlotte has been working through stress management techniques in her sessions, described as a slow process, but does not provide information about how her approach has evolved).
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 0
+

@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: In which order did the events occur that impacted Charlotte's mental health starting from June 2024?\nGold Answer: 1. Breakup with partner (June 2024), 2. Sadness and depression (June 2024), 3. Sleep issues due to work stress (July 2024), 4. Anxiety about career advancement (August 2024), 5. Concerns about judgment after a staff event (September 2024), 6. Increasing workload leading to panic attack (September 2024), 7. Stress from public criticism affecting sleep (October 2024), 8. Stress about increased work hours (October 2024).\nModel Answer: Based on the available memory fragments, I cannot determine the order of events that impacted Charlotte's mental health starting from June 2024. The only relevant detail is a panic attack at work during \"last fall\" (associated with extended hours), but there is no information establishing a sequence of events beginning in June 2024, nor enough context to confirm this relates to Charlotte's mental health timeline.\n\nAnswer: unknown\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 384,
+          "total_tokens": 391,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvenAUSqTs8jLhuSU0G5wfizOWU3b",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27dff-37cf-76f3-a362-e9d519b52fdb-0",
+      "usage_metadata": {
+        "input_tokens": 384,
+        "output_tokens": 7,
+        "total_tokens": 391,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

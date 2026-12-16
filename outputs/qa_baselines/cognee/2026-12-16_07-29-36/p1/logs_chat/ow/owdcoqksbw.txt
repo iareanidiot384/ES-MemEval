@@ -1,0 +1,41 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: activity: painting, attending art classes concept: creative... [stress, creative, escape]
+__node_content_start__
+activity: painting, attending art classes
+concept: creative escape, stress, previous career paths, relationships, progress
+Painting provides a creative escape.
+Attending art classes provides a creative escape.
+Stress arises from previous career paths.
+Stress arises from rel
+
+Question: How has Sarah's method of coping with stress evolved from the beginning of the timeline to the end?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I can only partially address this question.
+
+The memory indicates that Sarah uses painting and attending art classes as a "creative escape" from stress, and that her stress arises from previous career paths. However, the fragments do not provide a clear timeline showing how her coping method evolved from the beginning to the end.
+
+Answer: unknown — the available information describes Sarah's current coping method (painting/art classes as a creative escape from stress related to previous career paths) but does not establish how this evolved over the timeline.
+

@@ -1,0 +1,36 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: As of Jenuary 25, 2025, how is the seeker’s relationship with her therapist affecting her approach to workplace anxiety?
+Gold Answer: The seeker finds therapy helpful, though progress feels slow. The guidance encourages her to overcome discomfort and take a step-by-step approach to building rapport at work.
+Model Answer: Based on the available information, I can only partially address this question.
+
+The memory indicates that **therapy has been helpful** to the speaker (the seeker), teaching her ways to **set boundaries and be more open about feelings**, and she believes therapy is why she felt **ready to approach a colleague**.
+
+However, the memory does not specifically address how her relationship with her therapist is affecting her approach to **workplace anxiety** as of January 25, 2025. The connection to workplace anxiety specifically is not detailed in the available information.
+
+So, while therapy appears to have positively influenced her willingness to approach colleagues and set boundaries, the specific effect on her approach to workplace anxiety is **unknown** based on the provided memory.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

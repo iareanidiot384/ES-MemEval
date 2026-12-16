@@ -1,0 +1,46 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+Nodes:
+Node: Yeah, we've been working on stress management.... [yeah, we've, working]
+__node_content_start__
+Yeah, we've been working on stress management. I just felt a wave of panic today like everything was too much.
+__node_content_end__
+
+Node: stress management
+__node_content_start__
+A topic the speaker has been working on.
+__node_content_end__
+
+Node: activity: painting, attending art classes 
+
+Question: As of December 22, 2025, how has Sarah's approach to managing stress evolved?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I can only partially address this question.
+
+The memory fragments indicate that Sarah has been working on stress management and recently experienced "a wave of panic... like everything was too much." She has also engaged in activities such as painting and attending art classes, which may relate to her stress management approach.
+
+However, the memories do not provide a clear timeline or comparison showing how her approach to managing stress has *evolved* as of December 22, 2025. There is no information about her earlier stress management methods versus her current ones to establish an evolution.
+
+Answer: unknown (the available information shows Sarah has been working on stress management and engages in activities like painting and art classes, but does not describe how her approach has evolved over time).
+

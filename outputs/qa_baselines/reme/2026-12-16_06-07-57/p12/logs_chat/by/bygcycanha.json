@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser has been trying hard and wishes their efforts were recognized more\nuser tends to struggle with allowing themselves to enjoy good things like recognition\nuser feels stuck at current position while people around them get promoted\nuser received recognition from a higher department for work on an interdepartmental project\nuser recently reconnected with a childhood friend who just moved to Chicago\n\nQuestion: Has Charlotte received any recognition for her work in recent times?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Yes, Charlotte received recognition from a higher department for her work on an interdepartmental project.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 19,
+          "prompt_tokens": 329,
+          "total_tokens": 348,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 201
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "1609edd1-8348-44e0-8783-7f7d7aa00279",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27da8-571e-7171-a38f-2d0483e470a0-0",
+      "usage_metadata": {
+        "input_tokens": 329,
+        "output_tokens": 19,
+        "total_tokens": 348,
+        "input_token_details": {
+          "cache_read": 128
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

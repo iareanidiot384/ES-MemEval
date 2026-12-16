@@ -1,0 +1,40 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user tends to set high standards for themselves and desires change
+user plans to start over somewhere else for their well-being
+user is undergoing therapy and working on allowing themselves to enjoy new experiences
+user has neglected parts of their personal life due to work and plans to rebuild them
+
+Question: What specific changes does Charlotte want to implement in her life?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Charlotte wants to implement the following changes in her life:
+
+- **Start over somewhere else** for her well-being.
+- **Rebalance her priorities**, particularly regarding work, since she feels unable to balance everything and has neglected parts of her personal life due to work.
+- **Rebuild the neglected parts of her personal life.**
+- **Continue therapy** and work on allowing herself to enjoy new experiences.
+
+Note: The memories describe her desires and plans but do not specify concrete details (e.g., where she wants to move or what specific personal-life areas she wants to rebuild), so those specifics are unknown.
+

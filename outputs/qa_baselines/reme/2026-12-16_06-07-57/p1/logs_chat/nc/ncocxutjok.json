@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser's boss has resigned\nuser feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived\nuser is seeing a therapist and considering a sabbatical to regroup and find balance\nuser is seeing a therapist and feels overwhelmed with work\nuser had a troubling incident with their old boss and is now on edge about everything\n\nQuestion: How long after Sarah's therapy started did her boss resign?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "unknown",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 1,
+          "prompt_tokens": 330,
+          "total_tokens": 331,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 330
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "9743e46f-dbd5-4b30-8653-78c072267dbd",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d99-7af7-7416-8f2b-da73a3c2fc5a-0",
+      "usage_metadata": {
+        "input_tokens": 330,
+        "output_tokens": 1,
+        "total_tokens": 331,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user has a difficult working relationship with Jack that is affecting them significantly
+user recently had an anxiety attack after an argument with Jack about their future
+user is feeling really anxious and has a relationship with Jack
+
+Question: What sequence of events led Sarah to feel overwhelmed about her relationship with Jack?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: Based on the available information, Sarah (the user) has a relationship with Jack that has had ups and downs, and she recently had an anxiety attack after an argument with Jack about their future. She and Jack have decided to take a break in their relationship, and she has been feeling really anxious. However, the specific sequence of events leading up to her feeling overwhelmed is not detailed in the available memories.
+

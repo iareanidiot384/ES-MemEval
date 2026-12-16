@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser is in a strained relationship and hesitant about a fresh start due to concerns about future plans\nuser is feeling overwhelmed and considering changing their research focus\nuser's relationship has been tense since a conversation about future plans\nuser is doing research, recently changed research focus, and feels self-doubt after advisor's feedback\nuser has been discussing family plans and things have been tense\n\nQuestion: As of June 10, 2024, how has the user's view on planning changed through the conversation?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, I cannot determine how the user's view on planning has changed through the conversation. The memory fragments mention that the user is in a strained relationship, hesitant about a fresh start due to concerns about future plans, and has been discussing family plans with tension\u2014but none of these describe a change in the user's view on planning over the course of the conversation, nor is there a clear before-and-after comparison.\n\nAnswer: unknown",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 345,
+          "total_tokens": 435,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 345
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "1cbbae6f-dc01-4734-bed5-eafe1241410c",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d90-aeec-7543-828a-44668c2e11c3-0",
+      "usage_metadata": {
+        "input_tokens": 345,
+        "output_tokens": 90,
+        "total_tokens": 435,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

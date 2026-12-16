@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user's parents showed up unannounced and it is stressing user out
+user feels uneasy around family and dreads family gatherings
+user feels stressed by others' well-intentioned actions and wishes for more understanding and support from them
+user experiences tension or conflict with family/others who question their life choices
+user feels guilty for not being more patient with their parents, who they acknowledge mean well
+
+Question: What ongoing issues are compounding Sarah's stress related to her parents' visit?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah's stress related to her parents' visit is compounded by several ongoing issues: she feels uneasy around family and dreads family gatherings, she experiences tension or conflict with family members who question her life choices, and she feels stressed by others' well-intentioned actions while wishing for more understanding and support. She also feels guilty for not being more patient with her parents, even though she acknowledges they mean well.
+

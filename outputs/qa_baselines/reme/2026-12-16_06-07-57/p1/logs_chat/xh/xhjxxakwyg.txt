@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is passionate about the theme of resilience and art as healing, and painting has been healing for them
+user feels hopeful but also scared, fearing a return to old patterns
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user values being listened to and appreciates emotional support
+user values heartfelt conversations about things that matter most and finds them therapeutic
+
+Question: What is a current source of Sarah's hope and healing?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: Sarah's current source of hope and healing is painting, which she describes as healing for her, along with heartfelt conversations about things that matter most, which she finds therapeutic. She feels hopeful but also scared, fearing a return to old patterns.
+

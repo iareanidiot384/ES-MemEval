@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user experienced the loss of high school friends which drove them into a mild depression
+user values friendships but feels left out and is conflicted about maintaining them
+user confronted some people and received mixed reactions—some supportive, others not understanding, making it hard to know who truly supports them
+user is going through a rough time and needs someone to talk to
+user is seeking someone to talk to, indicating a need for emotional support or companionship
+
+Question: As of April 10, 2025, at one point, did Andrew feel fully supported by his friends?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, there is no mention of anyone named Andrew or whether he felt fully supported by his friends. The memories refer to an unspecified "user" experiencing friendship conflicts and mixed reactions, but nothing identifies this person as Andrew or confirms he felt fully supported.
+
+Answer: unknown
+

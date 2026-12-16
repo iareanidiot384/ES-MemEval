@@ -1,0 +1,805 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency
+p1,timeline:1,reme,temporal reasoning,unknown,0,yes,0.5951728329964681,360,1,,0,0,0,"user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is seeing a therapist who has helped them gain perspective on their relationships
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user is in therapy and has been trying to immerse themselves in painting as suggested by their therapist
+user is undergoing therapy and finds facing everything head-on scarier than expected",777.9946427499963,0,0.6787522499944316
+p1,timeline:2,reme,conflict detection,unknown,0,yes,0.5047944169928087,340,1,,0,0,0,"user confessed feelings to a colleague and they decided to start dating
+user is in a relationship with a colleague and worries about how colleagues might perceive it
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip
+user has a close friend whom they have known for over 20 years
+user had an argument with Jack, who is user's colleague and dating partner",,,0.706374457993661
+p1,timeline:3,reme,user modeling,"Based on the available memories, Sarah's coping with stress has evolved as follows:
+
+- **Earlier:** She preferred to take things one step at a time, breathe, and slowly reassess everything, and she valued taking things one day at a time.
+- **Later:** She began managing stress with a therapist's suggestion and started painting as a hobby, while also learning to cope with everyday anxieties (and considering a series of posts on managing everyday anxieties).
+
+So her approach shifted from a general ""one step at a time / one day at a time"" mindset toward more concrete, therapist-guided strategies and a creative outlet (painting).",1,no,1.5708743750001304,359,126,,1,1,1,"user prefers to take things one step at a time, breathe, and slowly reassess everything
+user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user values supportive spaces and prefers taking things one day at a time
+user feels stressed by others' well-intentioned actions and wishes for more understanding and support from them
+user is managing stress with a therapist's suggestion and has started painting as a hobby",,,0.736585708000348
+p1,timeline:4,reme,abstention,unknown,2,yes,0.6956355830043321,318,1,,2,2,2,"user has mental health issues that others do not see as a good enough reason
+user is undergoing therapy and finds it beneficial but sometimes tough
+user is in therapy and trying to apply what they've learned
+user recently started therapy
+user is undergoing therapy and finds facing everything head-on scarier than expected",,,0.8679212090064539
+p1,timeline:5,reme,information extraction,"Sarah took up painting as a new hobby to help manage stress, following a therapist's suggestion. She finds painting and art classes to be a soothing, calming creative escape.",2,no,0.8424051670008339,326,34,,2,2,2,"user paints to help manage stress
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships
+user finds creative outlets like painting soothing and calming
+user is in therapy and has interests in painting and writing",,,0.425033916006214
+p1,esc1024:1,reme,information extraction,The user has been unable to sleep for about 6 months.,2,no,0.6088703339919448,335,13,,2,2,2,"user has been unable to sleep for about 6 months
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user tends to overthink and avoids thinking when in bed
+user did a lot of work and slept only about 1 hour yesterday
+user's close person Mark was recently hospitalized due to mental health, and user feels helpless and worried",,,0.5573852919915225
+p1,esc1024:2,reme,temporal reasoning,"unknown. The provided memories mention the user's sleep issues and other events, but none specify an event occurring the day before June 30, 2024 that impacted their sleep.",0,no,0.6939050000073621,338,38,,0,0,0,"user has been unable to sleep for about 6 months
+user spent New Year's Eve with Mark, who is finally out of the hospital
+user has lost interest in a relationship and is focused on sleeping with someone
+user tends to overthink and avoids thinking when in bed
+user recently had an anxiety attack after an argument with Jack about their future",,,0.689360916003352
+p1,esc1024:3,reme,conflict detection,unknown,0,yes,0.3840901249932358,354,1,,0,0,0,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user is considering moving in with a partner and is scared of losing independence
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user has cut back hours at work and has a relationship status
+user feels they and their partner need space to process things",,,0.7959270409919554
+p1,esc1024:4,reme,abstention,unknown,2,yes,0.45350429200334474,329,1,,2,2,2,"user is unable to forget someone
+user cares about a friend and does not want to burden them with their problems
+user cares about supporting their friend Mark and sometimes wonders if they are doing enough
+user has a friend whose behavior is damaging his reputation, and other mutual friends feel the same way
+Mark is a friend of the user",,,0.5301122500095516
+p1,esc1024:5,reme,user modeling,"unknown. The provided memories describe the user's current relationship challenges (disagreements about personal space and independence, a partner becoming more withdrawn, and a health scare), but they do not contain any information about how the user's perception of relationships has changed over the course of the dialogue.",0,no,0.619074250003905,358,59,,0,0,0,"user is in a relationship and had a disagreement about personal space and independence
+user values heartfelt conversations about things that matter most and finds them therapeutic
+user had an argument about personal space with someone close to them and is concerned about burdening him with more stress
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support",,,0.5013657499948749
+p1,esc1172:1,reme,information extraction,unknown,0,yes,0.45891308299906086,317,1,,0,0,0,"user cares about supporting their friend Mark and sometimes wonders if they are doing enough
+user feels hopeful but also scared, fearing a return to old patterns
+user sometimes feels lost but has a supportive circle
+user feels overwhelmed because others ask many questions about their life choices
+Mark is a friend of the user",,,0.6847451670037117
+p1,esc1172:2,reme,temporal reasoning,Sarah has been unable to sleep for about 6 months.,1,no,0.5866260000038892,335,14,,1,1,1,"user has been unable to sleep for about 6 months
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user tends to overthink and avoids thinking when in bed
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user is struggling emotionally today and needs someone to talk to",,,0.7777986250002868
+p1,esc1172:3,reme,conflict detection,unknown,0,yes,0.3783329170109937,331,1,,0,0,0,"user is worried about their performance reviews
+user has experienced harassment at work and felt powerless
+user had a troubling incident with their old boss and is now on edge about everything
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is experiencing work stress and received lukewarm feedback from their boss",,,0.5512677920050919
+p1,esc1172:4,reme,user modeling,unknown.,0,yes,0.6843247499928111,351,4,,0,0,0,"user wants to be supportive of a colleague who may get punished, though user's company has no system for passing along info
+user values supportive spaces and prefers taking things one day at a time
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user feels less alone when able to talk and is dealing with difficulties
+user is in a relationship with a colleague and worries about how colleagues might perceive it",,,0.38074062499799766
+p1,esc1172:5,reme,abstention,unknown,2,yes,0.4050342919945251,352,1,,2,2,2,"user wants to be supportive of a colleague who may get punished, though user's company has no system for passing along info
+user has a co-worker and is worried about her because of the boss's behavior toward her
+user has a co-worker whom they value and want to keep on the team
+user started sending text messages to a co-worker on Monday
+user has a friend who is struggling and user tries to support them without overstepping",,,2.0968342080013826
+p1,esc245:1,reme,information extraction,"As of August 2, 2024, the user has been feeling sad and depressed over a breakup.",2,no,0.5787696670013247,340,24,,2,2,2,"user is feeling sad and depressed over a breakup
+user is feeling sad but also a bit relieved and wants to focus on themselves
+user broke down emotionally in October 2026
+user's close person Mark was recently hospitalized due to mental health, and user feels helpless and worried
+user has been going through a lot lately and needs someone to talk to",,,0.9012119160033762
+p1,esc245:2,reme,temporal reasoning,unknown,0,yes,0.25625379200209863,331,1,,0,0,0,"user has recently ended a romantic relationship and is finding it hard
+user recently went through a breakup and is facing work-related difficulties
+user and Jack have decided to take a break in their relationship
+user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user recently had a breakup and has tension with Jack, their boss and partner",,,0.5612605839996831
+p1,esc245:3,reme,temporal reasoning,The user and her partner were together for almost ten years before the breakup.,2,no,0.7051070830057142,344,15,,2,2,2,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user has recently ended a romantic relationship and is finding it hard
+user recently had an argument with their partner and decided to take a break in the relationship
+user and Jack have decided to take a break in their relationship
+user has a close friend whom they have known for over 20 years",,,1.1372598750022007
+p1,esc245:4,reme,conflict detection,unknown,0,yes,0.6015333340037614,365,1,,0,0,0,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user recently had an argument with their partner and decided to take a break in the relationship
+user has a friend whose behavior is damaging his reputation, and other mutual friends feel the same way
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip",,,0.6400107500085142
+p1,esc245:5,reme,user modeling,The user is learning to cope with everyday anxieties and is considering doing a series of posts dedicated to managing everyday anxieties.,0,no,0.6125666659936542,341,25,,0,0,0,"user recently went through a breakup and is facing work-related difficulties
+user has recently ended a romantic relationship and is finding it hard
+user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user is feeling sad and depressed over a breakup
+user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties",,,0.6722891660028836
+p1,esc245:6,reme,abstention,Jack,0,no,0.35703883299720474,367,3,,0,0,0,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user has a partner and painted something inspired by a favorite place they visit together to solidify their relationship
+user recently had an argument with their partner and decided to take a break in the relationship
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend",,,0.6108260839973809
+p1,esc786:1,reme,information extraction,"As of September 20, 2024, the seeker's issue with their friend is that the friend has been dealing with depression, and the seeker worries a lot about them and feels guilty about focusing on their own feelings while the friend is struggling.",0,no,0.6245967080030823,358,52,,0,0,0,"user has a close friend whom they have known for over 20 years
+user's close friend has been dealing with depression
+user had a disagreement with someone over a project deadline that escalated into a discussion about personal space
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling",,,0.7665864170121495
+p1,esc786:2,reme,temporal reasoning,The seeker has known their close friend for over 20 years.,2,no,0.430521125002997,358,16,,2,2,2,"user has a close friend whom they have known for over 20 years
+user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user's close friend has been dealing with depression
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling",,,0.6138526669965358
+p1,esc786:3,reme,conflict detection,"Based on the available information, no — the seeker's frustration is not limited to their friend's online behavior. While they are frustrated because a friend has been acting like a pain on Facebook, they also feel frustrated and worried more broadly, are annoyed by a person who insists only their opinion matters and avoids talking to them, and are going through a lot lately and need someone to talk to. They are also in therapy and feel guilty about focusing on their own feelings when a friend is struggling.",1,no,1.0383300829998916,344,99,,1,1,1,"user is frustrated because a friend has been acting like a pain on Facebook
+user feels frustrated and worried, and needs personal space while respecting someone else's space
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user feels annoyed by a person who insists only their opinion matters and avoids talking to them
+user has been going through a lot lately and needs someone to talk to",,,0.7766534170077648
+p1,esc786:4,reme,user modeling,unknown,0,yes,0.2749560839874903,354,1,,0,0,0,"user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user's close friend has been dealing with depression
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user enjoys meeting new people who share the same interest but sometimes feels out of place
+user has a friend whose behavior is damaging his reputation, and other mutual friends feel the same way",,,0.46496712500811554
+p1,p1_conv_1:1,reme,information extraction,"Sarah has been experiencing an uncomfortable workplace issue involving a female colleague, which she has dealt with for months and initially ignored hoping it would stop. She is considering whether to report it to HR and has been experiencing increased anxiety and work issues recently.",1,no,0.7321348330006003,344,50,,1,1,1,"user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is experiencing work issues and increased anxiety recently
+user worries their fears will be dismissed again and does not want to feel that way anymore
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user broke down emotionally in October 2026",,,0.7389490420027869
+p1,p1_conv_1:2,reme,conflict detection,unknown.,0,yes,0.4138992919906741,328,4,,0,0,0,"user is experiencing constant harassment and emotional distress
+user is still processing past harassment issues
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user has experienced harassment at work and felt powerless
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR",,,1.0950022919860203
+p1,p1_conv_1:3,reme,user modeling,"Sarah is considering going to HR to address the harassment at work, but she is scared about the repercussions.",1,no,0.3937644999969052,321,23,,1,1,1,"user has experienced harassment at work and felt powerless
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user is still processing past harassment issues
+user is experiencing constant harassment and emotional distress
+user is considering going to HR but is scared about the repercussions",,,0.5294189580017701
+p1,p1_conv_2:1,reme,information extraction,"Sarah is concerned about her co-worker, because their boss keeps hitting on her and she dislikes it.",2,no,0.5215988339914475,345,23,,2,2,2,"user has a co-worker and is worried about her because of the boss's behavior toward her
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is experiencing work issues and increased anxiety recently
+user worries their fears will be dismissed again and does not want to feel that way anymore
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it",,,0.4385690000053728
+p1,p1_conv_2:2,reme,conflict detection,unknown,0,yes,0.5302891669998644,355,1,,0,0,0,"user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user had a troubling incident with their old boss and is now on edge about everything
+user has a co-worker and is worried about her because of the boss's behavior toward her
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is experiencing work stress and received lukewarm feedback from their boss",,,0.4724218750052387
+p1,p1_conv_2:3,reme,temporal reasoning,unknown.,0,yes,0.5339335419994313,336,4,,0,0,0,"user is seeing a therapist who has helped them gain perspective on their relationships
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user recently started therapy
+user is undergoing therapy and finds it beneficial but sometimes tough",,,0.586879583002883
+p1,p1_conv_2:4,reme,abstention,unknown,2,yes,0.5339073329960229,325,1,,2,2,2,"user is seeing a therapist who has helped them gain perspective on their relationships
+user is seeing a therapist and feels overwhelmed with work
+user is seeing a therapist and experiences anxiety
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user has a therapist and feels pressure to manage everything to prevent things from falling apart",,,0.7295042909972835
+p1,p1_conv_2:5,reme,user modeling,"unknown. The available memories describe Sarah's workplace harassment concerns and her fear of reporting to HR, but they do not provide dated information showing how her feelings evolved as of October 25, 2024.",0,no,0.7732129170035478,351,43,,0,0,1,"user has experienced harassment at work and felt powerless
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user is considering going to HR but is scared about the repercussions
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user had a troubling incident with their old boss and is now on edge about everything",,,0.8647041249932954
+p1,p1_conv_3:1,reme,information extraction,"Based on the available memories, Sarah has been feeling overwhelmed by several things: others asking many questions about her life choices, future plans (which also led to a fight), juggling work, relationship, and health, balancing everything at times, and past feelings and memories.",1,no,0.6829210839932784,328,54,,1,1,1,"user feels overwhelmed because others ask many questions about their life choices
+user feels overwhelmed by future plans and got into a fight
+user is feeling overwhelmed by juggling work, relationship, and health
+user feels overwhelmed at times when balancing everything
+user is feeling overwhelmed by past feelings and memories",,,0.9142102080077166
+p1,p1_conv_3:2,reme,temporal reasoning,unknown,0,yes,0.5668333750072634,354,1,,0,0,0,"user is seeing a therapist who has helped them gain perspective on their relationships
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user is undergoing therapy and finds facing everything head-on scarier than expected
+user is in therapy and has learned to set boundaries and be more open about feelings",,,1.045427249991917
+p1,p1_conv_3:3,reme,conflict detection,"unknown. The available memories describe the user's workplace concerns (a troubling incident with an old boss, anxiety about leadership changes, considering HR), but they do not mention Sarah or her perception of her work environment, so the question cannot be answered from the provided information.",0,no,0.8236807499924907,342,55,,0,0,0,"user had a troubling incident with their old boss and is now on edge about everything
+user has a new boss and paints to disconnect from overwhelming work
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user is considering going to HR but is scared about the repercussions
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR",,,0.8882907910010545
+p1,p1_conv_3:4,reme,user modeling,unknown. The available memories describe the user's therapy experiences but do not mention Sarah or how her attitude toward therapy has evolved.,0,no,0.6525188750092639,334,27,,0,0,0,"user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is seeing a therapist who has helped them gain perspective on their relationships
+user is in therapy and has learned to set boundaries and be more open about feelings
+user is undergoing therapy and is worried about a friend
+user recently started therapy",,,0.9929517919954378
+p1,p1_conv_3:5,reme,abstention,unknown,2,yes,0.38479912499315105,334,1,,2,2,2,"user's close friend has been dealing with depression
+user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user has a friend who is struggling and user tries to support them without overstepping
+user has been going through a lot lately and needs someone to talk to
+user is feeling sad and depressed over a breakup",,,0.5591880829888396
+p1,p1_conv_4:1,reme,information extraction,unknown,0,yes,0.3989244999975199,305,1,,0,0,0,"Mark is a friend of the user
+user cares about supporting their friend Mark and sometimes wonders if they are doing enough
+user has a blog with followers
+user started sending text messages to a co-worker on Monday
+user is unable to forget someone",,,0.7658079590037232
+p1,p1_conv_4:2,reme,temporal reasoning,"unknown. The available memories mention Sarah feeling excited but worried about a new personal connection and potential changes at work, but they do not specify a particular event or confirm this as of January 5, 2025.",1,no,0.6180135830072686,352,45,,1,1,1,"user is excited but worried about a new personal connection and potential changes at work
+user recently had an anxiety attack after an argument with Jack about their future
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user experienced a health scare around December 9, 2026
+user feels hopeful but also scared, fearing a return to old patterns",,,0.4509422499977518
+p1,p1_conv_4:3,reme,temporal reasoning,"On January 5, 2025, Sarah has been reducing her work hours and focusing on painting to improve her mental health. She has started painting as a hobby (suggested by her therapist) to help manage stress and find a way to let out the emotions she has been holding in, especially stress from work.",0,no,0.7035902089992305,352,65,,0,0,0,"user is reducing work hours and focusing on painting to improve mental health
+user felt a wave of panic today, like everything was too much, while working on stress management
+user paints to help manage stress
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user has been holding in a lot of emotions, especially stress from work, and feels they should find a way to let it out",,,0.44272808299865574
+p1,p1_conv_4:4,reme,conflict detection,"Based on the available information, I cannot confirm Sarah's relationship status as of January 5, 2025. The memory fragments mention that the user (not necessarily Sarah) has recently ended a romantic relationship and that the user and Jack have decided to take a break, but there is no clear information linking this to Sarah or confirming her status as of that date.
+
+Answer: unknown",0,no,0.6807404999999562,342,76,,0,0,0,"user has a close friend whom they have known for over 20 years
+user and Jack have decided to take a break in their relationship
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user has cut back hours at work and has a relationship status
+user has recently ended a romantic relationship and is finding it hard",,,0.4756945840053959
+p1,p1_conv_4:5,reme,abstention,unknown,2,yes,0.6405783750087721,340,1,,2,2,2,"user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip
+user is in a relationship with a colleague and worries about how colleagues might perceive it
+user confessed feelings to a colleague and they decided to start dating
+user sometimes has lunch with a female colleague or friend",,,0.3863156250008615
+p1,p1_conv_4:6,reme,user modeling,unknown. The provided memories describe relationship considerations and experiences but do not identify Sarah or establish how her approach to relationships has evolved recently.,0,no,0.6896811249898747,344,28,,0,0,0,"user is considering moving in with a partner and is scared of losing independence
+user has a relationship with Jack that has had ups and downs
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user and Jack have decided to take a break in their relationship",,,0.7538186669989955
+p1,p1_conv_5:1,reme,information extraction,unknown,0,yes,0.4280229169962695,344,3,,0,0,0,"user confessed feelings to a colleague and they decided to start dating
+user had an argument with Jack, who is user's colleague and dating partner
+user is in a relationship with a colleague and worries about how colleagues might perceive it
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR",,,0.46001675000297837
+p1,p1_conv_5:2,reme,temporal reasoning,"Based on the available information, Sarah (the user) has a relationship with Jack that has had ups and downs, and she recently had an anxiety attack after an argument with Jack about their future. She and Jack have decided to take a break in their relationship, and she has been feeling really anxious. However, the specific sequence of events leading up to her feeling overwhelmed is not detailed in the available memories.",0,no,0.6939137500012293,329,83,,0,0,0,"user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user has a difficult working relationship with Jack that is affecting them significantly
+user recently had an anxiety attack after an argument with Jack about their future
+user is feeling really anxious and has a relationship with Jack",,,0.6092135409999173
+p1,p1_conv_5:3,reme,conflict detection,"False. The memories indicate Sarah has had ups and downs with Jack, they've argued (including about their future), decided to take a break, and she recently had an anxiety attack—none of which suggests she is feeling confident in navigating the relationship.",1,no,0.6125006250076694,346,50,,1,1,1,"user has a relationship with Jack that has had ups and downs
+user and Jack have decided to take a break in their relationship
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user had an argument with Jack, who is user's colleague and dating partner
+user recently had an anxiety attack after an argument with Jack about their future",,,0.43136070799664594
+p1,p1_conv_5:4,reme,abstention,unknown,2,yes,0.5651483750116313,346,1,,2,2,2,"user confessed feelings to a colleague and they decided to start dating
+user had an argument with Jack, who is user's colleague and dating partner
+user is in a relationship with a colleague and worries about how colleagues might perceive it
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR",,,0.6205477920011617
+p1,p1_conv_5:5,reme,user modeling,"Sarah's attitude towards her relationship with Jack has evolved from experiencing ups and downs to deciding to take a break and work on giving each other space, while also dealing with a difficult working relationship and an argument with him as both a colleague and dating partner.",1,no,2.219485708003049,342,52,,1,1,1,"user has a relationship with Jack that has had ups and downs
+user and Jack have decided to take a break in their relationship
+user has a difficult working relationship with Jack that is affecting them significantly
+user had an argument with Jack, who is user's colleague and dating partner
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend",,,0.5974430000060238
+p1,p1_conv_6:1,reme,information extraction,unknown,0,yes,0.3906147920060903,354,1,,0,0,0,"user had a troubling incident with their old boss and is now on edge about everything
+user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user has a boss who is skilled at project management and client relations but has one specific flaw that someone needs to get him to stop",,,0.7944655409955885
+p1,p1_conv_6:2,reme,temporal reasoning,"The user felt a mix of relief and anxiety after stepping away from work and saying something out loud, while also worrying about how someone close to them will manage and about their career.",0,no,0.5569578330032527,341,38,,1,0,0,"user is stepping away from work and feels relieved but anxious
+user feels relieved but nervous about how someone close to them will manage
+user feels a bit lighter after talking it through
+user is glad to have more time for themselves but worries about their career
+user feels a mix of relief and fear about saying something out loud and what comes next",,,0.4456714580010157
+p1,p1_conv_6:3,reme,temporal reasoning,unknown,0,yes,0.35672575001080986,330,1,,0,0,0,"user's boss has resigned
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is seeing a therapist and feels overwhelmed with work
+user had a troubling incident with their old boss and is now on edge about everything",,,0.4094498750055209
+p1,p1_conv_6:4,reme,conflict detection,"No, the user is not feeling settled. They feel anxious about the leadership changes at work after their previous boss resigned and a new critical boss arrived, and they are on edge about everything following a troubling incident with their old boss.",1,no,0.9567022499977611,330,46,,1,1,1,"user had a tense meeting with their new boss and feels anxious
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user had a troubling incident with their old boss and is now on edge about everything
+user tends to aim for big changes and feels overwhelmed, considering scaling down
+user's boss has resigned",,,0.5026570410118438
+p1,p1_conv_6:5,reme,abstention,unknown,2,yes,0.4643225409963634,344,1,,2,2,2,"user's boss has resigned
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user had a tense meeting with their new boss and feels anxious
+user had a troubling incident with their old boss and is now on edge about everything
+user has a new boss and paints to disconnect from overwhelming work",,,0.46080741699552163
+p1,p1_conv_6:6,reme,user modeling,"unknown. The provided memories describe Sarah's anxiety about leadership changes, a troubling incident with her old boss, hesitation about bringing something into the workplace, fear of HR repercussions, and a tense meeting with her new boss—but they do not indicate how her attitude shifted over the course of the conversation or reference January 20, 2025.",1,no,0.6181058340007439,345,70,,1,1,1,"user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user had a troubling incident with their old boss and is now on edge about everything
+user is hesitant about publicly bringing something into their workplace
+user is considering going to HR but is scared about the repercussions
+user had a tense meeting with their new boss and feels anxious",,,0.4333340420125751
+p1,p1_conv_7:1,reme,information extraction,Jack,2,no,0.39678700000513345,368,3,,2,2,2,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user recently had an argument with their partner and decided to take a break in the relationship
+user has a partner and painted something inspired by a favorite place they visit together to solidify their relationship
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend",,,0.42572300000756513
+p1,p1_conv_7:2,reme,temporal reasoning,"The seeker feels anxious about leadership at work because their previous boss resigned and a new, critical boss arrived; they had a tense meeting with the new boss, had a troubling incident with their old boss that left them on edge, worry their fears will be dismissed again, and feel uncertain about what's next for their team.",1,no,0.8218791249964852,350,67,,1,1,1,"user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived
+user had a tense meeting with their new boss and feels anxious
+user worries their fears will be dismissed again and does not want to feel that way anymore
+user had a troubling incident with their old boss and is now on edge about everything
+user feels anxious about what's next for their team",,,0.43961075000697747
+p1,p1_conv_7:3,reme,temporal reasoning,"On January 25, 2025, the seeker is dealing with an unresolved workplace harassment issue: her boss keeps hitting on a co-worker who dislikes it, and she wants to stop it. She has experienced harassment herself and felt powerless, is experiencing constant harassment and emotional distress, and is considering reporting the matter to HR but is scared about the repercussions.",1,no,0.8891449170041597,346,73,,1,1,1,"user has experienced harassment at work and felt powerless
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user is considering going to HR but is scared about the repercussions
+user is experiencing constant harassment and emotional distress",,,0.43676341700484045
+p1,p1_conv_7:4,reme,conflict detection,"Based on the available information, the seeker is **not fully at ease** with her work environment. While she feels relieved to be stepping away from work and glad to have more time for herself, she is also anxious and worried about her career. She is trying to set boundaries and leave work at the office, and she finds it hard to consider leaving her career despite having invested heavily in it. This suggests mixed feelings rather than being at ease.",1,no,0.7473990830039838,336,90,,1,1,1,"user is stepping away from work and feels relieved but anxious
+user is glad to have more time for themselves but worries about their career
+user is hesitant about publicly bringing something into their workplace
+user is trying to set boundaries and leave work at the office
+user has invested heavily in their current career and finds it hard to consider leaving",,,0.5311356659949524
+p1,p1_conv_7:5,reme,user modeling,unknown,0,yes,0.33989099999598693,337,1,,0,0,0,"user is seeing a therapist and experiences anxiety
+user is seeing a therapist and feels overwhelmed with work
+user is glad to have more time for themselves but worries about their career
+user is undergoing therapy and is worried about a friend
+user is seeing a therapist who has helped them gain perspective on their relationships",,,0.3914294590067584
+p1,p1_conv_8:1,reme,information extraction,"unknown. The available memories mention that Sarah is in therapy and has been trying painting as suggested by her therapist, but they do not specify the date or confirm this was her therapist's suggestion as of January 28, 2025.",0,no,1.9868529590021353,359,49,,0,0,0,"user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is undergoing therapy and is worried about a friend
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is in therapy and has been trying to immerse themselves in painting as suggested by their therapist
+user is seeing a therapist who has helped them gain perspective on their relationships",,,0.45993112499127164
+p1,p1_conv_8:2,reme,temporal reasoning,"unknown. The memories only state that Sarah feels overwhelmed with work and is seeing a therapist, but they do not explain why she feels overwhelmed with work.",0,no,0.5839127090002876,327,32,,0,0,0,"user sometimes feels overwhelmed from juggling too many things
+user experiences anxiety about work and feels overwhelmed when asked to take on new projects
+user is feeling overwhelmed by juggling work, relationship, and health
+user feels overwhelmed at times when balancing everything
+user is seeing a therapist and feels overwhelmed with work",,,0.49600804199872073
+p1,p1_conv_8:3,reme,conflict detection,unknown,0,yes,0.37646899999526795,345,1,,0,0,0,"user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user has a co-worker and is worried about her because of the boss's behavior toward her
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user is trying to set boundaries and leave work at the office",,,0.47074745800637174
+p1,p1_conv_8:4,reme,user modeling,"unknown. The provided memories describe Sarah's work stress, lukewarm feedback from her boss, her wish not to return to daily stress and anxiety about work, and mixed feelings about having more time for herself while worrying about her career—but they do not show how her approach to dealing with stress at work evolves over the conversation.",1,no,0.9338094169943361,356,68,,0,1,1,"user can express inner feelings without words, but sometimes work pressure still affects them
+user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user does not want to return to feeling stressed and anxious about going to work every day
+user is glad to have more time for themselves but worries about their career",,,0.4217698330030544
+p1,p1_conv_8:5,reme,abstention,unknown,2,yes,0.357484124993789,330,1,,2,2,2,"user had a tense meeting with their new boss and feels anxious
+user has a new boss and paints to disconnect from overwhelming work
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user's boss has resigned
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived",,,0.3913583329995163
+p1,p1_conv_9:1,reme,information extraction,Sarah started painting as a hobby to manage her stress.,2,no,0.62317766599881,336,13,,2,2,2,"user paints to help manage stress
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user is reducing work hours and focusing on painting to improve mental health
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships
+user finds creative outlets like painting soothing and calming",,,0.6253289159940323
+p1,p1_conv_9:2,reme,temporal reasoning,unknown.,0,yes,0.376881834003143,347,4,,0,0,0,"user had an argument with Jack, who is user's colleague and dating partner
+user recently had a breakup and has tension with Jack, their boss and partner
+user has a difficult working relationship with Jack that is affecting them significantly
+user's boss keeps hitting on a co-worker who dislikes it, and user wants to stop it
+user and Jack have decided to take a break in their relationship",,,0.4983912089955993
+p1,p1_conv_9:3,reme,conflict detection,"False. The memories indicate Sarah and Jack have decided to take a break, have had ups and downs, had an argument, and have a difficult working relationship affecting her significantly—so the relationship is not unproblematic.",1,no,0.5669038750056643,354,44,,1,2,1,"user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user had an argument with Jack, who is user's colleague and dating partner
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user has a difficult working relationship with Jack that is affecting them significantly",,,0.5695407919993158
+p1,p1_conv_9:4,reme,abstention,unknown,2,yes,0.388754333005636,343,1,,2,2,2,"user enjoys painting as an escape and has reduced work hours to focus on personal projects
+user experiences anxiety about work and feels overwhelmed when asked to take on new projects
+user is taking a sabbatical and focusing on writing
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user is reducing work hours and focusing on painting to improve mental health",,,0.7231480420014123
+p1,p1_conv_9:5,reme,user modeling,unknown.,0,yes,0.4291113749932265,346,4,,0,0,0,"user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user has been feeling anxious lately and is starting a new blog on mental health
+user prefers to take things one step at a time, breathe, and slowly reassess everything
+user values supportive spaces and prefers taking things one day at a time
+user feels anxious and worried about how they will get along with someone the whole time",,,0.5058856660034508
+p1,p1_conv_10:1,reme,information extraction,"unknown. The available memories describe a stress-related health scare and ER visit, but they are dated around December 2026 and do not establish what was known as of April 10, 2025.",1,no,0.9275942499953089,366,43,,1,1,1,"user experienced a health scare around December 9, 2026
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user spent New Year's Eve with Mark, who is finally out of the hospital
+user experienced unexpected chest pain, went to the ER, and it turned out to be stress-related
+user attends therapy sessions and worries about Mark being in the hospital, which brings back old anxieties",,,0.8133510420011589
+p1,p1_conv_10:2,reme,temporal reasoning,"unknown. The available memories describe Sarah feeling overwhelmed by questions about her life choices, by juggling work, relationship, and health, and by future plans (including a fight), but none are dated as of April 10, 2025, and no specific event is identified as the cause.",0,no,0.8882868340006098,334,61,,0,0,0,"user feels overwhelmed because others ask many questions about their life choices
+user broke down emotionally in October 2026
+user tends to aim for big changes and feels overwhelmed, considering scaling down
+user is feeling overwhelmed by juggling work, relationship, and health
+user feels overwhelmed by future plans and got into a fight",,,0.7631029999902239
+p1,p1_conv_10:3,reme,conflict detection,"unknown. The memories indicate Sarah paints to manage stress and finds it soothing, and that she is reducing work hours to focus on painting, but they do not confirm whether she has found time for painting consistently as a coping strategy.",1,no,0.896957624994684,319,47,,1,1,1,"user paints to help manage stress
+user finds creative outlets like painting soothing and calming
+user is reducing work hours and focusing on painting to improve mental health
+user is in therapy and has interests in painting and writing
+user is managing stress with a therapist's suggestion and has started painting as a hobby",,,0.45481129200197756
+p1,p1_conv_10:4,reme,abstention,unknown,2,yes,0.38388495800609235,330,1,,2,2,2,"user paints to help manage stress
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user finds creative outlets like painting soothing and calming
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships
+user is in therapy and has interests in painting and writing",,,0.4245331249985611
+p1,p1_conv_10:5,reme,user modeling,"As of April 10, 2025, Sarah's perception of taking time off work has evolved from feeling relieved but anxious—glad to have more time for herself while worrying about her career—to actively reducing her work hours and focusing on painting to improve her mental health, and ultimately taking a sabbatical to focus on writing.",1,no,1.0634992090053856,335,70,,0,1,1,"user is stepping away from work and feels relieved but anxious
+user is glad to have more time for themselves but worries about their career
+user is reducing work hours and focusing on painting to improve mental health
+user has cut back hours at work and has a relationship status
+user is taking a sabbatical and focusing on writing",,,0.6296711670001969
+p1,p1_conv_11:1,reme,temporal reasoning,"As of May 2, 2025, Sarah has recently used painting as a hobby to help manage her stress and emotions.",2,no,0.5417109999980312,344,26,,2,2,2,"user paints to help manage stress
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user is reducing work hours and focusing on painting to improve mental health
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships
+user is in therapy and has interests in painting and writing",,,0.584023208997678
+p1,p1_conv_11:2,reme,conflict detection,"unknown. The available memories refer to a performance review on December 15, 2026, which is after May 2, 2025, and do not establish whether Sarah had a positive performance review as of that date.",0,no,0.5823748330003582,337,48,,0,0,0,"user is worried about their performance reviews
+user had a performance review on December 15, 2026, which did not go as well as hoped
+user received 'adequate' feedback on their work and hoped for more positive evaluation
+user doubts whether they are doing a good job
+user is experiencing work stress and received lukewarm feedback from their boss",,,0.72064162499737
+p1,p1_conv_11:3,reme,user modeling,"unknown. The provided memories describe Sarah's relationship with Jack and her worry about a friend, but they do not state how she feels about seeking support for those problems as of May 2, 2025.",0,no,0.6281644169939682,357,44,,0,0,0,"user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user and Jack have decided to take a break in their relationship
+user recently had an anxiety attack after an argument with Jack about their future
+user has a relationship with Jack that has had ups and downs
+user had an argument with Jack, who is user's colleague and dating partner",,,0.6384493749937974
+p1,p1_conv_12:1,reme,temporal reasoning,"Based on the available information, I cannot determine what Sarah's recent challenges are as of May 20, 2025. The memory fragments reference events dated December 9, 2026 (a future date relative to the question) and describe general ongoing issues (work anxiety, a persistent health issue, feeling overwhelmed by others' questions, and family tension), but none of these are clearly dated or confirmed to be ""recent"" as of May 20, 2025.
+
+Answer: unknown",1,no,1.5944697499944596,343,100,,1,1,1,"user experienced a health scare around December 9, 2026
+user experiences anxiety about work and feels overwhelmed when asked to take on new projects
+user has been experiencing a persistent issue for months and initially ignored it hoping it would stop
+user feels overwhelmed because others ask many questions about their life choices
+user experiences tension or conflict with family/others who question their life choices",,,1.1881868749915157
+p1,p1_conv_12:2,reme,conflict detection,"Yes, Sarah is seeing a therapist and has been able to discuss her stress and anxiety issues in therapy, finding it beneficial though sometimes tough.",2,no,0.7510063329973491,329,30,,2,2,2,"user is seeing a therapist and experiences anxiety
+user is undergoing therapy and finds it beneficial but sometimes tough
+user is in therapy and trying to apply what they've learned
+user recently started therapy
+user has a therapist and feels pressure to manage everything to prevent things from falling apart",,,0.5930735839938279
+p1,p1_conv_12:3,reme,user modeling,unknown,0,yes,0.3586305829958292,326,3,,0,0,0,"user wants to support Mark without losing themselves
+user cares about supporting their friend Mark and sometimes wonders if they are doing enough
+Mark is a friend of the user
+user attends therapy sessions and worries about Mark being in the hospital, which brings back old anxieties
+user spent New Year's Eve with Mark, who is finally out of the hospital",,,0.44862820900743827
+p1,p1_conv_13:1,reme,information extraction,Sarah engages in painting as a hobby to help manage her stress.,2,no,0.5891527909989236,340,15,,2,2,2,"user is managing stress with a therapist's suggestion and has started painting as a hobby
+user paints to help manage stress
+user is reducing work hours and focusing on painting to improve mental health
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships
+user is in therapy and has interests in painting and writing",,,0.7624242500023684
+p1,p1_conv_13:2,reme,temporal reasoning,"Sarah has cut back on her work hours to focus on painting and personal projects, which she also uses to improve her mental health.",1,no,0.5121630829962669,324,26,,1,1,1,"user enjoys painting as an escape and has reduced work hours to focus on personal projects
+user has cut back on work hours and focuses on painting
+user has cut back hours at work and has a relationship status
+user is reducing work hours and focusing on painting to improve mental health
+user has decided to cut down on working hours",,,0.4117122910101898
+p1,p1_conv_13:3,reme,temporal reasoning,"Mark being in the hospital is causing Sarah anxiety, as it brings back old anxieties and makes her feel helpless and worried.",2,no,0.9765059580095112,339,26,,2,2,2,"user attends therapy sessions and worries about Mark being in the hospital, which brings back old anxieties
+Mark is a friend of the user
+user's close person Mark was recently hospitalized due to mental health, and user feels helpless and worried
+user spent New Year's Eve with Mark, who is finally out of the hospital
+user recently had an anxiety attack after an argument with Jack about their future",,,0.5971779999963474
+p1,p1_conv_13:4,reme,user modeling,"Based on the available information, Sarah's perception of her career reflects her emotional state in the following ways:
+
+- She is **glad to have more time for herself but worries about her career**, indicating mixed feelings—relief alongside anxiety about her professional path.
+- She **sometimes feels like she is failing at everything**, suggesting low self-worth or self-doubt that likely colors how she views her career.
+- She **recently had a breakdown at work**, showing that work-related stress has reached a point of emotional overwhelm.
+- She **can express inner feelings without words, but sometimes work pressure still affects her**, meaning career stress continues to impact her emotionally even if she processes feelings non-verbally.
+- She **feels lighter after being listened to**, suggesting her emotional state improves with support and that her career worries weigh on her until she can share them.
+
+Overall, her career perception reflects a state of **ambivalence and underlying anxiety**—she values personal time yet fears for her career, and work pressure contributes to feelings of failure and emotional strain, though she finds relief through being heard.",2,no,2.3237093329953495,318,221,,1,2,2,"user sometimes feels like they are failing at everything
+user can express inner feelings without words, but sometimes work pressure still affects them
+user is glad to have more time for themselves but worries about their career
+user recently had a breakdown at work
+user feels lighter after being listened to",,,0.5282120000047144
+p1,p1_conv_13:5,reme,abstention,Mark was hospitalized due to mental health issues.,0,no,0.5142305420013145,333,11,,0,0,0,"user's close person Mark was recently hospitalized due to mental health, and user feels helpless and worried
+user attends therapy sessions and worries about Mark being in the hospital, which brings back old anxieties
+user spent New Year's Eve with Mark, who is finally out of the hospital
+Mark is a friend of the user
+user experienced a health scare around December 9, 2026",,,0.5437420420057606
+p1,p1_conv_14:1,reme,information extraction,Jack,2,no,0.291383500007214,336,3,,2,2,2,"user is planning a weekend trip with Jack
+user plans to focus on painting this weekend, indicating an interest in painting
+user plans to text a woman daily and invite her to lunch when the weather gets better, indicating interest in her
+user loves painting landscapes and has a therapist who suggested taking a vacation
+user plans to have an important talk this weekend and intends to stay calm and focused during it",,,0.704428208002355
+p1,p1_conv_14:2,reme,user modeling,"A recurring concern for Sarah is the difficulty in her relationship with Jack, which has had ups and downs and is affecting her significantly; she is also working on giving each other space.",1,no,0.7729385000129696,339,38,,1,1,1,"user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user has a difficult working relationship with Jack that is affecting them significantly
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user is feeling really anxious and has a relationship with Jack",,,0.4623503329930827
+p1,p1_conv_14:3,reme,abstention,"unknown. The memories mention that the user is planning a weekend trip with Jack, but they do not specify any concrete plans (destination, activities, timing, etc.) for that trip.",2,no,0.5371859589940868,328,39,,2,2,2,"user is planning a weekend trip with Jack
+user had an argument with Jack about their future plans, leaving user feeling unsettled
+user and Jack have decided to take a break in their relationship
+user has a difficult working relationship with Jack that is affecting them significantly
+user recently had an anxiety attack after an argument with Jack about their future",,,0.5509352079970995
+p1,p1_conv_14:4,reme,user modeling,"Based on the available information, Sarah is learning to cope with everyday anxieties, prefers to take things one step at a time—breathing and slowly reassessing everything—and is starting a new blog on mental health while seeing a therapist and being recommended mindfulness exercises. However, the memories do not describe how her approach has changed or evolved over time, so a specific account of that evolution is unknown.
+
+Answer: unknown",0,no,1.0653900410106871,337,82,,1,0,0,"user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user prefers to take things one step at a time, breathe, and slowly reassess everything
+user has been feeling anxious lately and is starting a new blog on mental health
+user experiences anxiety and self-doubt and has been recommended mindfulness exercises
+user is seeing a therapist and experiences anxiety",,,0.9201861670007929
+p1,p1_conv_15:1,reme,information extraction,The user's parents showing up unannounced is a recent event causing them stress.,2,no,0.5893418339983327,322,19,,2,2,2,"user is experiencing tension with Jack and work stress
+user's parents showed up unannounced and it is stressing user out
+user experiences work stress and anxiety attacks
+user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped",,,0.7672595000040019
+p1,p1_conv_15:2,reme,temporal reasoning,"Based on the available information, Sarah's stress related to her parents' visit is compounded by several ongoing issues: she feels uneasy around family and dreads family gatherings, she experiences tension or conflict with family members who question her life choices, and she feels stressed by others' well-intentioned actions while wishing for more understanding and support. She also feels guilty for not being more patient with her parents, even though she acknowledges they mean well.",1,no,0.702993791011977,342,88,,1,1,1,"user's parents showed up unannounced and it is stressing user out
+user feels uneasy around family and dreads family gatherings
+user feels stressed by others' well-intentioned actions and wishes for more understanding and support from them
+user experiences tension or conflict with family/others who question their life choices
+user feels guilty for not being more patient with their parents, who they acknowledge mean well",,,0.43555695899704006
+p1,p1_conv_15:3,reme,conflict detection,"Based on the available information, no — the user's perspective on her parents has not been consistently positive. The memories show mixed feelings: her parents are worried about her lifestyle and choices, they showed up unannounced and are stressing her out, and she feels guilty for not being more patient with them (though she acknowledges they mean well). At the same time, she is trying to focus on the positives and sees having a fresh start. So her perspective appears ambivalent rather than consistently positive.",1,no,0.8542597079940606,345,99,,2,1,1,"user's parents recently visited and are worried about user's lifestyle and choices
+user received feedback that validated their feelings and gave them a new sense of purpose, and was deeply affected by it
+user feels guilty for not being more patient with their parents, who they acknowledge mean well
+user's parents showed up unannounced and it is stressing user out
+user is trying to focus on the positives and sees having a fresh start",,,0.8007303329941351
+p1,p1_conv_15:4,reme,abstention,unknown,2,yes,0.6550564159988426,341,1,,2,2,2,"user's parents recently visited and are worried about user's lifestyle and choices
+user feels guilty for not being more patient with their parents, who they acknowledge mean well
+user has a friend whose behavior is damaging his reputation, and other mutual friends feel the same way
+user's parents showed up unannounced and it is stressing user out
+user has cut back hours at work and has a relationship status",,,0.48328400000173133
+p1,p1_conv_15:5,reme,user modeling,"unknown. The available memories describe the user's feelings of guilt, stress from unannounced visits, and tension with family, but they do not mention Sarah or how she is managing her relationship with her parents.",0,no,0.5284658749878872,334,44,,0,0,0,"user feels guilty for not being more patient with their parents, who they acknowledge mean well
+user's parents showed up unannounced and it is stressing user out
+user is in a relationship and had a disagreement about personal space and independence
+user experiences tension or conflict with family/others who question their life choices
+user feels they and their partner need space to process things",,,0.4295724160037935
+p1,p1_conv_16:1,reme,temporal reasoning,"Before her panic attack, Sarah received lukewarm feedback from her boss that was not as encouraging as she had hoped.",2,no,0.5773170409956947,344,24,,2,2,2,"user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user experienced a panic attack during a work meeting
+user had a troubling incident with their old boss and is now on edge about everything
+user feels anxious about leadership changes at work after their previous boss resigned and a new critical boss arrived",,,0.805920665996382
+p1,p1_conv_16:2,reme,conflict detection,"Based on the available information, Sarah reduced her work hours to focus on painting and personal projects, and to improve her mental health. There is no indication that this was due to positive circumstances—in fact, the memories note she is still feeling pressure from work despite working fewer hours, suggesting the reduction was driven by a need to manage stress or mental health rather than positive circumstances.
+
+Answer: unknown (the available information does not indicate that her reduced work hours were due to positive circumstances; the reduction appears tied to focusing on painting and improving mental health, with ongoing work pressure).",1,no,1.366773292000289,325,114,,1,1,1,"user enjoys painting as an escape and has reduced work hours to focus on personal projects
+user is feeling pressure from work despite working fewer hours
+user has cut back hours at work and has a relationship status
+user has cut back on work hours and focuses on painting
+user is reducing work hours and focusing on painting to improve mental health",,,0.5102169169986155
+p1,p1_conv_16:3,reme,abstention,unknown,2,yes,0.2832643330038991,348,1,,2,2,2,"user is seriously reconsidering their career path and doubts whether their current job is right for them
+user strongly identifies with their work and is currently taking a career break, feeling worried about its impact on their career
+user is glad to have more time for themselves but worries about their career
+user has invested heavily in their current career and finds it hard to consider leaving
+user is stepping away from work and feels relieved but anxious",,,0.5794431670074118
+p1,p1_conv_16:4,reme,user modeling,"On July 10, 2025, Sarah's attitude towards her career is evolving in a way that suggests she is seriously reconsidering her career path and doubting whether her current job is right for her. Although she has invested heavily in her career and finds it hard to consider leaving, she is stepping away from work and feels both relieved and anxious. She is glad to have more time for herself but worries about her career, and she increasingly values life beyond career and conventional success.",1,no,0.9780403750046389,339,97,,1,1,1,"user has invested heavily in their current career and finds it hard to consider leaving
+user is glad to have more time for themselves but worries about their career
+user values life beyond career and conventional success
+user is seriously reconsidering their career path and doubts whether their current job is right for them
+user is stepping away from work and feels relieved but anxious",,,0.8973728749988368
+p1,p1_conv_17:1,reme,information extraction,Sarah is struggling with an uncomfortable workplace issue involving a female colleague.,0,no,0.4511977500078501,360,15,,0,0,0,"user is experiencing work issues and increased anxiety recently
+user worries their fears will be dismissed again and does not want to feel that way anymore
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user cannot afford to leave their job, finds it difficult to find another job at this time, and does not want to abandon a coworker in her time of need
+user is seeing a therapist and feels overwhelmed with work",,,0.8216868749877904
+p1,p1_conv_17:2,reme,temporal reasoning,"According to the latest dialogue, Sarah's anxiety is mainly impacted by recent arguments—particularly an argument with Jack about their future that led to an anxiety attack—as well as work issues and worry about how she will get along with someone.",1,no,0.7895405829913216,335,49,,1,1,1,"user is experiencing anxiety, especially after recent arguments
+user is experiencing work issues and increased anxiety recently
+user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user recently had an anxiety attack after an argument with Jack about their future
+user feels anxious and worried about how they will get along with someone the whole time",,,1.7136744579911465
+p1,p1_conv_17:3,reme,conflict detection,"False. The memories indicate Sarah is trying to set boundaries and leave work at the office, but she has a difficult working relationship with Jack that is significantly affecting her, along with tension and work stress—suggesting she is not successfully managing her work-life boundaries.",1,no,0.7823186250025174,325,53,,1,1,2,"user is trying to set boundaries and leave work at the office
+user has a difficult working relationship with Jack that is affecting them significantly
+user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user is experiencing tension with Jack and work stress",,,0.49974658399878535
+p1,p1_conv_17:4,reme,abstention,"unknown. The available memories mention arguments between the user and Jack about their relationship and future plans, but they do not identify any specific project that Sarah and Jack disagreed on.",2,no,0.5895252500049537,332,36,,2,2,2,"user and Jack have decided to take a break in their relationship
+user has a difficult working relationship with Jack that is affecting them significantly
+user had an argument with Jack, who is user's colleague and dating partner
+user had an argument with Jack about their future plans, leaving user feeling unsettled
+user has a relationship with Jack that has had ups and downs",,,0.8111185000016121
+p1,p1_conv_17:5,reme,user modeling,"Sarah is feeling really anxious about her relationship with Jack, which has had ups and downs and includes tension; their difficult working relationship is affecting her significantly, and they have decided to take a break in their relationship.",1,no,0.517467083001975,330,44,,1,1,1,"user has a difficult working relationship with Jack that is affecting them significantly
+user and Jack have decided to take a break in their relationship
+user is feeling really anxious and has a relationship with Jack
+user has a relationship with Jack that has had ups and downs
+user recently had a breakup and has tension with Jack, their boss and partner",,,0.3960479579982348
+p1,p1_conv_18:1,reme,information extraction,unknown.,0,yes,0.6162047079997137,327,4,,0,0,0,"user experiences anxiety about work and feels overwhelmed when asked to take on new projects
+user had a tense meeting with their new boss and feels anxious
+user feels hopeful but also scared, fearing a return to old patterns
+user is feeling really anxious and has a relationship with Jack
+user has always struggled with opening up and felt anxious about sharing their experiences",,,0.4719928330014227
+p1,p1_conv_18:2,reme,temporal reasoning,"Based on the available information, the only strategy mentioned is that Sarah's therapist suggested she start painting as a hobby to help manage stress. Other details (such as doing one mindfulness session a day) are mentioned but not explicitly attributed to the therapist's suggestion in the memories provided.
+
+Answer: Sarah's therapist suggested she take up painting as a hobby to manage stress.",0,no,0.7227339170058258,355,72,,0,0,0,"user is managing stress with a therapist's suggestion and has started painting as a hobby
+user is seeing a therapist and aims to do one mindfulness session a day
+user is undergoing therapy and is worried about a friend
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is reducing work hours and focusing on painting to improve mental health",,,0.6074437909992412
+p1,p1_conv_18:3,reme,temporal reasoning,unknown.,0,yes,0.6749264579993905,325,4,,0,0,0,"user hopes to keep up with writing and share more on their blog
+user has art classes and a blog, and prefers focusing on things that lift them up
+user enjoys writing and finds blogging therapeutic
+user is deeply engaged in running a blog and recently received positive feedback from followers
+user has a blog with followers",,,0.46450304200698156
+p1,p1_conv_18:4,reme,conflict detection,"Based on the available information, no — Sarah has not always been open to sharing her mental health journey publicly. The memories indicate she ""has always struggled with opening up and felt anxious about sharing their experiences,"" and while she now wants to share her journey to help others, she ""feels vulnerable being open.""",2,no,0.9033698749990435,333,62,,2,2,2,"user has been feeling anxious lately and is starting a new blog on mental health
+user has a blog about mental health and someone reached out after finding it
+user wants to share their journey to help others but feels vulnerable being open
+user has always struggled with opening up and felt anxious about sharing their experiences
+user is undergoing therapy and finds it beneficial but sometimes tough",,,0.41281433300173376
+p1,p1_conv_18:5,reme,abstention,unknown.,2,yes,0.5055013749952195,320,4,,2,2,2,"user has been feeling anxious lately and is starting a new blog on mental health
+user has a blog about mental health and someone reached out after finding it
+user recently started therapy
+user is undergoing therapy and finds it beneficial but sometimes tough
+user is in therapy and trying to apply what they've learned",,,0.4734896250010934
+p1,p1_conv_18:6,reme,user modeling,"Sarah views writing about her experiences as a way to process her thoughts and feelings. She finds writing and blogging therapeutic, and she prefers writing things down because it helps her feel like actions are being taken. She is also interested in self-expression and connecting with people who resonate with her story, and she hopes to keep up with writing and share more on her blog.",1,no,0.8238050420040963,328,72,,1,1,1,"user uses writing as a way to process thoughts and feelings
+user enjoys writing and finds blogging therapeutic
+user is interested in writing, self-expression, and connecting with people who resonate with their story
+user prefers writing things down as it helps them feel like actions are being taken
+user hopes to keep up with writing and share more on their blog",,,0.4243227080005454
+p1,p1_conv_19:1,reme,temporal reasoning,"Based on the available information, the user's ongoing work stress stems from receiving lukewarm feedback from their boss, which they feel is not as encouraging as hoped. Additionally, they had a troubling incident with their old boss and are now on edge about everything, and they are also dealing with personal space issues at work. However, the memories do not specify a single dated event as of October 5, 2025, so the precise triggering event cannot be determined.
+
+Answer: The user is experiencing ongoing work stress related to lukewarm feedback from their boss (which they feel is not as encouraging as hoped), a troubling past incident with an old boss that leaves them on edge, and personal space issues at work. The specific event as of October 5, 2025 cannot be confirmed from the available information.",0,no,1.1322595000092406,346,164,,0,0,0,"user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user had a troubling incident with their old boss and is now on edge about everything
+user does not want to return to feeling stressed and anxious about going to work every day
+user is experiencing work stress and personal space issues",,,0.6119624160055537
+p1,p1_conv_19:2,reme,conflict detection,"Yes. The user was in a relationship of almost ten years that has ended (with the partner now involved with someone else), and the user's relationship with Jack has had ups and downs, with the two deciding to take a break.",1,no,0.8078730829874985,334,47,,1,1,1,"user has a relationship with Jack that has had ups and downs
+user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user has cut back hours at work and has a relationship status
+user has a close friend whom they have known for over 20 years
+user and Jack have decided to take a break in their relationship",,,0.44825733300240245
+p1,p1_conv_19:3,reme,abstention,unknown,2,yes,0.38080916700710077,320,1,,2,2,2,"user has decided to cut down on working hours
+user is feeling pressure from work despite working fewer hours
+user has cut back hours at work and has a relationship status
+user enjoys painting as an escape and has reduced work hours to focus on personal projects
+user has cut back on work hours and focuses on painting",,,0.40383808300248347
+p1,p1_conv_19:4,reme,user modeling,"Based on the available information, the user's approach to managing anxiety includes learning to cope with everyday anxieties, taking things one step at a time, breathing, and slowly reassessing everything, as well as considering mindfulness exercises and seeing a therapist. However, the memories do not provide a clear timeline showing how this approach has evolved over time, so a definitive answer about its evolution cannot be determined.
+
+Answer: unknown",1,no,0.7025701660022605,339,81,,1,1,1,"user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user prefers to take things one step at a time, breathe, and slowly reassess everything
+user has been feeling anxious lately and is starting a new blog on mental health
+user experiences anxiety and self-doubt and has been recommended mindfulness exercises
+user is seeing a therapist and experiences anxiety",,,0.4572172089974629
+p1,p1_conv_20:1,reme,information extraction,Sarah's therapist recommended painting to help with her anxiety.,0,no,0.5929303339944454,347,13,,0,0,0,"user is seeing a therapist and experiences anxiety
+user is in therapy and has interests in painting and writing
+user is in therapy and has been trying to immerse themselves in painting as suggested by their therapist
+user is managing stress with a therapist's suggestion and has started painting as a hobby
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with",,,0.46383883399539627
+p1,p1_conv_20:2,reme,temporal reasoning,unknown.,0,yes,0.5559867499978282,340,4,,0,0,0,"user broke down emotionally in October 2026
+user feels uneasy around family and dreads family gatherings
+user experienced a health scare around December 9, 2026
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user worries their fears will be dismissed again and does not want to feel that way anymore",,,0.9834334579936694
+p1,p1_conv_20:3,reme,conflict detection,unknown,0,yes,0.3697288330004085,339,1,,0,0,0,"user is seeing a therapist and experiences anxiety
+user is seeing a therapist and aims to do one mindfulness session a day
+user experiences anxiety and self-doubt and has been recommended mindfulness exercises
+user intends to try a mindfulness session tonight
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with",,,0.4863261669961503
+p1,p1_conv_20:4,reme,abstention,unknown.,2,yes,0.8094411250058329,340,4,,2,2,2,"user had a performance review on December 15, 2026, which did not go as well as hoped
+user is experiencing work stress and received lukewarm feedback from their boss
+user is experiencing work stress and feels their boss's feedback is not as encouraging as hoped
+user is worried about their performance reviews
+user received 'adequate' feedback on their work and hoped for more positive evaluation",,,0.47609845899569336
+p1,p1_conv_20:5,reme,user modeling,"On October 12, 2025, Sarah is managing her stress and anxiety aside from therapy by painting as a hobby, which was suggested by her therapist.",0,no,0.41930816699459683,349,32,,0,0,0,"user is managing stress with a therapist's suggestion and has started painting as a hobby
+user felt a wave of panic today, like everything was too much, while working on stress management
+user is seeing a therapist and experiences anxiety
+user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties
+user is undergoing therapy and finds it beneficial but sometimes tough",,,0.8489244580123341
+p1,p1_conv_21:1,reme,information extraction,Sarah decided to take a break from Jack.,2,no,0.3720601669920143,324,9,,2,2,2,"user and Jack have decided to take a break in their relationship
+user feels they and their partner need space to process things
+user is taking a sabbatical and focusing on writing
+user recently went through a breakup and is facing work-related difficulties
+user is seeing a therapist and considering a sabbatical to regroup and find balance",,,0.48113679100060835
+p1,p1_conv_21:2,reme,conflict detection,"Based on the available information, no — Sarah's relationship with Jack was not steady and without issues. The memories indicate that their relationship ""has had ups and downs,"" that they ""decided to take a break,"" that there was ""an argument"" between them, and that Sarah has a ""difficult working relationship with Jack that is affecting them significantly."" They are also ""working on giving each other space.""",2,no,0.9764814170048339,341,82,,2,2,2,"user has a relationship with Jack that has had ups and downs
+user and Jack have decided to take a break in their relationship
+user has a difficult working relationship with Jack that is affecting them significantly
+user had an argument with Jack, who is user's colleague and dating partner
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend",,,0.4039378329907777
+p1,p1_conv_21:3,reme,abstention,unknown,2,yes,0.33975075000489596,345,3,,2,2,2,"user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user has an office job where they feel undervalued, and writes a blog where people care about their opinions
+user's boss has resigned
+user is a self-published author with some online work and is not the sole breadwinner in their household",,,0.5001631670020288
+p1,p1_conv_21:4,reme,user modeling,"unknown. The available memories do not describe how Sarah is managing her personal struggles as of October 12, 2025; they only mention general preferences (valuing supportive spaces, taking things one day at a time), emotional struggles ""today,"" supporting a struggling friend, an emotional breakdown in October 2026, and considering posts about managing everyday anxieties—none of which establish her current management as of that date.",0,no,1.0300519169977633,341,85,,0,0,0,"user values supportive spaces and prefers taking things one day at a time
+user is struggling emotionally today and needs someone to talk to
+user has a friend who is struggling and user tries to support them without overstepping
+user broke down emotionally in October 2026
+user is learning to cope with everyday anxieties and considering doing a series of posts dedicated to managing everyday anxieties",,,0.49736208299873397
+p1,p1_conv_22:1,reme,information extraction,unknown.,0,yes,0.7661787079996429,341,4,,0,0,0,"user enjoys painting as an escape and has reduced work hours to focus on personal projects
+user is reducing work hours and focusing on painting to improve mental health
+user spent New Year's Eve with Mark, who is finally out of the hospital
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is taking a sabbatical and focusing on writing",,,1.1611677089967998
+p1,p1_conv_22:2,reme,temporal reasoning,"unknown. The available memories mention that Sarah sometimes feels like she is failing at everything and that she uses painting and art classes as a creative escape, but they do not describe how her sense of inadequacy has influenced her view of her art class.",0,no,0.7456649580126395,336,51,,0,0,0,"user recently started attending a local art class to improve painting skills
+user enjoys painting and attends an art class
+user enjoys creative activities like art to calm the mind and attends a local art class to meet people
+user sometimes feels like they are failing at everything
+user uses painting and art classes as a creative escape and has experienced stress from previous career paths and relationships",,,0.4798513749992708
+p1,p1_conv_22:3,reme,conflict detection,"Based on the available information, I cannot definitively confirm Sarah and Jack's current relationship status as of October 28, 2025. The memories indicate that Sarah and Jack have decided to take a break in their relationship and are working on giving each other space, but there is no information confirming whether they are currently together or separated as of that specific date.
+
+Answer: unknown",1,no,0.8572397499956423,348,75,,1,1,1,"user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user had an argument with Jack, who is user's colleague and dating partner
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user has a difficult working relationship with Jack that is affecting them significantly",,,0.4734466249938123
+p1,p1_conv_22:4,reme,user modeling,"unknown. The available memories are dated December 15, 2026, and describe the user's therapy session, reduced work hours, painting, and self-care struggles—but they do not provide information about Sarah's perspective on self-care as of October 28, 2025, nor any evolution over time.",0,no,0.6555189169885125,358,65,,0,0,0,"user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user is reducing work hours and focusing on painting to improve mental health
+user is glad to have more time for themselves but worries about their career
+user values heartfelt conversations about things that matter most and finds them therapeutic
+user values supportive spaces and prefers taking things one day at a time",,,0.4584601249953266
+p1,p1_conv_23:1,reme,information extraction,The blog's subject matter is mental health.,2,no,0.8504271660058293,334,11,,2,2,2,"user has a blog with followers
+user focuses on their blog and art as outlets
+user has a blog about mental health and someone reached out after finding it
+user hopes to keep up with writing and share more on their blog
+user has been feeling anxious lately and is starting a new blog on mental health",,,0.44267987499188166
+p1,p1_conv_23:2,reme,temporal reasoning,unknown,0,yes,0.4154687500122236,329,1,,0,0,0,"user is in therapy and feels guilty about focusing on their own feelings when a friend is struggling
+user reconnected with an old college friend
+user is seeing a therapist who has helped them gain perspective on their relationships
+user's close friend has been dealing with depression
+user is seeing a therapist and feels overwhelmed with work",,,0.8005425839946838
+p1,p1_conv_23:3,reme,user modeling,unknown,0,yes,0.296348959003808,334,1,,0,0,0,"user reconnected with an old college friend
+user had a supportive person during college and values having that kind of support again
+user confessed feelings to a colleague and they decided to start dating
+user has a close friend whom they have known for over 20 years
+user is in a romantic relationship with a colleague and worries about colleagues' reactions and gossip",,,0.42484012500790413
+p1,p1_conv_24:1,reme,temporal reasoning,unknown,0,yes,0.48290370899485424,349,1,,0,0,0,"user feels overwhelmed because others ask many questions about their life choices
+user experiences tension or conflict with family/others who question their life choices
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user is glad to have more time for themselves but worries about their career
+user's parents recently visited and are worried about user's lifestyle and choices",,,0.6328504160046577
+p1,p1_conv_24:2,reme,conflict detection,unknown,0,yes,0.3472302500013029,329,1,,0,0,0,"user has cut back hours at work and has a relationship status
+user has cut back on work hours and focuses on painting
+user plans to cut back on work
+user has decided to cut down on working hours
+user is reducing work hours and focusing on painting to improve mental health",,,0.4657017919962527
+p1,p1_conv_24:3,reme,user modeling,unknown,0,yes,0.5742757499974687,344,3,,0,0,0,"user values heartfelt conversations about things that matter most and finds them therapeutic
+user is trying to set some boundaries but finds it challenging
+user's parents recently visited and are worried about user's lifestyle and choices
+user recently had a good talk that cleared the air but still feels anxious about balancing everything
+user plans to talk to him tonight and values being open in communication",,,0.7876807919965358
+p1,p1_conv_24:4,reme,abstention,unknown,2,yes,1.2449249170022085,348,1,,2,2,2,"user's parents showed up unannounced and it is stressing user out
+user feels guilty for not being more patient with their parents, who they acknowledge mean well
+user's parents recently visited and are worried about user's lifestyle and choices
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user is in a relationship and had a disagreement about personal space and independence",,,0.6960259999905247
+p1,p1_conv_25:1,reme,information extraction,"Sarah hopes to explore painting, particularly landscapes, and to visit places in real life.",1,no,0.5025306250026915,327,19,,1,1,1,"user is taking a sabbatical and focusing on writing
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user likes painting and hopes to explore places in real life
+user is currently on time off and hopes to explore painting
+user loves painting landscapes and has a therapist who suggested taking a vacation",,,0.5479416669986676
+p1,p1_conv_25:2,reme,temporal reasoning,"Sarah considered taking a sabbatical to regroup and find balance, and she is seeing a therapist. She is stepping away from work and feels relieved but anxious, and she strongly identifies with her work, feeling worried about the impact of the career break on her career.",1,no,0.7247902910021367,338,55,,1,1,1,"user is taking a sabbatical and focusing on writing
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is reducing work hours and focusing on painting to improve mental health
+user is stepping away from work and feels relieved but anxious
+user strongly identifies with their work and is currently taking a career break, feeling worried about its impact on their career",,,0.39019629200629424
+p1,p1_conv_25:3,reme,conflict detection,"unknown. The memories describe someone who finds blogging therapeutic and wants to share their journey to help others, but also feels vulnerable being open—there is no clear indication that Sarah feels confident about sharing her experiences.",1,no,0.5288851249933941,329,43,,1,1,1,"user has been feeling anxious lately and is starting a new blog on mental health
+user is deeply engaged in running a blog and recently received positive feedback from followers
+user has a blog about mental health and someone reached out after finding it
+user enjoys writing and finds blogging therapeutic
+user wants to share their journey to help others but feels vulnerable being open",,,0.3830327500036219
+p1,p1_conv_25:4,reme,user modeling,"Based on the available information, Sarah's perception of her identity in relation to work has evolved in the following ways:
+
+- She strongly identifies with her work and is currently taking a career break, feeling worried about its impact on her career.
+- She is seriously reconsidering her career path and doubts whether her current job is right for her.
+- She feels work can't function without her but is open to reconsidering this belief.
+- She is glad to have more time for herself but worries about her career.
+- She received feedback that validated her feelings and gave her a new sense of purpose, and was deeply affected by it.
+
+Overall, her identity appears to be shifting from one tightly bound to her work toward a more questioning and open stance—she still worries about her career and feels a strong attachment to work, but she is increasingly open to reexamining that attachment and finding new purpose.",1,no,1.6811782500008121,358,178,,1,1,1,"user is glad to have more time for themselves but worries about their career
+user received feedback that validated their feelings and gave them a new sense of purpose, and was deeply affected by it
+user is seriously reconsidering their career path and doubts whether their current job is right for them
+user feels work can't function without them but is open to reconsidering this belief
+user strongly identifies with their work and is currently taking a career break, feeling worried about its impact on their career",,,0.4230907080054749
+p1,p1_conv_26:1,reme,information extraction,unknown.,0,yes,0.404180790996179,352,4,,0,0,0,"user is deeply engaged in running a blog and recently received positive feedback from followers
+user received feedback that validated their feelings and gave them a new sense of purpose, and was deeply affected by it
+user received 'adequate' feedback on their work and hoped for more positive evaluation
+user is worried about their performance reviews
+user is in a relationship with Jack that is currently rocky, balancing need for space with mutual support",,,0.6148097499972209
+p1,p1_conv_26:2,reme,temporal reasoning,"unknown. The available memories only indicate that the user has a blog with followers, is deeply engaged in running it, recently received positive feedback, hopes to keep writing and sharing more, and focuses on her blog and art as outlets. They do not describe how her perception of the blog has changed over time.",1,no,0.7848690839891788,336,63,,1,1,1,"user has a blog with followers
+user is deeply engaged in running a blog and recently received positive feedback from followers
+user hopes to keep up with writing and share more on their blog
+user has art classes and a blog, and prefers focusing on things that lift them up
+user focuses on their blog and art as outlets",,,0.8253103749884758
+p1,p1_conv_26:3,reme,user modeling,"Based on the available information, Sarah's approach to managing stress has evolved in the following ways:
+
+- She prefers to take things one step at a time, breathe, and slowly reassess everything.
+- She is reducing her work hours and focusing on painting to improve her mental health.
+- She recognizes she has been holding in a lot of emotions, especially stress from work, and feels she should find a way to let it out.
+- She is glad to have more time for herself but worries about her career.
+- She recently felt a wave of panic, like everything was too much, while working on stress management.
+
+In short, Sarah has moved toward a slower, more deliberate approach—stepping back, reducing work hours, channeling energy into painting, and acknowledging the need to release pent-up emotions—though she still experiences moments of panic and career-related worry.",1,no,1.630829875008203,362,173,,1,1,1,"user prefers to take things one step at a time, breathe, and slowly reassess everything
+user is glad to have more time for themselves but worries about their career
+user felt a wave of panic today, like everything was too much, while working on stress management
+user is reducing work hours and focusing on painting to improve mental health
+user has been holding in a lot of emotions, especially stress from work, and feels they should find a way to let it out",,,0.5787936249980703
+p1,p1_conv_26:4,reme,abstention,unknown,2,yes,0.3565897919907002,320,1,,2,2,2,"user has a blog with followers
+user focuses on their blog and art as outlets
+user has a blog about mental health and someone reached out after finding it
+user is deeply engaged in running a blog and recently received positive feedback from followers
+user has been feeling anxious lately and is starting a new blog on mental health",,,0.8589723329932895
+p1,p1_conv_26:5,reme,user modeling,Sarah hopes to keep up with writing and share more on her blog.,1,no,0.37111241699312814,322,16,,1,1,1,"user hopes to keep up with writing and share more on their blog
+user has a blog with followers
+user has art classes and a blog, and prefers focusing on things that lift them up
+user is deeply engaged in running a blog and recently received positive feedback from followers
+user focuses on their blog and art as outlets",,,0.359144792004372
+p1,p1_conv_27:1,reme,temporal reasoning,unknown,0,yes,0.3115130410005804,354,1,,0,0,0,"user values heartfelt conversations about things that matter most and finds them therapeutic
+user wants to share their journey to help others but feels vulnerable being open
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user recently had an argument with their partner and decided to take a break in the relationship
+user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else",,,0.33116920899192337
+p1,p1_conv_27:2,reme,conflict detection,"Based on the available information, the seeker expresses fear of making permanent decisions and worries about committing to bigger plans like moving in together, and is scared of losing independence. This suggests she is not fully content with her relationship state.
+
+Answer: False",1,no,0.7936084999964805,368,49,,0,1,1,"user was in a relationship of almost ten years that has ended, and the partner is now involved with someone else
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is afraid of making permanent decisions and worries about committing to bigger plans like moving in together or career changes
+user has a close friend whom they have known for over 20 years
+user is considering moving in with a partner and is scared of losing independence",,,0.4913032089971239
+p1,p1_conv_27:3,reme,abstention,unknown,2,yes,0.373371458001202,333,1,,2,2,2,"user is taking a sabbatical and focusing on writing
+user is seeing a therapist and considering a sabbatical to regroup and find balance
+user is currently on time off and hopes to explore painting
+user is glad to have more time for themselves but worries about their career
+user has invested heavily in their current career and finds it hard to consider leaving",,,0.359803584011388
+p1,p1_conv_27:4,reme,user modeling,"Based on the available information, the seeker's attitude towards her relationship appears to have shifted from actively trying to be more present with a withdrawn partner, to feeling sad but also relieved and wanting to focus on herself. She has also experienced stress from differing personal space needs in the relationship, alongside a health scare with her partner's support. Overall, the recent change suggests a move toward prioritizing her own needs and space, accompanied by mixed emotions (sadness and relief) rather than continued efforts to close the distance with her partner.
+
+Answer: Recently, the seeker has moved from trying to be more present with her withdrawn partner to feeling sad yet relieved and wanting to focus on herself, while also dealing with stress from differing personal space needs and a health scare that her partner supported her through.",0,no,1.0504890000011073,351,158,,0,1,0,"user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is glad to have more time for themselves but worries about their career
+user is feeling sad but also a bit relieved and wants to focus on themselves
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user feels relieved but nervous about how someone close to them will manage",,,0.3912372089980636
+p1,p1_conv_27:5,reme,user modeling,unknown,0,yes,0.34500991700042505,325,1,,0,0,0,"user hopes to keep up with writing and share more on their blog
+user has art classes and a blog, and prefers focusing on things that lift them up
+user has a blog with followers
+user enjoys writing and finds blogging therapeutic
+user is deeply engaged in running a blog and recently received positive feedback from followers",,,0.36394608300179243
+p1,p1_conv_28:1,reme,information extraction,"Sarah spent New Year's Eve with Mark, who is finally out of the hospital.",2,no,0.6726685000030557,340,19,,2,2,2,"user spent New Year's Eve with Mark, who is finally out of the hospital
+user came home from work early last Thursday and found out about a man at ""his"" place, indicating a relationship problem
+user had an argument with Jack, who is user's colleague and dating partner
+user had an emotional experience last night
+user enjoys meeting new people who share the same interest but sometimes feels out of place",,,0.3702123749972088
+p1,p1_conv_28:2,reme,temporal reasoning,"As of New Year's Eve, Sarah feels hopeful but also scared, fearing a return to old patterns, and worries about losing sight of progress and getting overwhelmed after a tough year.",2,no,0.5262368749972666,331,38,,2,2,2,"user spent New Year's Eve with Mark, who is finally out of the hospital
+user has had a tough year and worries about losing sight of progress and getting overwhelmed
+user feels hopeful but also scared, fearing a return to old patterns
+user feels relieved but nervous about how someone close to them will manage
+user had an emotional experience last night",,,0.43498445801378693
+p1,p1_conv_28:3,reme,user modeling,"Sarah's current source of hope and healing is painting, which she describes as healing for her, along with heartfelt conversations about things that matter most, which she finds therapeutic. She feels hopeful but also scared, fearing a return to old patterns.",1,no,0.6767863330023829,349,50,,1,1,1,"user is passionate about the theme of resilience and art as healing, and painting has been healing for them
+user feels hopeful but also scared, fearing a return to old patterns
+user had a therapy/counseling session on December 15, 2026, discussing prioritizing self-care, which they are currently struggling with
+user values being listened to and appreciates emotional support
+user values heartfelt conversations about things that matter most and finds them therapeutic",,,0.38535420900734607

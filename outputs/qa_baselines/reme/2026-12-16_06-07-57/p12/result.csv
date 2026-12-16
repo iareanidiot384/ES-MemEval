@@ -1,0 +1,552 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency
+p12,timeline:1,reme,information extraction,unknown,0,yes,0.4708567500056233,322,1,,0,0,0,"user had a breakup with their boyfriend
+user's close person Jessica is moving away for a job
+user recently reconnected with a childhood friend who just moved to Chicago
+user is still confused about why a past relationship ended and seeks understanding to move on
+user's partner walked out on them and user feels sad",472.61678479099646,0,0.35628154200094286
+p12,timeline:2,reme,temporal reasoning,"unknown. The available memories mention that the user feels overwhelmed at work and has decided to start looking for a new job, but they do not specify when Charlotte began considering new job opportunities, nor do they confirm that ""the user"" refers to Charlotte.",0,no,0.5374593750020722,327,52,,1,0,0,"user feels overwhelmed at work and has decided to start looking for a new job
+user is seeing a therapist and has stress and career concerns
+user has a persistent problem and experiences work-related stress
+user's work hours have increased without official notice, causing stress
+user is attending therapy, which has been helping with stress and career issues",,,0.3767448750004405
+p12,timeline:3,reme,conflict detection,"Yes, Charlotte received negative feedback from her job, including a poor performance review and being publicly called out by her boss for errors in a project report.",1,no,0.7760861669958103,337,32,,1,1,1,"user received recognition for a project and recently got negative feedback, causing underlying stress
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user worries that if their suggestion is rejected, others will think negatively about them
+user made errors in a project report and was publicly called out by their boss, feeling humiliated
+user recently received a poor performance review at work",,,0.39223858299374115
+p12,timeline:4,reme,abstention,unknown,2,yes,0.6044600839959458,330,1,,2,2,2,"Alex reached out to user last night
+user has been dealing with a lot at work and Jessica has been a big help
+user has a friend and a boss, and is considering cutting back work hours
+user plans to have a talk with their boss
+user has a boss and is worried about hurting a female person's feelings and messing things up with the boss",,,0.3488450409931829
+p12,timeline:5,reme,user modeling,"unknown. The available memories mention that Charlotte is in therapy, finds it helpful but struggles on difficult days, is working on stress management and allowing herself to enjoy new experiences, and feels unable to balance everything—but they do not describe how her approach to her mental health has changed over time.",1,no,0.7090130419965135,327,60,,1,0,1,"user is in therapy and finds it helpful but struggles on difficult days
+user is seeing a therapist and has stress and career concerns
+user is undergoing therapy and working on allowing themselves to enjoy new experiences
+user is working through stress management techniques in sessions
+user feels unable to balance everything and has experienced shifts in priorities, especially regarding work",,,0.3623051670001587
+p12,esc894:1,reme,information extraction,The user had been with their partner for 5 years.,2,no,0.38915208300750237,329,12,,2,2,2,"user has been in a relationship for 5 years and is upset that their partner acted without giving reasons
+user's partner walked out on them and user feels sad
+user's close person Jessica is moving away for a job
+user is in a long-distance relationship requiring video calls and visits
+user is surprised by an issue in a relationship they thought was okay",,,0.3896211250103079
+p12,esc894:2,reme,temporal reasoning,The user plans to find something new to do in their free time and to rebuild the parts of their personal life they neglected due to work.,1,no,0.48012624999682885,326,30,,1,1,1,"user had a breakup with their boyfriend
+user's partner walked out on them and user feels sad
+user is still confused about why a past relationship ended and seeks understanding to move on
+user has neglected parts of their personal life due to work and plans to rebuild them
+user plans to find something new to do in their free time",,,0.36799883299681824
+p12,esc894:3,reme,conflict detection,"True. The memories indicate the user is the kind of person who blames oneself, and after their partner walked out, they feel sad and confused—suggesting a tendency to take the blame for the breakup.",1,no,0.6778414590080502,323,43,,1,1,1,"user is usually the kind of person who blames oneself
+user had a breakup with their boyfriend
+user's partner walked out on them and user feels sad
+user is still confused about why a past relationship ended and seeks understanding to move on
+user's confidence was shaken after being called out for mistakes",,,0.4459232919907663
+p12,esc894:4,reme,user modeling,"Based on the available information, the user expresses interest in several hobbies—yoga, meditation, reading, and photography—and mentions having practiced yoga before with the intention to resume it. However, the memories do not describe the user's overall *approach* towards their interests and hobbies in a general or reflective way.
+
+Answer: unknown",1,no,0.7028638750052778,319,66,,1,1,1,"user wants to find ways to relax more and possibly pick up a hobby
+user is interested in yoga and meditation
+user enjoys reading and has a long list of books to read
+user has practiced yoga before and intends to resume it
+user has an interest in photography and enjoys spending time outdoors",,,0.3770070409955224
+p12,esc1212:1,reme,information extraction,"The user's current emotional struggle is due to unresolved feelings about a past relationship or connection, despite thinking they were over it. This is accompanied by distress, anxiety (which can be triggered by small things), and feeling unsure about everything lately.",1,no,0.6257691669889027,318,50,,1,1,1,"user still has unresolved feelings about a past relationship or connection despite thinking they were over it
+user is feeling distressed and needs someone to talk to
+user experiences anxiety when thinking about a certain matter
+user experiences anxiety that can be triggered by small things
+user has been feeling unsure about everything lately",,,0.3846842079947237
+p12,esc1212:2,reme,temporal reasoning,unknown,0,yes,0.32882574999530334,334,3,,0,0,0,"user is feeling down and seeks emotional support through conversation
+user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head
+user is seeking someone to talk to and needs emotional support
+user is seeking someone to talk to right now, indicating a need for emotional support or companionship
+user is open to supportive friendship and values feeling connected",,,0.3595264580071671
+p12,esc1212:3,reme,user modeling,"The user finds comfort in talking things through—talking through her feelings with someone who listens, which leaves her feeling emotionally lighter.",0,no,0.5452084999997169,326,28,,0,0,0,"user finds comfort in talking things through
+user is feeling distressed and needs someone to talk to
+user tends to isolate themselves when dealing with ongoing difficulties
+user feels emotionally lighter after talking through their feelings and appreciates being listened to
+user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head",,,0.42241454200120643
+p12,esc1212:4,reme,abstention,unknown.,2,yes,0.33236800000304356,325,4,,2,2,2,"user had a breakup with their boyfriend
+user's partner walked out on them and user feels sad
+user is still confused about why a past relationship ended and seeks understanding to move on
+user's close person Jessica is moving away for a job
+user feels hopeless and that there is no end in sight, especially after events last month",,,0.38783512500231154
+p12,esc989:1,reme,temporal reasoning,unknown.,0,yes,0.34509079200506676,311,2,,0,0,0,"user has a sleep disorder problem
+user's sleep has been irregular and is experiencing stress
+user is not able to sleep on time daily
+user has irregular sleep and constant stress
+user has a persistent problem and experiences work-related stress",,,0.3668472080025822
+p12,esc989:2,reme,temporal reasoning,"The available memories indicate that Charlotte has irregular sleep, constant stress, a sleep disorder, difficulty sleeping on time daily, and fluctuating mood with occasional slips back into old habits. However, they do not identify any specific recent life changes that could be contributing to her sleep problems, so the answer is unknown.",0,no,0.8292716660071164,311,62,,0,0,0,"user's sleep has been irregular and is experiencing stress
+user has a sleep disorder problem
+user has irregular sleep and constant stress
+user is not able to sleep on time daily
+user experiences fluctuating mood and sometimes slips back into old habits",,,0.41111349999846425
+p12,esc989:3,reme,conflict detection,unknown,0,yes,0.3067217499919934,316,1,,0,0,0,"user experienced a panic attack at work and has been working extended hours since last fall
+user has a persistent problem and experiences work-related stress
+user has a sleep disorder problem
+user's sleep has been irregular and is experiencing stress
+user attends therapy and experiences work stress",,,0.4180263750022277
+p12,esc989:4,reme,information extraction,unknown,0,yes,0.4476961670006858,307,1,,0,0,0,"user is not able to sleep on time daily
+user has a sleep disorder problem
+user's sleep has been irregular and is experiencing stress
+user has irregular sleep and constant stress
+user is seeking someone to talk to and needs emotional support",,,0.37160395899263676
+p12,esc989:5,reme,user modeling,unknown.,0,yes,0.35892558399064,330,4,,0,0,0,"user is seeing a therapist and has stress and career concerns
+user has a persistent problem and experiences work-related stress
+user attends therapy and experiences work stress
+user felt relaxed after talking and laughing with someone, which distracted them from work issues
+user is attending therapy, which has been helping with stress and career issues",,,0.3613744579924969
+p12,esc989:6,reme,abstention,"Charlotte's additional work stress is being caused by unannounced extra work hours and an increased workload, which leaves her feeling constantly behind and that her efforts are never enough. This is compounded by a bad performance review she received a few months ago.",0,no,0.9609367079974618,321,49,,0,0,0,"user has a persistent problem and experiences work-related stress
+user experiences increased work stress
+user is experiencing unannounced extra work hours and feels constantly behind
+user has been working extra hours and feels it is never enough
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload",,,0.3530100829957519
+p12,esc559:1,reme,information extraction,unknown.,0,yes,0.3814438749977853,332,4,,0,0,0,"user tends to avoid bringing up issues out of fear of making things worse or being seen as complaining
+user is seeing a therapist and has stress and career concerns
+user feels uncomfortable sharing personal matters with boss or coworkers
+user often feels judged or not doing enough in one-on-one interactions
+user worries that if their suggestion is rejected, others will think negatively about them",,,0.3815940420026891
+p12,esc559:2,reme,temporal reasoning,unknown.,0,yes,0.330840624999837,324,2,,0,0,0,"user feels anxious whenever thinking about their career
+user is seeing a therapist and has stress and career concerns
+user is attending therapy, which has been helping with stress and career issues
+user is often anxious about repeating past mistakes and disappointing their boss
+user has been feeling a lot of pressure at work lately",,,0.33031916699837893
+p12,esc559:3,reme,conflict detection,"Yes, Charlotte has previously planned to have a talk with her boss, though she feels uncomfortable sharing personal matters with her boss or coworkers.",1,no,0.4751272919966141,315,27,,0,1,1,"user feels anxious whenever thinking about their career
+user is often anxious about repeating past mistakes and disappointing their boss
+user plans to have a talk with their boss
+user feels uncomfortable sharing personal matters with boss or coworkers
+user is seeing a therapist and has stress and career concerns",,,0.3526456660038093
+p12,esc559:4,reme,abstention,unknown,2,yes,0.4658159170066938,337,1,,2,2,2,"user has been dealing with a lot at work and Jessica has been a big help
+user feels stuck at current position while people around them get promoted
+user has a friend and a boss, and is considering cutting back work hours
+user is worried about their boss viewing them differently and wants to redeem themselves at work
+user feels overwhelmed at work and has decided to start looking for a new job",,,0.41035295800247695
+p12,esc559:5,reme,user modeling,"unknown. The provided memories describe the user's plans and feelings about talking with their boss, but they do not mention anyone named Charlotte or any change in her attitude during a conversation.",0,no,0.511578500008909,334,38,,0,0,0,"user plans to have a talk with their boss
+user feels uncomfortable sharing personal matters with boss or coworkers
+user feels stuck at current position while people around them get promoted
+user has a boss and intends to build the courage to talk to their boss
+user made errors in a project report and was publicly called out by their boss, feeling humiliated",,,0.5934362910047639
+p12,esc1149:1,reme,temporal reasoning,"Based on the available information, I cannot determine which event happened first. The memory fragments describe the user's general anxiety about their career, work pressure, and therapy, but they do not mention ""Charlotte,"" ""staff appreciation Thursday,"" or ""anxiety about career advancement"" as distinct dated events. Without timestamps or specific event details, the chronological order cannot be established.
+
+Answer: unknown",0,no,0.9576947079913225,332,77,,0,0,0,"user feels anxious whenever thinking about their career
+user is seeing a therapist and has stress and career concerns
+user has been feeling a lot of pressure at work lately
+user is often anxious about repeating past mistakes and disappointing their boss
+user is attending therapy, which has been helping with stress and career issues",,,0.45746870899165515
+p12,esc1149:2,reme,information extraction,"During the staff appreciation Thursday event, Charlotte got super drunk in front of her boss and is worried about being judged or fired.",0,no,0.6923295839951606,353,27,,0,0,0,"user got super drunk in front of their boss at a staff appreciation Thursday event and is worried about being judged or fired
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user made errors in a project report and was publicly called out by their boss, feeling humiliated
+user's work hours have increased without official notice, causing stress
+user is experiencing unannounced extra work hours and feels constantly behind",,,0.660418416999164
+p12,esc1149:3,reme,conflict detection,unknown,0,yes,0.369571499992162,329,1,,0,0,0,"user has 10 years of working experience
+user has been in a relationship for 5 years and is upset that their partner acted without giving reasons
+user feels stuck at current position while people around them get promoted
+user has been dealing with a lot at work and Jessica has been a big help
+user's close person Jessica is moving away for a job",,,0.4200410829944303
+p12,esc1149:4,reme,user modeling,unknown,0,yes,0.6422235420031939,332,3,,0,0,0,"user plans to have a talk with their boss
+user feels uncomfortable sharing personal matters with boss or coworkers
+user has a boss and intends to build the courage to talk to their boss
+user made errors in a project report and was publicly called out by their boss, feeling humiliated
+user had a disagreement at work with a coworker",,,0.4141398750070948
+p12,esc1149:5,reme,abstention,unknown,2,yes,0.2758168340078555,337,1,,2,2,2,"user plans to have a talk with their boss
+user is worried about their boss viewing them differently and wants to redeem themselves at work
+user has a boss and is unsure whether the boss will like an idea
+user has a friend and a boss, and is considering cutting back work hours
+user has a boss and is worried about hurting a female person's feelings and messing things up with the boss",,,0.40791658298985567
+p12,p12_conv_1:1,reme,information extraction,unknown,0,yes,0.36484262500016484,337,1,,0,0,0,"user feels that having someone to talk to makes a daunting situation seem less overwhelming and expresses gratitude
+user is going through a difficult time and appreciates having someone who understands
+user is going through a difficult time and appreciates emotional support, feeling not alone
+user is seeking someone to talk to right now, indicating a need for emotional support or companionship
+user is seeking someone to talk to and needs emotional support",,,0.3777140409947606
+p12,p12_conv_1:2,reme,temporal reasoning,unknown.,0,yes,0.40179558300587814,324,4,,0,0,0,"user feels overwhelmed at work and has decided to start looking for a new job
+user feels overwhelmed by pressure from work and personal life
+user is seeing a therapist and has stress and career concerns
+user has a persistent problem and experiences work-related stress
+user has past experiences with burnout and worries about maintaining long-term efforts",,,0.3536778329871595
+p12,p12_conv_1:3,reme,conflict detection,"Yes, Charlotte has experienced panic attacks before — she had one at work and another at the office this week due to increasing workload.",0,no,0.6808759170089616,324,26,,0,0,0,"user experienced a panic attack at work and has been working extended hours since last fall
+user had a panic attack at the office this week due to increasing workload
+user experienced a racing heart and difficulty breathing during a stressful situation
+user feels pressured and anxious when feeling watched by others
+user has past experiences with burnout and worries about maintaining long-term efforts",,,0.41237829100282397
+p12,p12_conv_1:4,reme,abstention,unknown,2,yes,0.5461112500051968,337,1,,2,2,2,"user plans to have a talk with their boss
+user is worried about their boss viewing them differently and wants to redeem themselves at work
+user has a boss and is unsure whether the boss will like an idea
+user has a friend and a boss, and is considering cutting back work hours
+user has a boss and is worried about hurting a female person's feelings and messing things up with the boss",,,0.37418229099421296
+p12,p12_conv_1:5,reme,user modeling,unknown.,0,yes,0.3890317920013331,313,4,,0,0,0,"user is experiencing stress and wants to manage it better
+user is working through stress management techniques in sessions
+user is seeing a therapist and has stress and career concerns
+user attends therapy and experiences work stress
+user is attending therapy, which has been helping with stress and career issues",,,0.34397062500647735
+p12,p12_conv_2:1,reme,information extraction,unknown,0,yes,0.4354945420054719,317,1,,0,0,0,"user recently experienced a stressful event at work
+user has a persistent problem and experiences work-related stress
+user experiences increased work stress
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user is experiencing unannounced extra work hours and feels constantly behind",,,0.323181708008633
+p12,p12_conv_2:2,reme,temporal reasoning,"unknown. The available memories describe Charlotte's ongoing work-related stress, unannounced extra hours, feeling constantly behind, and pressure from work and personal life, but they do not specify any consecutive events or a timeline from June 2024 to now.",0,no,0.6619959579984425,326,52,,1,0,0,"user is experiencing unannounced extra work hours and feels constantly behind
+user has a persistent problem and experiences work-related stress
+user recently experienced a stressful event at work
+user feels overwhelmed by pressure from work and personal life
+user has been working extra hours and feels it is never enough",,,0.5275265419913922
+p12,p12_conv_2:3,reme,conflict detection,"unknown. The memories indicate Charlotte has tried meditation and breathing exercises and plans to meditate daily, but there is no information confirming whether she has been consistent with them.",1,no,0.6642830829950981,312,34,,1,1,1,"user has tried meditation and breathing exercises
+user is working through stress management techniques in sessions
+user is experiencing stress and wants to manage it better
+user attends therapy and experiences work stress
+user plans to meditate daily and discuss easing workload with someone at work",,,0.36134041599871125
+p12,p12_conv_2:4,reme,abstention,"unknown. The memories mention the user getting drunk in front of their boss and a disagreement with a coworker, but no coworker name or reference to ""Charlotte"" is provided.",2,no,1.0325502500054426,338,38,,2,2,2,"user got super drunk in front of their boss at a staff appreciation Thursday event and is worried about being judged or fired
+user had a disagreement at work with a coworker
+user feels uncomfortable sharing personal matters with boss or coworkers
+user plans to have a talk with their boss
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped",,,0.41277287500270177
+p12,p12_conv_2:5,reme,user modeling,"Based on the available information, I cannot determine how Charlotte's approach to managing her workload has changed over the course of the dialogue. The memory fragments describe Charlotte's feelings (overwhelmed, unable to balance everything, experiencing shifts in priorities) and her plan to talk with her boss, but they do not indicate any change in her approach over time.
+
+Answer: unknown",1,no,0.5971075830020709,330,74,,1,0,1,"user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user feels overwhelmed by managing too many things at once
+user plans to have a talk with their boss
+user feels overwhelmed by increasing responsibilities and hoped things would improve
+user is constantly trying to juggle work, personal commitments, and self-care",,,0.37281979199906345
+p12,p12_conv_3:1,reme,information extraction,"Charlotte's main workplace stressors are increased work stress, a lot of pressure at work lately, a bad performance review received a few months ago, additional workload, and feeling overwhelmed by pressure from work and personal life.",1,no,0.5570929579989752,317,44,,1,1,1,"user has a persistent problem and experiences work-related stress
+user experiences increased work stress
+user has been feeling a lot of pressure at work lately
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user feels overwhelmed by pressure from work and personal life",,,0.35985883401008323
+p12,p12_conv_3:2,reme,temporal reasoning,unknown,0,yes,0.39792479199240915,339,3,,0,0,0,"user made errors in a project report and was publicly called out by their boss, feeling humiliated
+user's boss has publicly criticized them for inaccuracies, and user now fears making mistakes in any setting
+user plans to have a talk with their boss
+user feels uncomfortable sharing personal matters with boss or coworkers
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload",,,0.43740900000557303
+p12,p12_conv_3:3,reme,conflict detection,unknown,0,yes,0.4350613330025226,319,1,,0,0,0,"user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user has a persistent problem and experiences work-related stress
+user is seeing a therapist and has stress and career concerns
+user experiences increased work stress
+user's work hours have increased without official notice, causing stress",,,0.5776427079981659
+p12,p12_conv_3:4,reme,abstention,unknown,2,yes,0.4573504169966327,322,1,,2,2,2,"user feels stuck at current position while people around them get promoted
+user has been dealing with a lot at work and Jessica has been a big help
+user feels overwhelmed at work and has decided to start looking for a new job
+user is seeing a therapist and has stress and career concerns
+user feels anxious whenever thinking about their career",,,0.910758750003879
+p12,p12_conv_3:5,reme,user modeling,unknown.,0,yes,0.3766707919858163,330,2,,0,0,0,"user is often anxious about repeating past mistakes and disappointing their boss
+user feels anxious whenever thinking about their career
+user has been feeling a lot of pressure at work lately
+user has a boss and is worried about hurting a female person's feelings and messing things up with the boss
+user feels pressured and anxious when feeling watched by others",,,0.3676336250064196
+p12,p12_conv_3:6,reme,user modeling,Charlotte has expressed interest in yoga and meditation.,0,no,0.42314483399968594,314,11,,0,0,0,"user's self-care routine has been slipping
+user is trying to focus on self-care and values revisiting old friendships
+user started a new self-care routine recently
+user is currently overwhelmed with many things going on, making self-care difficult
+user is interested in yoga and meditation",,,0.5508227499958593
+p12,p12_conv_4:1,reme,information extraction,"Charlotte is experiencing increased work stress due to unannounced extra work hours, additional workload, and feeling constantly behind, along with pressure at work and lingering stress from a bad performance review a few months ago.",1,no,0.8875633749994449,322,43,,1,1,1,"user has a persistent problem and experiences work-related stress
+user experiences increased work stress
+user is experiencing unannounced extra work hours and feels constantly behind
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user has been feeling a lot of pressure at work lately",,,0.43589999999676365
+p12,p12_conv_4:2,reme,temporal reasoning,unknown,0,yes,0.33900520800671075,335,1,,0,0,0,"user is in therapy and finds it helpful but struggles on difficult days
+user feels anxious but hopeful and wants to get back on a healthy path
+user is attending therapy, which has been helping with stress and career issues
+user is seeing a therapist and has stress and career concerns
+user plans to start over somewhere else for their well-being",,,0.5378896659967722
+p12,p12_conv_4:3,reme,conflict detection,"unknown. The available memories describe Charlotte feeling stuck, overwhelmed, and facing an urgent assignment and a workplace disagreement, but they do not provide enough information about her job responsibilities over time to determine whether a contradiction exists.",1,no,0.6035629170073662,331,44,,1,1,0,"user feels stuck at current position while people around them get promoted
+user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user received an urgent work assignment and felt unable to decline, partly due to workplace events last year
+user is struggling with consistency and feeling overwhelmed by expectations
+user had a disagreement at work with a coworker",,,0.35933337500318885
+p12,p12_conv_4:4,reme,abstention,unknown,2,yes,0.3772611250024056,330,1,,2,2,2,"user missed a big family event last weekend because of work
+user had a disagreement at work with a coworker
+user got super drunk in front of their boss at a staff appreciation Thursday event and is worried about being judged or fired
+user is experiencing heavy work stress and recently lost someone nearby
+user feels uncomfortable sharing personal matters with boss or coworkers",,,0.5728969579940895
+p12,p12_conv_4:5,reme,user modeling,unknown. The available memories only state that the user is seeing a therapist and working on stress and career concerns; they do not mention Charlotte or describe any evolution in her approach to handling personal and professional stress.,0,no,1.0573135830054525,316,43,,0,0,0,"user is seeing a therapist and has stress and career concerns
+user is attending therapy, which has been helping with stress and career issues
+user attends therapy and experiences work stress
+user is working through stress management techniques in sessions
+user is experiencing stress and wants to manage it better",,,0.4952131659956649
+p12,p12_conv_5:1,reme,information extraction,"The user is currently feeling overwhelmed by increasing responsibilities, managing too many things at once, multiple problems piling up, and even smaller tasks feeling daunting.",1,no,0.5643419580010232,319,32,,1,1,1,"user feels overwhelmed by increasing responsibilities and hoped things would improve
+user feels overwhelmed by managing too many things at once
+user feels overwhelmed by multiple problems piling up and cannot catch a break
+user feels overwhelmed currently but recognizes the need to prioritize something more
+user feels overwhelmed and finds even smaller tasks daunting right now",,,0.6244348329928471
+p12,p12_conv_5:2,reme,temporal reasoning,unknown.,0,yes,0.4549697080074111,321,4,,0,0,0,"user feels pressured and anxious when feeling watched by others
+user is seeing a therapist and has stress and career concerns
+user has been feeling a lot of pressure at work lately
+user recently experienced a stressful event at work
+user is experiencing stress from a disagreement and previously went through a difficult period",,,0.37655945800361224
+p12,p12_conv_5:3,reme,conflict detection,"unknown. The available memories indicate that the user has irregular sleep, a sleep disorder, and constant stress, but they do not mention Charlotte or provide any information about changes in sleep quality over time.",1,no,0.5159188749967143,304,41,,0,1,1,"user is not able to sleep on time daily
+user has a sleep disorder problem
+user's sleep has been irregular and is experiencing stress
+user has irregular sleep and constant stress
+user experiences fluctuating mood and sometimes slips back into old habits",,,0.3937125419906806
+p12,p12_conv_5:4,reme,abstention,unknown,2,yes,0.35087179200490937,334,1,,2,2,2,"user has been dealing with a lot at work and Jessica has been a big help
+user feels stuck at current position while people around them get promoted
+user plans to have a talk with their boss
+user has a boss and intends to build the courage to talk to their boss
+user received an urgent work assignment and felt unable to decline, partly due to workplace events last year",,,0.6339026250061579
+p12,p12_conv_5:5,reme,user modeling,"unknown. The available memories describe the user's self-care struggles and a new routine, but they do not mention Charlotte or how her approach to self-care has changed.",0,no,0.45811329199932516,322,35,,0,0,0,"user is trying to focus on self-care and values revisiting old friendships
+user's self-care routine has been slipping
+user started a new self-care routine recently
+user is currently overwhelmed with many things going on, making self-care difficult
+user is constantly trying to juggle work, personal commitments, and self-care",,,0.3730357919994276
+p12,p12_conv_6:1,reme,information extraction,unknown.,0,yes,0.3255170000047656,320,4,,0,0,0,"user recently attended a social gathering and felt very nervous
+user feels pressured and anxious when feeling watched by others
+user is working through stress management techniques in sessions
+user is experiencing stress and wants to manage it better
+user felt relaxed after talking and laughing with someone, which distracted them from work issues",,,0.3935892919980688
+p12,p12_conv_6:2,reme,temporal reasoning,"Based on the available information, the user recently attended a social gathering and felt very nervous. Their anxiety can be triggered by small things, and they feel pressured and anxious when feeling watched by others. However, the memories do not specify exactly which experiences at the social gathering contributed to the anxiety, so the precise cause is unknown.
+
+Answer: The user felt very nervous at a recent social gathering. Their anxiety is generally triggered by small things and by feeling watched by others, but the specific experiences at the gathering that contributed to the anxiety are not specified.",1,no,2.007779624997056,312,109,,1,1,1,"user feels pressured and anxious when feeling watched by others
+user recently attended a social gathering and felt very nervous
+user experiences anxiety when thinking about a certain matter
+user experiences anxiety that can be triggered by small things
+user is worried about feeling even more isolated",,,0.41549954100628383
+p12,p12_conv_6:3,reme,conflict detection,"Based on the available information, this statement is **false**. The memories indicate that the user has a supportive friend, enjoyed social interaction that helped them feel less stuck in their head, and felt relaxed after talking and laughing with someone. While the user does tend to isolate themselves during difficulties and feels pressure in networking-oriented settings, they are still able to engage successfully in some social contexts.",2,no,0.9149126249976689,339,76,,2,2,2,"user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head
+user tends to isolate themselves when dealing with ongoing difficulties
+user often feels judged or not doing enough in one-on-one interactions
+user feels high-stakes pressure in networking-oriented social meet-ups
+user felt relaxed after talking and laughing with someone, which distracted them from work issues",,,0.4772165830072481
+p12,p12_conv_6:4,reme,abstention,Sam,0,no,0.36329270800342783,330,3,,0,0,0,"user has a friend named Sam who is back in town and is supportive
+user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head
+user is open to supportive friendship and values feeling connected
+user values having people who care about them as a source of support
+user is seeking someone to talk to and needs emotional support",,,0.3539581660006661
+p12,p12_conv_6:5,reme,user modeling,"Through the dialogue, the user's perspective on social engagement appears to have shifted toward valuing it as a way to gain perspective and relief from work-related stress. They felt relaxed after talking and laughing with a supportive friend, which distracted them from work issues and helped them feel less stuck in their head. They also expressed appreciating conversations that provide perspective and affirmed that not everything must revolve around job performance, suggesting a greater appreciation for enjoying the moment through social interaction—though they still feel high-stakes pressure in networking-oriented social meet-ups.",2,no,1.1733248750097118,336,107,,2,2,2,"user appreciates conversations that provide perspective on their thoughts
+user felt relaxed after talking and laughing with someone, which distracted them from work issues
+user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head
+user values enjoying the moment and believes not everything must revolve around job performance
+user feels high-stakes pressure in networking-oriented social meet-ups",,,0.42061558399291243
+p12,p12_conv_7:1,reme,information extraction,unknown,0,yes,0.5283870419953018,338,3,,0,0,0,"user recently reconnected with a childhood friend who just moved to Chicago
+user made a new friend on a New Year's trip and is experiencing underlying stress
+user has friends and recently met new people at a gathering
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped
+user has a new understanding friend, and both need a fresh start this year",,,0.7613810409966391
+p12,p12_conv_7:2,reme,temporal reasoning,unknown.,0,yes,0.3945013330085203,328,4,,0,0,0,"user feels overwhelmed and distressed, experiencing recurring difficulties in life
+user feels overwhelmed by pressure from work and personal life
+user feels hopeless and that there is no end in sight, especially after events last month
+user has neglected parts of their personal life due to work and plans to rebuild them
+user's close person Jessica is moving away for a job",,,0.7487176249996992
+p12,p12_conv_7:3,reme,conflict detection,unknown,0,yes,0.33066308400884736,330,1,,0,0,0,"user often feels judged or not doing enough in one-on-one interactions
+user sometimes feels lost and needs reassurance that it's okay
+user has been feeling unsure about everything lately
+user feels hopeless and that there is no end in sight, especially after events last month
+user still has unresolved feelings about a past relationship or connection despite thinking they were over it",,,0.3451831659913296
+p12,p12_conv_7:4,reme,conflict detection,"unknown. The memories indicate Charlotte experiences persistent work-related stress and is attending therapy that has been helping with stress and career issues, but there is no information confirming she has completely resolved her workplace stress.",1,no,0.5375527089927346,310,41,,1,1,1,"user has a persistent problem and experiences work-related stress
+user attends therapy and experiences work stress
+user is seeing a therapist and has stress and career concerns
+user experiences increased work stress
+user is attending therapy, which has been helping with stress and career issues",,,0.3653876250027679
+p12,p12_conv_7:5,reme,abstention,unknown,2,yes,0.3212500419904245,327,1,,2,2,2,"user got super drunk in front of their boss at a staff appreciation Thursday event and is worried about being judged or fired
+user missed a big family event last weekend because of work
+user recently experienced a stressful event at work
+user recently attended a social gathering and felt very nervous
+user is experiencing heavy work stress and recently lost someone nearby",,,0.4280359580006916
+p12,p12_conv_7:6,reme,user modeling,"unknown. The available memories discuss the user's self-care, office tension, reconnecting with a childhood friend, and meeting new people, but they contain no information about Charlotte or her attitude toward new friendships.",0,no,0.6944297499867389,332,43,,0,0,0,"user is trying to focus on self-care and values revisiting old friendships
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped
+user recently reconnected with a childhood friend who just moved to Chicago
+user has friends and recently met new people at a gathering
+user has a new understanding friend, and both need a fresh start this year",,,0.4246778750093654
+p12,p12_conv_8:1,reme,information extraction,unknown,0,yes,0.40975175000494346,336,1,,0,0,0,"user has been in a relationship for 5 years and is upset that their partner acted without giving reasons
+user's close person Jessica is moving away for a job
+user's partner walked out on them and user feels sad
+user recently reconnected with a childhood friend who just moved to Chicago
+user is surprised by an issue in a relationship they thought was okay",,,0.4201508330006618
+p12,p12_conv_8:2,reme,temporal reasoning,"Alex reached out to Charlotte last night, which affected her emotions.",2,no,0.528597084005014,332,15,,2,2,2,"Alex reached out to user last night
+user's close person Jessica is moving away for a job
+user feels hopeless and that there is no end in sight, especially after events last month
+user is trying to stay positive but feels upset inside about someone else's great opportunity
+user feels that having someone to talk to makes a daunting situation seem less overwhelming and expresses gratitude",,,0.423384542009444
+p12,p12_conv_8:3,reme,temporal reasoning,Charlotte has said that attending therapy is helping her deal with stress and career issues.,2,no,0.46190512500470504,316,18,,2,2,2,"user is seeing a therapist and has stress and career concerns
+user is attending therapy, which has been helping with stress and career issues
+user feels anxious whenever thinking about their career
+user attends therapy and experiences work stress
+user is experiencing stress and wants to manage it better",,,0.45027887499600183
+p12,p12_conv_8:4,reme,conflict detection,unknown,0,yes,0.4619784590031486,315,1,,0,0,0,"Alex reached out to user last night
+user's close person Jessica is moving away for a job
+user had a breakup with their boyfriend
+user is still confused about why a past relationship ended and seeks understanding to move on
+user's partner walked out on them and user feels sad",,,0.4334052500053076
+p12,p12_conv_8:5,reme,abstention,unknown,2,yes,0.4261515420075739,314,1,,2,2,2,"Alex reached out to user last night
+user had a breakup with their boyfriend
+user's close person Jessica is moving away for a job
+user's partner walked out on them and user feels sad
+user is still confused about why a past relationship ended and seeks understanding to move on",,,0.35231375000148546
+p12,p12_conv_8:6,reme,user modeling,"unknown. The available memories only indicate that the user (presumably Charlotte) is seeing a therapist for stress and career concerns and is working through stress management techniques, but they do not describe how her approach to handling emotions and stress has evolved recently.",1,no,0.7318379580101464,317,51,,1,1,1,"user is seeing a therapist and has stress and career concerns
+user is working through stress management techniques in sessions
+user is attending therapy, which has been helping with stress and career issues
+user is experiencing stress and wants to manage it better
+user attends therapy and experiences work stress",,,0.34539991700148676
+p12,p12_conv_9:1,reme,information extraction,Charlotte received recognition from a higher department for her work on an interdepartmental project.,2,no,0.43900720799865667,321,19,,2,2,2,"user has been trying hard and wishes their efforts were recognized more
+user tends to struggle with allowing themselves to enjoy good things like recognition
+user received recognition from a higher department for work on an interdepartmental project
+user feels stuck at current position while people around them get promoted
+user recently received a poor performance review at work",,,0.4494033329974627
+p12,p12_conv_9:2,reme,temporal reasoning,unknown,0,yes,0.47000954099348746,334,3,,0,0,0,"user recently reconnected with a childhood friend who just moved to Chicago
+user has friends and recently met new people at a gathering
+user made a new friend on a New Year's trip and is experiencing underlying stress
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped
+user has a new understanding friend, and both need a fresh start this year",,,0.3431563749909401
+p12,p12_conv_9:3,reme,conflict detection,"unknown. The memories describe the user's mixed feelings about recognition—wishing their efforts were recognized more, struggling to allow themselves to enjoy recognition, feeling stuck while others get promoted, and feeling overwhelmed at work—but they do not identify anyone named Charlotte or establish that she is ""predominantly happy"" about recognition.",1,no,0.7862986660038587,328,66,,1,1,1,"user has been trying hard and wishes their efforts were recognized more
+user tends to struggle with allowing themselves to enjoy good things like recognition
+user feels overwhelmed at work and has decided to start looking for a new job
+user feels stuck at current position while people around them get promoted
+user values enjoying the moment and believes not everything must revolve around job performance",,,0.4206835829972988
+p12,p12_conv_9:4,reme,abstention,unknown,2,yes,0.35905133400228806,334,1,,2,2,2,"user has friends and recently met new people at a gathering
+user made a new friend on a New Year's trip and is experiencing underlying stress
+user recently reconnected with a childhood friend who just moved to Chicago
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped
+user has a new understanding friend, and both need a fresh start this year",,,0.44989841600181535
+p12,p12_conv_9:5,reme,user modeling,"unknown. The available memories only indicate that the user is seeing a therapist and working through stress management techniques, but they do not mention Charlotte or describe how her approach to handling stress has evolved.",1,no,1.6093337920028716,313,40,,1,0,1,"user is seeing a therapist and has stress and career concerns
+user is working through stress management techniques in sessions
+user is experiencing stress and wants to manage it better
+user is attending therapy, which has been helping with stress and career issues
+user attends therapy and experiences work stress",,,0.46492545799992513
+p12,p12_conv_10:1,reme,temporal reasoning,unknown,0,yes,0.6578747909952654,329,3,,0,0,0,"user has been trying hard and wishes their efforts were recognized more
+user received recognition from a higher department for work on an interdepartmental project
+user tends to struggle with allowing themselves to enjoy good things like recognition
+user feels overwhelmed at work and has decided to start looking for a new job
+user is surprised by an issue in a relationship they thought was okay",,,0.4682116249896353
+p12,p12_conv_10:2,reme,user modeling,"Based on the available information, Charlotte is worried about her family and feels she is losing touch with people who matter to her. She also acknowledges having been distant in a relationship. However, the memories do not provide a clear, specific account of how her sense of connection with her family has changed over time—only that she currently feels concerned about losing touch.
+
+Answer: Charlotte is worried about her family and feels she is losing touch with people who matter to her, and she acknowledges having been distant in a relationship. The specific nature of how her sense of connection with her family has changed is not detailed in the available information.",1,no,1.1752112499962095,328,124,,1,1,1,"user is worried about family and feels they are losing touch with people who matter
+user recently reconnected with a childhood friend who just moved to Chicago
+user's close person Jessica is moving away for a job
+user is trying to focus on self-care and values revisiting old friendships
+user acknowledges having been distant in a relationship",,,0.43250979199365247
+p12,p12_conv_10:3,reme,information extraction,Charlotte missed her cousin's wedding due to work.,2,no,0.7807312080112752,336,12,,2,2,2,"user missed a big family event last weekend because of work
+user missed a family event because of work and is questioning whether the job is worth it
+user missed their cousin's wedding, and has known the cousin since childhood
+user has been dealing with a lot at work and Jessica has been a big help
+user experienced a panic attack at work and has been working extended hours since last fall",,,0.41750970800057985
+p12,p12_conv_10:4,reme,conflict detection,"Based on the available information, there is no mention of anyone named Charlotte. The memories refer to an unnamed ""user"" and a person named Jessica. Therefore, the question cannot be answered.
+
+unknown",0,no,0.46894150000298396,317,39,,0,0,0,"user is feeling distressed and needs someone to talk to
+user values being heard and finds emotional relief in talking about their feelings
+user finds comfort in talking things through
+user is feeling down and seeks emotional support through conversation
+user's close person Jessica is moving away for a job",,,0.33305275000748225
+p12,p12_conv_10:5,reme,abstention,unknown,2,yes,0.5570472079998581,331,1,,2,2,2,"user missed their cousin's wedding, and has known the cousin since childhood
+user's close person Jessica is moving away for a job
+user recently reconnected with a childhood friend who just moved to Chicago
+user missed a family event because of work and is questioning whether the job is worth it
+user missed a big family event last weekend because of work",,,0.3720371670060558
+p12,p12_conv_11:1,reme,information extraction,unknown.,0,yes,0.491210833992227,337,4,,0,0,0,"user recently received a poor performance review at work
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload
+user made errors in a project report and was publicly called out by their boss, feeling humiliated
+user received recognition for a project and recently got negative feedback, causing underlying stress
+user often feels judged or not doing enough in one-on-one interactions",,,0.3579401669994695
+p12,p12_conv_11:2,reme,temporal reasoning,unknown.,0,yes,0.34507870899687987,315,4,,0,0,0,"user is experiencing stress and wants to manage it better
+user is seeing a therapist and has stress and career concerns
+user is attending therapy, which has been helping with stress and career issues
+user is working through stress management techniques in sessions
+user attends therapy and experiences work stress",,,0.3991691660048673
+p12,p12_conv_11:3,reme,conflict detection,"Yes, Charlotte received recognition from a higher department for her work on an interdepartmental project.",1,no,0.4390339159872383,329,19,,1,1,1,"user has been trying hard and wishes their efforts were recognized more
+user tends to struggle with allowing themselves to enjoy good things like recognition
+user feels stuck at current position while people around them get promoted
+user received recognition from a higher department for work on an interdepartmental project
+user recently reconnected with a childhood friend who just moved to Chicago",,,0.3200323329947423
+p12,p12_conv_11:4,reme,abstention,unknown,2,yes,0.36774516600416973,316,1,,2,2,2,"user is seeing a therapist and has stress and career concerns
+user is in therapy and finds it helpful but struggles on difficult days
+user is attending therapy, which has been helping with stress and career issues
+user attends therapy and experiences work stress
+user is undergoing therapy and working on allowing themselves to enjoy new experiences",,,0.3536259170068661
+p12,p12_conv_11:5,reme,user modeling,"According to the conversation, Charlotte's perspective on her job has evolved in that she now values enjoying the moment and believes not everything must revolve around job performance—a shift in priorities, especially regarding work. This contrasts with her earlier feelings of being stuck at her current position while others around her get promoted, and feeling unable to balance everything. She also plans to have a talk with her boss.",1,no,0.9276841249957215,327,78,,1,1,1,"user appreciates conversations that provide perspective on their thoughts
+user values enjoying the moment and believes not everything must revolve around job performance
+user plans to have a talk with their boss
+user feels stuck at current position while people around them get promoted
+user feels unable to balance everything and has experienced shifts in priorities, especially regarding work",,,0.4076463329984108
+p12,p12_conv_12:1,reme,information extraction,The user's childhood friend recently moved to Chicago.,2,no,0.41112737500225194,335,12,,2,2,2,"user recently reconnected with a childhood friend who just moved to Chicago
+user's close person Jessica is moving away for a job
+user has a new understanding friend, and both need a fresh start this year
+user made a new friend on a New Year's trip and is experiencing underlying stress
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped",,,0.7136955829919316
+p12,p12_conv_12:2,reme,temporal reasoning,unknown.,0,yes,0.28577287499501836,340,4,,0,0,0,"user recently experienced a stressful event at work
+user experienced work stress and significant events last year (2025) that made staying consistent difficult
+user received recognition for a project and recently got negative feedback, causing underlying stress
+user has a persistent problem and experiences work-related stress
+user received a bad performance review a few months ago and is currently experiencing stress from additional workload",,,0.7145992909936467
+p12,p12_conv_12:3,reme,conflict detection,"True. The user's work has been a mess lately, they feel overwhelmed, and they experience work-related stress and increased work stress.",0,no,0.6095791670086328,324,29,,0,0,0,"user feels overwhelmed by pressure from work and personal life
+user has a persistent problem and experiences work-related stress
+user's work has been a mess lately and they feel overwhelmed, and they are dealing with a difficult situation involving a friend
+user experiences increased work stress
+user recently experienced a stressful event at work",,,0.41011145801167004
+p12,p12_conv_12:4,reme,abstention,"unknown. The memories mention that the user has unresolved feelings about a past relationship or connection and recently reconnected with a childhood friend, but they do not specify what particular unresolved feelings were stirred up by that reconnection, nor do they identify the user as Charlotte.",2,no,0.681060292001348,338,54,,2,2,2,"user still has unresolved feelings about a past relationship or connection despite thinking they were over it
+user recently reconnected with a childhood friend who just moved to Chicago
+user is trying to focus on self-care and values revisiting old friendships
+user is unsure if they can handle reopening old wounds
+user is worried about family and feels they are losing touch with people who matter",,,0.35891300000366755
+p12,p12_conv_12:5,reme,user modeling,"unknown. The available memories describe Charlotte's current struggles with work-life balance and her preferences for a better-balanced job, but they do not describe how her approach has evolved over time.",0,no,0.9402697080076905,352,38,,0,0,0,"user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user is constantly trying to juggle work, personal commitments, and self-care
+user missed a family event because of work and is questioning whether the job is worth it
+user has neglected parts of their personal life due to work and plans to rebuild them
+user prefers a job with better work-life balance that aligns with their values and skills, and wants something positive and uplifting",,,0.4834057499974733
+p12,p12_conv_13:1,reme,information extraction,Charlotte finds meditation helpful for daily peace.,2,no,0.7172695830086013,315,8,,2,2,2,"user's self-care routine has been slipping
+user started a new self-care routine recently
+user is trying to focus on self-care and values revisiting old friendships
+user is currently overwhelmed with many things going on, making self-care difficult
+user practices meditation and finds it helpful for daily peace",,,0.38129616700462066
+p12,p12_conv_13:2,reme,conflict detection,unknown,0,yes,0.3322200420079753,322,1,,0,0,0,"user's self-care routine has been slipping
+user started a new self-care routine recently
+user is trying to focus on self-care and values revisiting old friendships
+user intends to make something a routine rather than only turning to it in bad times
+user intends to create a small daily routine to ground themselves each day",,,0.3846938750066329
+p12,p12_conv_13:3,reme,abstention,"Based on the available information, Charlotte wants to implement the following changes in her life:
+
+- **Start over somewhere else** for her well-being.
+- **Rebalance her priorities**, particularly regarding work, since she feels unable to balance everything and has neglected parts of her personal life due to work.
+- **Rebuild the neglected parts of her personal life.**
+- **Continue therapy** and work on allowing herself to enjoy new experiences.
+
+Note: The memories describe her desires and plans but do not specify concrete details (e.g., where she wants to move or what specific personal-life areas she wants to rebuild), so those specifics are unknown.",1,no,1.322523499999079,331,128,,1,1,1,"user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user tends to set high standards for themselves and desires change
+user plans to start over somewhere else for their well-being
+user is undergoing therapy and working on allowing themselves to enjoy new experiences
+user has neglected parts of their personal life due to work and plans to rebuild them",,,0.361326458005351
+p12,p12_conv_13:4,reme,user modeling,"unknown. The available memories describe the user's self-care routine slipping and being difficult to maintain due to feeling overwhelmed, but they do not mention anyone named Charlotte or describe an evolution in her attitude toward self-care.",1,no,0.5311055000056513,324,44,,1,1,1,"user started a new self-care routine recently
+user's self-care routine has been slipping
+user is trying to focus on self-care and values revisiting old friendships
+user intends to make something a routine rather than only turning to it in bad times
+user is currently overwhelmed with many things going on, making self-care difficult",,,0.4956527920003282
+p12,p12_conv_14:1,reme,information extraction,"Charlotte has been feeling overwhelmed at work recently due to pressure from both work and personal life, working extra hours that never feel like enough, managing too many things at once, and increasing responsibilities that she had hoped would improve.",1,no,1.0610272499907296,321,46,,1,1,1,"user feels overwhelmed at work and has decided to start looking for a new job
+user feels overwhelmed by pressure from work and personal life
+user has been working extra hours and feels it is never enough
+user feels overwhelmed by managing too many things at once
+user feels overwhelmed by increasing responsibilities and hoped things would improve",,,0.6924675839982228
+p12,p12_conv_14:2,reme,temporal reasoning,"Based on the available information, the events that led Charlotte to consider finding a new job include: feeling overwhelmed at work, feeling stuck at her current position while people around her get promoted, and having stress and career concerns (which she discusses with a therapist). She also wants a job with better work-life balance that aligns with her values and skills.",1,no,0.8429135829937877,335,69,,1,1,1,"user feels overwhelmed at work and has decided to start looking for a new job
+user's close person Jessica is moving away for a job
+user feels stuck at current position while people around them get promoted
+user is seeing a therapist and has stress and career concerns
+user prefers a job with better work-life balance that aligns with their values and skills, and wants something positive and uplifting",,,0.41016625000338536
+p12,p12_conv_14:3,reme,conflict detection,unknown,0,yes,0.3260773749934742,322,1,,0,0,0,"user feels overwhelmed at work and has decided to start looking for a new job
+user feels stuck at current position while people around them get promoted
+user values enjoying the moment and believes not everything must revolve around job performance
+user recently received a poor performance review at work
+user is seeing a therapist and has stress and career concerns",,,0.3657053749921033
+p12,p12_conv_14:4,reme,abstention,unknown,2,yes,0.49091691699868534,304,1,,2,2,2,"user plans to have a talk with their boss
+user has a persistent problem and experiences work-related stress
+user experiences increased work stress
+user attends therapy and experiences work stress
+user is seeing a therapist and has stress and career concerns",,,0.6268117909930879
+p12,p12_conv_14:5,reme,user modeling,"Charlotte has come to value enjoying the moment and believes not everything must revolve around job performance. She feels unable to balance everything and has experienced shifts in priorities, especially regarding work. She is seeing a therapist and has stress and career concerns, but she felt relaxed after talking and laughing with someone, which distracted her from work issues, and she appreciates conversations that provide perspective on her thoughts.",1,no,0.8158450410119258,337,79,,1,1,1,"user values enjoying the moment and believes not everything must revolve around job performance
+user feels unable to balance everything and has experienced shifts in priorities, especially regarding work
+user is seeing a therapist and has stress and career concerns
+user felt relaxed after talking and laughing with someone, which distracted them from work issues
+user appreciates conversations that provide perspective on their thoughts",,,0.36752491699007805
+p12,p12_conv_15:1,reme,information extraction,Jessica is Charlotte’s close friend who is moving away for a job.,2,no,0.47516762498707976,340,17,,2,2,2,"user's close person Jessica is moving away for a job
+user recently reconnected with a childhood friend who just moved to Chicago
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped
+user has been dealing with a lot at work and Jessica has been a big help
+user is still confused about why a past relationship ended and seeks understanding to move on",,,0.45213950000470504
+p12,p12_conv_15:2,reme,temporal reasoning,"Based on the available information, I cannot fully answer this question. The memory fragments mention that the user is worried about feeling more isolated, that Jessica is moving away for a job, that the user tends to isolate when dealing with difficulties, and that the user feels hopeless after ""events last month""—but none of these reference a person named Charlotte, and no clear timeline of events leading to Charlotte's isolation is provided.
+
+Answer: unknown.",1,no,0.9062167500087526,321,87,,1,1,1,"user is worried about feeling even more isolated
+user's close person Jessica is moving away for a job
+user tends to isolate themselves when dealing with ongoing difficulties
+user feels hopeless and that there is no end in sight, especially after events last month
+user recently reconnected with a childhood friend who just moved to Chicago",,,0.7540057499863906
+p12,p12_conv_15:3,reme,user modeling,"unknown. The available memories mention that the user's close person Jessica is moving away and that the user values self-care and revisiting old friendships, but they do not mention anyone named Charlotte or describe how Charlotte plans to cope with a friend's move and feelings of isolation.",0,no,1.8824790000071516,344,56,,0,0,0,"user's close person Jessica is moving away for a job
+user is trying to focus on self-care and values revisiting old friendships
+user has a supportive friend and enjoyed social interaction that helped them feel less stuck in their head
+user made a new friend on a New Year's trip and is experiencing underlying stress
+user feels overwhelmed and has lingering tension from office issues, though making a new friend helped",,,0.4384081669995794
+p12,p12_conv_15:4,reme,abstention,unknown,2,yes,0.4531135420111241,331,1,,2,2,2,"user has been dealing with a lot at work and Jessica has been a big help
+user is worried about their boss viewing them differently and wants to redeem themselves at work
+user plans to have a talk with their boss
+user has a boss and is unsure whether the boss will like an idea
+user has a friend and a boss, and is considering cutting back work hours",,,1.6676442909956677
+p12,p12_conv_15:5,reme,conflict detection,"False. The memories indicate the user experiences work-related stress and is working through stress management techniques in therapy, but there is no information confirming she is currently managing it successfully.",1,no,0.4559585000097286,306,34,,1,1,1,"user is experiencing stress and wants to manage it better
+user has a persistent problem and experiences work-related stress
+user attends therapy and experiences work stress
+user experiences increased work stress
+user is working through stress management techniques in sessions",,,0.380165541995666

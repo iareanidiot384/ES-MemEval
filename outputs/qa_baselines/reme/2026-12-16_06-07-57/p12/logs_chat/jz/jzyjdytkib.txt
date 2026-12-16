@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user still has unresolved feelings about a past relationship or connection despite thinking they were over it
+user recently reconnected with a childhood friend who just moved to Chicago
+user is trying to focus on self-care and values revisiting old friendships
+user is unsure if they can handle reopening old wounds
+user is worried about family and feels they are losing touch with people who matter
+
+Question: What specific unresolved feelings are stirred up for Charlotte after reconnecting with her childhood friend?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: unknown. The memories mention that the user has unresolved feelings about a past relationship or connection and recently reconnected with a childhood friend, but they do not specify what particular unresolved feelings were stirred up by that reconnection, nor do they identify the user as Charlotte.
+

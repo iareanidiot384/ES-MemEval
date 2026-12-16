@@ -1,0 +1,41 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user prefers to take things one step at a time, breathe, and slowly reassess everything
+user is glad to have more time for themselves but worries about their career
+user felt a wave of panic today, like everything was too much, while working on stress management
+user is reducing work hours and focusing on painting to improve mental health
+user has been holding in a lot of emotions, especially stress from work, and feels they should find a way to let it out
+
+Question: As of December 22, 2025, how has Sarah's approach to managing stress evolved?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah's approach to managing stress has evolved in the following ways:
+
+- She prefers to take things one step at a time, breathe, and slowly reassess everything.
+- She is reducing her work hours and focusing on painting to improve her mental health.
+- She recognizes she has been holding in a lot of emotions, especially stress from work, and feels she should find a way to let it out.
+- She is glad to have more time for herself but worries about her career.
+- She recently felt a wave of panic, like everything was too much, while working on stress management.
+
+In short, Sarah has moved toward a slower, more deliberate approach—stepping back, reducing work hours, channeling energy into painting, and acknowledging the need to release pent-up emotions—though she still experiences moments of panic and career-related worry.
+

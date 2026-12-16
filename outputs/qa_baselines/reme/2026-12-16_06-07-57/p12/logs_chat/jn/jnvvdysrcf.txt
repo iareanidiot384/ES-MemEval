@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user feels anxious whenever thinking about their career
+user is seeing a therapist and has stress and career concerns
+user has been feeling a lot of pressure at work lately
+user is often anxious about repeating past mistakes and disappointing their boss
+user is attending therapy, which has been helping with stress and career issues
+
+Question: What event happened first, Charlotte being worried about her job due to staff appreciation Thursday or Charlotte feeling anxious about career advancement?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot determine which event happened first. The memory fragments describe the user's general anxiety about their career, work pressure, and therapy, but they do not mention "Charlotte," "staff appreciation Thursday," or "anxiety about career advancement" as distinct dated events. Without timestamps or specific event details, the chronological order cannot be established.
+
+Answer: unknown
+

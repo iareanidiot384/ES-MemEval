@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is experiencing work issues and increased anxiety recently
+user worries their fears will be dismissed again and does not want to feel that way anymore
+user is dealing with an uncomfortable workplace issue involving a female colleague and is considering whether to report it to HR
+user cannot afford to leave their job, finds it difficult to find another job at this time, and does not want to abandon a coworker in her time of need
+user is seeing a therapist and feels overwhelmed with work
+
+Question: As of August 15, 2025, who is Sarah struggling with at work?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: Sarah is struggling with an uncomfortable workplace issue involving a female colleague.
+

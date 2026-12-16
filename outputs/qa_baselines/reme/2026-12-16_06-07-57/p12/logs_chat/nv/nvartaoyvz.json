@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser feels unable to balance everything and has experienced shifts in priorities, especially regarding work\nuser tends to set high standards for themselves and desires change\nuser plans to start over somewhere else for their well-being\nuser is undergoing therapy and working on allowing themselves to enjoy new experiences\nuser has neglected parts of their personal life due to work and plans to rebuild them\n\nQuestion: What specific changes does Charlotte want to implement in her life?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, Charlotte wants to implement the following changes in her life:\n\n- **Start over somewhere else** for her well-being.\n- **Rebalance her priorities**, particularly regarding work, since she feels unable to balance everything and has neglected parts of her personal life due to work.\n- **Rebuild the neglected parts of her personal life.**\n- **Continue therapy** and work on allowing herself to enjoy new experiences.\n\nNote: The memories describe her desires and plans but do not specify concrete details (e.g., where she wants to move or what specific personal-life areas she wants to rebuild), so those specifics are unknown.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 128,
+          "prompt_tokens": 331,
+          "total_tokens": 459,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 203
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "ceebd57f-8c71-48d8-88fa-560b2047c1ce",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27da9-246d-722a-aad1-6bc3f2b1c64a-0",
+      "usage_metadata": {
+        "input_tokens": 331,
+        "output_tokens": 128,
+        "total_tokens": 459,
+        "input_token_details": {
+          "cache_read": 128
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

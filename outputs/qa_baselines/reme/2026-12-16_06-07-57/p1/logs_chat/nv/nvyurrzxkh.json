@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: How does Sarah's perception of her career reflect her current emotional state?\nGold Answer: Sarah is experiencing mixed feelings of relief and uncertainty about reducing her work hours, reflecting anxiety and concern for her career while trying to prioritize mental health.\nModel Answer: Based on the available information, Sarah's perception of her career reflects her emotional state in the following ways:\n\n- She is **glad to have more time for herself but worries about her career**, indicating mixed feelings\u2014relief alongside anxiety about her professional path.\n- She **sometimes feels like she is failing at everything**, suggesting low self-worth or self-doubt that likely colors how she views her career.\n- She **recently had a breakdown at work**, showing that work-related stress has reached a point of emotional overwhelm.\n- She **can express inner feelings without words, but sometimes work pressure still affects her**, meaning career stress continues to impact her emotionally even if she processes feelings non-verbally.\n- She **feels lighter after being listened to**, suggesting her emotional state improves with support and that her career worries weigh on her until she can share them.\n\nOverall, her career perception reflects a state of **ambivalence and underlying anxiety**\u2014she values personal time yet fears for her career, and work pressure contributes to feelings of failure and emotional strain, though she finds relief through being heard.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 2",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 429,
+          "total_tokens": 436,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-Evd6YFWNAsHei5aNHnosvxr4zknoS",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d9c-41d8-7256-b1e4-108fa348a883-0",
+      "usage_metadata": {
+        "input_tokens": 429,
+        "output_tokens": 7,
+        "total_tokens": 436,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

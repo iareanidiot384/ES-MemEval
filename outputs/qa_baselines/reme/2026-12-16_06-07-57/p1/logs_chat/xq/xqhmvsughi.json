@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser is in a relationship and is trying to be more present with their partner, who has become more withdrawn\nuser is glad to have more time for themselves but worries about their career\nuser is feeling sad but also a bit relieved and wants to focus on themselves\nuser is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support\nuser feels relieved but nervous about how someone close to them will manage\n\nQuestion: How has the seeker's attitude towards her relationship changed recently?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, the seeker's attitude towards her relationship appears to have shifted from actively trying to be more present with a withdrawn partner, to feeling sad but also relieved and wanting to focus on herself. She has also experienced stress from differing personal space needs in the relationship, alongside a health scare with her partner's support. Overall, the recent change suggests a move toward prioritizing her own needs and space, accompanied by mixed emotions (sadness and relief) rather than continued efforts to close the distance with her partner.\n\nAnswer: Recently, the seeker has moved from trying to be more present with her withdrawn partner to feeling sad yet relieved and wanting to focus on herself, while also dealing with stress from differing personal space needs and a health scare that her partner supported her through.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 158,
+          "prompt_tokens": 351,
+          "total_tokens": 509,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 351
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "8425aaa4-b947-4ad8-b09e-d814133a4ace",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27da1-1feb-73f4-9202-e80c171b2384-0",
+      "usage_metadata": {
+        "input_tokens": 351,
+        "output_tokens": 158,
+        "total_tokens": 509,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

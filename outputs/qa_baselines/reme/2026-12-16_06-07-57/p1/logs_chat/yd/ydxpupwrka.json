@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser is glad to have more time for themselves but worries about their career\nuser received feedback that validated their feelings and gave them a new sense of purpose, and was deeply affected by it\nuser is seriously reconsidering their career path and doubts whether their current job is right for them\nuser feels work can't function without them but is open to reconsidering this belief\nuser strongly identifies with their work and is currently taking a career break, feeling worried about its impact on their career\n\nQuestion: How has Sarah's perception of her identity in relation to work evolved?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, Sarah's perception of her identity in relation to work has evolved in the following ways:\n\n- She strongly identifies with her work and is currently taking a career break, feeling worried about its impact on her career.\n- She is seriously reconsidering her career path and doubts whether her current job is right for her.\n- She feels work can't function without her but is open to reconsidering this belief.\n- She is glad to have more time for herself but worries about her career.\n- She received feedback that validated her feelings and gave her a new sense of purpose, and was deeply affected by it.\n\nOverall, her identity appears to be shifting from one tightly bound to her work toward a more questioning and open stance\u2014she still worries about her career and feels a strong attachment to work, but she is increasingly open to reexamining that attachment and finding new purpose.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 178,
+          "prompt_tokens": 358,
+          "total_tokens": 536,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 358
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "23aa47ce-4376-4642-85aa-5a77ab9410e7",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27da0-7395-7724-aa80-1503fa3187e7-0",
+      "usage_metadata": {
+        "input_tokens": 358,
+        "output_tokens": 178,
+        "total_tokens": 536,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

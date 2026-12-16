@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user has been feeling isolated and tried connecting with people online through gaming
+user wants to reach out more and find communities that align with their interests
+user has been networking as they go
+user feels isolated and finds online gaming socialization not the same as real socializing
+user feels distrustful of others because they are treated as one of many and receive no support when struggling
+
+Question: As of August 5, 2024, does Andrew feel supported by a social network?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Andrew does not feel supported by a social network. The memories indicate he has been feeling isolated, finds online gaming socialization insufficient compared to real socializing, and feels distrustful of others because he is treated as "one of many" and receives no support when struggling. While he wants to reach out more and find communities aligned with his interests, there is no indication that he currently feels supported.
+

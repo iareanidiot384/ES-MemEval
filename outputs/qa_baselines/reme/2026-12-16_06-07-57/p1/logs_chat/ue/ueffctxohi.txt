@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is in a relationship and had a disagreement about personal space and independence
+user values heartfelt conversations about things that matter most and finds them therapeutic
+user had an argument about personal space with someone close to them and is concerned about burdening him with more stress
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+
+Question: How has the user's perception towards relationships changed during the dialogue?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: unknown. The provided memories describe the user's current relationship challenges (disagreements about personal space and independence, a partner becoming more withdrawn, and a health scare), but they do not contain any information about how the user's perception of relationships has changed over the course of the dialogue.
+

@@ -1,0 +1,79 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "## Task Description\nYou are given a user question and a set of retrieved memory fragments.\nYour task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.\nYou may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.\nIf the question cannot be answered with the available information, return \"unknown.\"\n\n## Input Format\nQuestion: What did Sarah experience on her birthday in 2024?\nRelevant Memory: \n1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.\n2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.\n3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.\n4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.\n\n## Output Format\nAnswer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "Relevant Memory:\nuser sometimes feels like they are failing at everything\nuser can express inner feelings without words, but sometimes work pressure still affects them\nuser is glad to have more time for themselves but worries about their career\nuser recently had a breakdown at work\nuser feels lighter after being listened to\n\nQuestion: How does Sarah's perception of her career reflect her current emotional state?",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Based on the available information, Sarah's perception of her career reflects her emotional state in the following ways:\n\n- She is **glad to have more time for herself but worries about her career**, indicating mixed feelings\u2014relief alongside anxiety about her professional path.\n- She **sometimes feels like she is failing at everything**, suggesting low self-worth or self-doubt that likely colors how she views her career.\n- She **recently had a breakdown at work**, showing that work-related stress has reached a point of emotional overwhelm.\n- She **can express inner feelings without words, but sometimes work pressure still affects her**, meaning career stress continues to impact her emotionally even if she processes feelings non-verbally.\n- She **feels lighter after being listened to**, suggesting her emotional state improves with support and that her career worries weigh on her until she can share them.\n\nOverall, her career perception reflects a state of **ambivalence and underlying anxiety**\u2014she values personal time yet fears for her career, and work pressure contributes to feelings of failure and emotional strain, though she finds relief through being heard.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 221,
+          "prompt_tokens": 318,
+          "total_tokens": 539,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 318
+        },
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+        "id": "970ac000-6637-4aa8-b57f-9efa365a7489",
+        "service_tier": null,
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27d9c-34b7-73b7-8e9c-5720f4f2fd89-0",
+      "usage_metadata": {
+        "input_tokens": 318,
+        "output_tokens": 221,
+        "total_tokens": 539,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {}
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

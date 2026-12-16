@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user uses writing as a way to process thoughts and feelings
+user enjoys writing and finds blogging therapeutic
+user is interested in writing, self-expression, and connecting with people who resonate with their story
+user prefers writing things down as it helps them feel like actions are being taken
+user hopes to keep up with writing and share more on their blog
+
+Question: How does Sarah view the process of writing about her experiences?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Sarah views writing about her experiences as a way to process her thoughts and feelings. She finds writing and blogging therapeutic, and she prefers writing things down because it helps her feel like actions are being taken. She is also interested in self-expression and connecting with people who resonate with her story, and she hopes to keep up with writing and share more on her blog.
+

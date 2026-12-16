@@ -1,0 +1,87 @@
+[
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "SystemMessage"
+    ],
+    "kwargs": {
+      "content": "You are a strict evaluator.",
+      "type": "system"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "HumanMessage"
+    ],
+    "kwargs": {
+      "content": "You are an impartial evaluator.\nYour task is to score a model's answer to a given question against a gold (reference) answer. \n\nScoring criteria:\n- 0: Completely wrong or irrelevant\n- 1: Partially correct but incomplete, vague, or missing key information\n- 2: Completely correct and contextually accurate\nIf the gold answer is unknown, correctly answering \"unknown\" earns 2.\n\nQuestion: How has Sarah's perception of her identity in relation to work evolved?\nGold Answer: Sarah initially identified strongly with her career, feeling that work was a huge part of her identity, but she is working on finding balance and exploring other aspects of her identity during her sabbatical.\nModel Answer: Based on the available information, Sarah's perception of her identity in relation to work has evolved in the following ways:\n\n- She strongly identifies with her work and is currently taking a career break, feeling worried about its impact on her career.\n- She is seriously reconsidering her career path and doubts whether her current job is right for her.\n- She feels work can't function without her but is open to reconsidering this belief.\n- She is glad to have more time for herself but worries about her career.\n- She received feedback that validated her feelings and gave her a new sense of purpose, and was deeply affected by it.\n\nOverall, her identity appears to be shifting from one tightly bound to her work toward a more questioning and open stance\u2014she still worries about her career and feels a strong attachment to work, but she is increasingly open to reexamining that attachment and finding new purpose.\n\n## Output Instructions\n- Output only one line. \n- The line must be in the exact format: \"Score: X\" where X is 0, 1, or 2. \n- Do not generate explanations or additional text.\n\n## Output Format\nScore: 1",
+      "type": "human"
+    }
+  },
+  {
+    "lc": 1,
+    "type": "constructor",
+    "id": [
+      "langchain",
+      "schema",
+      "messages",
+      "AIMessage"
+    ],
+    "kwargs": {
+      "content": "Score: 1",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 396,
+          "total_tokens": 403,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+          }
+        },
+        "model_name": "gpt-6.2-sol",
+        "system_fingerprint": null,
+        "id": "chatcmpl-EvdB1SiXhuZhrL9rrsA4F93q7fUgR",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "type": "ai",
+      "id": "run--01a27da0-7a26-753d-84cc-3f683ac50351-0",
+      "usage_metadata": {
+        "input_tokens": 396,
+        "output_tokens": 7,
+        "total_tokens": 403,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      },
+      "tool_calls": [],
+      "invalid_tool_calls": []
+    }
+  }
+]

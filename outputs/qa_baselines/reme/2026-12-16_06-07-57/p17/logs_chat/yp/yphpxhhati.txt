@@ -1,0 +1,33 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is reflecting on what they truly want from their friendships
+user is questioning who truly values their friendship
+user's friends are saying they forget user, and user feels they did nothing wrong
+user experienced the loss of high school friends which drove them into a mild depression
+user values friendships but feels left out and is conflicted about maintaining them
+
+Question: As of November 6, 2024, how is Andrew's view on friendships evolving?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Answer: As of November 6, 2024, Andrew is reflecting on what he truly wants from his friendships, questioning who truly values his friendship, and feeling conflicted about maintaining them. He feels left out and that his friends forget him, though he believes he did nothing wrong. He also experienced the loss of high school friends, which drove him into a mild depression, and he continues to value friendships despite these struggles.
+

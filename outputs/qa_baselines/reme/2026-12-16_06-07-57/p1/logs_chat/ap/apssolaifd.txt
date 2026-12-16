@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user and Jack have decided to take a break in their relationship
+user has a relationship with Jack that has had ups and downs
+user had an argument with Jack, who is user's colleague and dating partner
+user has a partner named Jack and is working on giving each other space in their relationship; user also worries a lot about a friend
+user has a difficult working relationship with Jack that is affecting them significantly
+
+Question: As of October 28, 2025, are Sarah and Jack in a relationship?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot definitively confirm Sarah and Jack's current relationship status as of October 28, 2025. The memories indicate that Sarah and Jack have decided to take a break in their relationship and are working on giving each other space, but there is no information confirming whether they are currently together or separated as of that specific date.
+
+Answer: unknown
+

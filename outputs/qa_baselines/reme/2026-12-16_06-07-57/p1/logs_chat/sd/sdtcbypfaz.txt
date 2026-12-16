@@ -1,0 +1,41 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user sometimes feels like they are failing at everything
+user can express inner feelings without words, but sometimes work pressure still affects them
+user is glad to have more time for themselves but worries about their career
+user recently had a breakdown at work
+user feels lighter after being listened to
+
+Question: How does Sarah's perception of her career reflect her current emotional state?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, Sarah's perception of her career reflects her emotional state in the following ways:
+
+- She is **glad to have more time for herself but worries about her career**, indicating mixed feelings—relief alongside anxiety about her professional path.
+- She **sometimes feels like she is failing at everything**, suggesting low self-worth or self-doubt that likely colors how she views her career.
+- She **recently had a breakdown at work**, showing that work-related stress has reached a point of emotional overwhelm.
+- She **can express inner feelings without words, but sometimes work pressure still affects her**, meaning career stress continues to impact her emotionally even if she processes feelings non-verbally.
+- She **feels lighter after being listened to**, suggesting her emotional state improves with support and that her career worries weigh on her until she can share them.
+
+Overall, her career perception reflects a state of **ambivalence and underlying anxiety**—she values personal time yet fears for her career, and work pressure contributes to feelings of failure and emotional strain, though she finds relief through being heard.
+

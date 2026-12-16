@@ -1,0 +1,30 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: The user is not able to engage successfully with others in social settings. True or false?
+Gold Answer: False. Despite initial anxiety, the user engaged with others, met interesting people, and felt relaxed by the end of the night.
+Model Answer: Based on the available information, this statement is **false**. The memories indicate that the user has a supportive friend, enjoyed social interaction that helped them feel less stuck in their head, and felt relaxed after talking and laughing with someone. While the user does tend to isolate themselves during difficulties and feels pressure in networking-oriented settings, they are still able to engage successfully in some social contexts.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 2
+

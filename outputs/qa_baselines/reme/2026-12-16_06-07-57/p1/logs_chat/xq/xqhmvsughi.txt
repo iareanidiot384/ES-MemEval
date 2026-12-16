@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is in a relationship and is trying to be more present with their partner, who has become more withdrawn
+user is glad to have more time for themselves but worries about their career
+user is feeling sad but also a bit relieved and wants to focus on themselves
+user is in a relationship with differing personal space needs causing stress, and recently experienced a health scare with partner's support
+user feels relieved but nervous about how someone close to them will manage
+
+Question: How has the seeker's attitude towards her relationship changed recently?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, the seeker's attitude towards her relationship appears to have shifted from actively trying to be more present with a withdrawn partner, to feeling sad but also relieved and wanting to focus on herself. She has also experienced stress from differing personal space needs in the relationship, alongside a health scare with her partner's support. Overall, the recent change suggests a move toward prioritizing her own needs and space, accompanied by mixed emotions (sadness and relief) rather than continued efforts to close the distance with her partner.
+
+Answer: Recently, the seeker has moved from trying to be more present with her withdrawn partner to feeling sad yet relieved and wanting to focus on herself, while also dealing with stress from differing personal space needs and a health scare that her partner supported her through.
+

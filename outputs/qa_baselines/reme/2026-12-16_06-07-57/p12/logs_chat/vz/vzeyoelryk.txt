@@ -1,0 +1,35 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+## Task Description
+You are given a user question and a set of retrieved memory fragments.
+Your task is to filter and summarize the relevant information from the memory fragments and generate a concise, accurate answer to the user's question based on the most pertinent details.
+You may need to evaluate the relevance and accuracy of each memory fragment, and if needed, disregard irrelevant or incorrect information.
+If the question cannot be answered with the available information, return "unknown."
+
+## Input Format
+Question: What did Sarah experience on her birthday in 2024?
+Relevant Memory: 
+1. [2024-08-15] Sarah spent her birthday with her family at a beach resort.
+2. [2024-08-15] Sarah was surprised with a birthday cake from her friends.
+3. [2024-08-14] Sarah was stressed at work before her birthday, dealing with tight deadlines.
+4. [2024-08-15] Sarah enjoyed a quiet dinner with close friends on her birthday evening.
+
+## Output Format
+Answer: On her birthday in 2024, Sarah celebrated with family at a beach resort and was surprised with a birthday cake from her friends.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+Relevant Memory:
+user is worried about feeling even more isolated
+user's close person Jessica is moving away for a job
+user tends to isolate themselves when dealing with ongoing difficulties
+user feels hopeless and that there is no end in sight, especially after events last month
+user recently reconnected with a childhood friend who just moved to Chicago
+
+Question: What timeline events led to Charlotte feeling currently isolated?
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Based on the available information, I cannot fully answer this question. The memory fragments mention that the user is worried about feeling more isolated, that Jessica is moving away for a job, that the user tends to isolate when dealing with difficulties, and that the user feels hopeless after "events last month"—but none of these reference a person named Charlotte, and no clear timeline of events leading to Charlotte's isolation is provided.
+
+Answer: unknown.
+

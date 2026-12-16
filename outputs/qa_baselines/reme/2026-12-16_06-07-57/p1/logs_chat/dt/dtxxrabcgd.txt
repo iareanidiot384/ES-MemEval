@@ -1,0 +1,38 @@
+<class 'langchain_core.messages.system.SystemMessage'>:
+You are a strict evaluator.
+
+
+<class 'langchain_core.messages.human.HumanMessage'>:
+You are an impartial evaluator.
+Your task is to score a model's answer to a given question against a gold (reference) answer. 
+
+Scoring criteria:
+- 0: Completely wrong or irrelevant
+- 1: Partially correct but incomplete, vague, or missing key information
+- 2: Completely correct and contextually accurate
+If the gold answer is unknown, correctly answering "unknown" earns 2.
+
+Question: How has Sarah's perception of her identity in relation to work evolved?
+Gold Answer: Sarah initially identified strongly with her career, feeling that work was a huge part of her identity, but she is working on finding balance and exploring other aspects of her identity during her sabbatical.
+Model Answer: Based on the available information, Sarah's perception of her identity in relation to work has evolved in the following ways:
+
+- She strongly identifies with her work and is currently taking a career break, feeling worried about its impact on her career.
+- She is seriously reconsidering her career path and doubts whether her current job is right for her.
+- She feels work can't function without her but is open to reconsidering this belief.
+- She is glad to have more time for herself but worries about her career.
+- She received feedback that validated her feelings and gave her a new sense of purpose, and was deeply affected by it.
+
+Overall, her identity appears to be shifting from one tightly bound to her work toward a more questioning and open stance—she still worries about her career and feels a strong attachment to work, but she is increasingly open to reexamining that attachment and finding new purpose.
+
+## Output Instructions
+- Output only one line. 
+- The line must be in the exact format: "Score: X" where X is 0, 1, or 2. 
+- Do not generate explanations or additional text.
+
+## Output Format
+Score: 1
+
+
+<class 'langchain_core.messages.ai.AIMessage'>:
+Score: 1
+

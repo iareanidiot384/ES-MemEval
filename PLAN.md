@@ -42,3 +42,14 @@ Recall: request up to 30 results, no per-result character limit, then
 trim the memory text to the existing 2,000-token cap.
 Everything else is unchanged: same questions, answer model, prompt,
 judge and scoring.
+## Deviations and failures (added 17 Dec, after results)
+- Relaxed recall sent limit=20 (Mem0) and top_k=20 (ReMe), not 30,
+  because Emobot's request schemas reject values above 20. ReMe's
+  reranker still returns at most five items. Cognee and Graphiti fix
+  the count at five server-side.
+- Graphiti had four recall failures (p12_conv_14 questions 2-5: three
+  HTTP 500, one timeout). They stay scored 0, as the rules above say.
+  No rerun was done: the maximum effect on the mean is +0.025, which
+  cannot change Graphiti's rank.
+- reme_relaxed has one judge_failed row, left blank. Its mean and
+  intervals use the 323 graded questions.

@@ -276,6 +276,17 @@ reranker returns at most 5. Cognee fixes `top_k=5` on the server.
 New memory result CSVs include the number of items returned by the service
 and the token count of the text actually sent to the answer model.
 
+### Graphiti checkpoint
+
+Graphiti uses the graph service's `/write` and `/recall` payloads and
+timestamps user turns at midnight UTC. Before ingesting a scope, check
+the local Relate episode index: an empty recall does not prove that the
+scope is empty. Run QA with the completed ingestion times and failed-write
+counts passed to `QaExperiment.start(preingested=...)`; this avoids
+ingesting any seeker twice. An empty successful recall is answered without
+memory text and is still graded. In relaxed Graphiti, the service's
+five-result cap stays fixed; only the per-item character limit is removed.
+
 ### Script Configuration
 
 Besides `common_configurations.py`, to ensure that configuration can be modified independently of other scripts, there will be a `Config` class in any executable script. Its scope is limited to this script.

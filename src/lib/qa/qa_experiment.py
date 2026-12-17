@@ -1,4 +1,5 @@
 from collections import defaultdict
+from collections.abc import Mapping
 from concurrent.futures import Executor, Future
 import csv
 from pathlib import Path
@@ -87,17 +88,25 @@ class QaExperiment:
     def __init__(self, parameters: QaExperimentParameters) -> None:
         self.__parameters = parameters
 
-    def start(self, data: list[RawSeeker], workers: int, *, condition: str) -> None:
+    def start(self, data: list[RawSeeker], workers: int, *, condition: str,
+              preingested: Mapping[str, tuple[float, int]] | None = None) -> None:
         """Run one named condition and write results with answer latency in seconds."""
         if not condition.strip():
             raise ValueError("A non-empty QA condition is required.")
+        if preingested is not None:
+            context = self.__parameters.context
+            if not isinstance(context, MemoryContext) or context.relaxed or preingested.keys() != {
+                seeker["id"] for seeker in data
+            }:
+                raise ValueError("Preingested metrics must cover the selected seekers in a writing condition.")
         futures: list[tuple[Future[Path | str], RawSeeker]] = []
 
         executor: Executor
         with ExecutorSelector.create(workers) as executor:
             seeker: RawSeeker
             for seeker in data:
-                future: Future[Path | str] = executor.submit(self._run_for_seeker, seeker, condition)
+                ingestion = None if preingested is None else preingested[seeker["id"]]
+                future: Future[Path | str] = executor.submit(self._run_for_seeker, seeker, condition, ingestion)
                 futures.append((future, seeker))
             
             executor.shutdown(wait=True, cancel_futures=False)
@@ -259,7 +268,8 @@ Score: 1""")],
         return (common_configurations.answer_model.create_model(logger),
                 common_configurations.judge_model.create_model(logger, retry=False))
 
-    def _run_for_seeker(self, seeker: RawSeeker, condition: str) -> Path | str:
+    def _run_for_seeker(self, seeker: RawSeeker, condition: str,
+                        preingested: tuple[float, int] | None = None) -> Path | str:
         try:
             output_directory: Path = self.__parameters.output_directory / f"{seeker["id"]}"
             logger: ChatLogger = ChatLogger(output_directory / "logs_chat")
@@ -267,7 +277,10 @@ Score: 1""")],
             context = self.__parameters.context
             backend = context if isinstance(context, MemoryContext) else None
             if backend is not None:
-                ingestion = () if backend.relaxed else backend.ingest(seeker["id"], seeker["dialog_history"])
+                if preingested is not None:
+                    ingestion = preingested
+                else:
+                    ingestion = () if backend.relaxed else backend.ingest(seeker["id"], seeker["dialog_history"])
                 room = None
             else:
                 ingestion = ()

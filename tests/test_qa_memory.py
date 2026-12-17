@@ -12,7 +12,7 @@ from unittest.mock import Mock, patch
 from langchain_core.messages import AIMessage
 
 from exe.qa.regrade_qa import regrade
-from lib.qa.qa_context import CogneeContext, Mem0Context, MemoryRequestError, MemorySetupError, ReMeContext
+from lib.qa.qa_context import CogneeContext, GraphitiContext, Mem0Context, MemoryRequestError, MemorySetupError, ReMeContext
 from lib.qa.qa_experiment import QaExperiment
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.data_provider.raw_dialog_history import RawDialogHistory
@@ -293,3 +293,47 @@ class CogneeTest(unittest.TestCase):
                 self.assertEqual(connection.execute("SELECT name FROM datasets").fetchall(), [(COGNEE_SCOPE,)])
             finally:
                 connection.close()
+
+
+class GraphitiTest(unittest.TestCase):
+    def test_preingested_scope_never_writes_and_empty_recall_still_answers(self):
+        seeker: RawSeeker = {
+            "id": "p17",
+            "basic_info": {"name": "", "age": 30, "gender": "", "job": "",
+                           "education": "", "nationality": "", "location": ""},
+            "event_experience": [],
+            "social_relationship": [],
+            "dialog_history": HISTORY,
+            "questions": [{"id": "g1", "questions": [
+                {"idx": 0, "capability": "abstention", "question": "What color?", "answer": "unknown",
+                 "evidence": []},
+            ]}],
+            "summaries": [],
+            "subsequent_topics": [],
+        }
+        model, judge = Mock(), Mock()
+        model.generate.return_value = ("log", AIMessage(content="Answer: unknown"))
+        judge.generate.return_value = ("log", AIMessage(content="Score: 2"))
+
+        def graphiti_at_port(port: int) -> GraphitiContext:
+            return GraphitiContext(FAKE_COGNEE_KEY, port)
+
+        with TemporaryDirectory() as directory, fake_memory_service(
+            lambda *_: (200, {"results": []}), graphiti_at_port, api_key=FAKE_COGNEE_KEY,
+        ) as (graphiti, requests):
+            with self.assertRaisesRegex(MemorySetupError, "episode-index checkpoint"):
+                graphiti.ingest("p17", HISTORY)
+            root = Path(directory)
+            experiment = QaExperiment(QaExperimentParameters(root, graphiti))
+            with patch.object(experiment, "_create_models", return_value=(model, judge)):
+                experiment.start([seeker], workers=0, condition="graphiti", preingested={"p17": (17.5, 0)})
+            with (root / "result.csv").open(newline="", encoding="utf-8") as file:
+                row, = csv.DictReader(file)
+
+        self.assertEqual(requests, [("/recall", {"scope": "prod_graphiti_u0_c17", "text": "What color?"})])
+        self.assertEqual(model.generate.call_args.args[0][-1].text(), "Question: What color?")
+        self.assertEqual(judge.generate.call_count, 3)
+        self.assertEqual(
+            (row["score"], row["memory_text"], row["recalled_item_count"], row["ingestion_time"], row["failed_writes"]),
+            ("2", "", "0", "17.5", "0"),
+        )

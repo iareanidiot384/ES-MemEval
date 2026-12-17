@@ -209,15 +209,8 @@ class ReMeContext(MemoryContext):
             raise MemoryRequestError("invalid ReMe write acknowledgement")
 
 
-class CogneeContext(MemoryContext):
-    backend = "cognee"
-    name = "Cognee"
+class GraphMemoryContext(MemoryContext):
     body = "content"
-
-    def __init__(self, disk: Path | None = None, api_key: str = "", port: int = 18763, *,
-                 relaxed: bool = False) -> None:
-        super().__init__(port, api_key=api_key, relaxed=relaxed)
-        self._disk = disk
 
     def _search(self, scope: str, query: str) -> list[dict[str, object]]:
         results = self._post("/recall", {"scope": scope, "text": query},
@@ -233,7 +226,17 @@ class CogneeContext(MemoryContext):
             "scope": scope, "text": text, "timestamp": f"{session_date}T00:00:00Z", "message_id": message_id,
         }, timeout=180)
         if result.get("success") is not True:
-            raise MemoryRequestError("invalid Cognee write acknowledgement")
+            raise MemoryRequestError(f"invalid {self.name} write acknowledgement")
+
+
+class CogneeContext(GraphMemoryContext):
+    backend = "cognee"
+    name = "Cognee"
+
+    def __init__(self, disk: Path | None = None, api_key: str = "", port: int = 18763, *,
+                 relaxed: bool = False) -> None:
+        super().__init__(port, api_key=api_key, relaxed=relaxed)
+        self._disk = disk
 
     def _scope_has_data(self, scope: str) -> bool:
         if self._disk is None or len(self._api_key) < 32:
@@ -250,6 +253,17 @@ class CogneeContext(MemoryContext):
                 return connection.execute("SELECT 1 FROM datasets WHERE name = ? LIMIT 1", (scope,)).fetchone() is not None
         except (OSError, sqlite3.Error) as error:
             raise MemoryRequestError(type(error).__name__) from None
+
+
+class GraphitiContext(GraphMemoryContext):
+    backend = "graphiti"
+    name = "Graphiti"
+
+    def __init__(self, api_key: str, port: int = 18764, *, relaxed: bool = False) -> None:
+        super().__init__(port, api_key=api_key, relaxed=relaxed)
+
+    def _scope_has_data(self, scope: str) -> bool:
+        raise MemoryRequestError("Graphiti ingestion requires a local episode-index checkpoint")
 
 
 CONDITIONS: dict[str, HistoryContext | MemoryContext] = {

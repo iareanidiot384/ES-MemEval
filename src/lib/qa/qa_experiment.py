@@ -11,7 +11,7 @@ import uuid
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
 from openai import APIError, APIStatusError
 
-from lib.qa.qa_context import MemoryContext, MemoryRequestError
+from lib.qa.qa_context import MemoryContext, MemoryRecall, MemoryRequestError
 from lib.qa.qa_experiment_parameters import QaExperimentParameters
 from lib.shared.basic_tools.chat_logger import ChatLogger
 from lib.shared.basic_tools.csv_file_writer import CsvFileWriter
@@ -44,6 +44,7 @@ class QaResult(NamedTuple):
 type JudgeScores = tuple[int | None, int | None, int | None]
 
 MEMORY_RESULT_FIELDS = ("memory_text", "ingestion_time", "failed_writes", "recall_latency")
+RECALL_RESULT_FIELDS = ("recalled_item_count", "memory_text_tokens")
 
 
 class QaSummary(NamedTuple):
@@ -266,7 +267,7 @@ Score: 1""")],
             context = self.__parameters.context
             backend = context if isinstance(context, MemoryContext) else None
             if backend is not None:
-                ingestion = backend.ingest(seeker["id"], seeker["dialog_history"])
+                ingestion = () if backend.relaxed else backend.ingest(seeker["id"], seeker["dialog_history"])
                 room = None
             else:
                 ingestion = ()
@@ -274,7 +275,9 @@ Score: 1""")],
             model, judge = self._create_models(logger)
             judge_cache_key = str(uuid.uuid4())
             with CsvFileWriter(output_directory / "result.csv") as output:
-                output.write_row(QaResult._fields + (MEMORY_RESULT_FIELDS if backend is not None else ()))
+                output.write_row(QaResult._fields + (
+                    MEMORY_RESULT_FIELDS + RECALL_RESULT_FIELDS if backend is not None else ()
+                ))
                 for question_group in seeker["questions"]:
                     for question in question_group["questions"]:
                         metrics = ()
@@ -285,10 +288,10 @@ Score: 1""")],
                         else:
                             started = time.perf_counter()
                             try:
-                                memory = backend.recall(seeker["id"], question["question"])
+                                memory = backend.recall_with_metrics(seeker["id"], question["question"])
                             except MemoryRequestError as error:
                                 recall_latency = time.perf_counter() - started
-                                memory = ""
+                                memory = MemoryRecall("", 0, 0)
                                 row = QaResult(seeker["id"], f"{question_group['id']}:{question['idx']}", condition,
                                                question["capability"], "", 0, "no", None, None, None,
                                                f"recall_failed: {error}", None, None, None)
@@ -296,9 +299,10 @@ Score: 1""")],
                                 recall_latency = time.perf_counter() - started
                                 row = self._score_question(
                                     seeker["id"], question_group["id"], question, condition,
-                                    self._create_room(seeker, memory_text=memory), model, judge, judge_cache_key,
+                                    self._create_room(seeker, memory_text=memory.text), model, judge, judge_cache_key,
                                 )
-                            metrics = (memory, *(ingestion or ("", "")), recall_latency)
+                            metrics = (memory.text, *(ingestion or ("", "")), recall_latency,
+                                       memory.recalled_item_count, memory.memory_text_tokens)
                             ingestion = ()
                         output.write_row(value if value is not None else "" for value in (*row, *metrics))
                 return output.path()

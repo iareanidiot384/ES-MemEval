@@ -37,11 +37,11 @@ def main() -> None:
         parser.error("--reme-run-dir is required for ReMe and only applies to ReMe")
     if (args.condition == "cognee") != (args.cognee_disk is not None):
         parser.error("--cognee-disk is required for Cognee and only applies to Cognee")
-    if args.condition == "cognee":
+    if args.condition in ("cognee", "cognee_relaxed"):
         api_key = os.getenv("EMOBOT_COGNEE_API_KEY", "")
         if len(api_key) < 32:
             parser.error("EMOBOT_COGNEE_API_KEY must be set to the service's local key")
-        context = CogneeContext(args.cognee_disk, api_key)
+        context = CogneeContext(args.cognee_disk, api_key, relaxed=args.condition == "cognee_relaxed")
     elif args.condition == "reme":
         context = ReMeContext(args.reme_run_dir)
     else:

@@ -257,6 +257,25 @@ Use the exact disk passed to the service. After stopping the service, detach
 with `hdiutil detach "$run_dir/disk"` and keep the disk image. Never reuse a
 populated scope for a rerun.
 
+### Relaxed recall
+
+Use `cognee_relaxed`, `mem0_relaxed`, or `reme_relaxed` in `run_qa` to
+query an existing completed store. Do not mount the original writable:
+run the local service on a copy or filesystem snapshot, and allow only its
+recall endpoint (`/recall`, `/search`, or `/retrieve_personal_memory`).
+The QA runner neither checks for an empty scope nor ingests anything in
+these conditions. Cognee relaxed needs `EMOBOT_COGNEE_API_KEY` but no
+`--cognee-disk`; ReMe relaxed needs no `--reme-run-dir`.
+Cognee stores absolute vector database paths. With the original image
+detached, mount its snapshot at the original mount point so those paths
+resolve to the snapshot only.
+
+Relaxed recall keeps the 2,000-token cap but removes the 400-character
+per-item cap. Mem0 and ReMe accept at most 20 requested items; ReMe's
+reranker returns at most 5. Cognee fixes `top_k=5` on the server.
+New memory result CSVs include the number of items returned by the service
+and the token count of the text actually sent to the answer model.
+
 ### Script Configuration
 
 Besides `common_configurations.py`, to ensure that configuration can be modified independently of other scripts, there will be a `Config` class in any executable script. Its scope is limited to this script.

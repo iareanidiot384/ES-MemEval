@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import sqlite3
 from time import perf_counter
+from typing import NamedTuple
 
 import tiktoken
 
@@ -40,14 +41,21 @@ class MemorySetupError(Exception):
     pass
 
 
+class MemoryRecall(NamedTuple):
+    text: str
+    recalled_item_count: int
+    memory_text_tokens: int
+
+
 class MemoryContext(ABC):
     backend: str
     name: str
     body: str
 
-    def __init__(self, port: int, *, api_key: str = "") -> None:
+    def __init__(self, port: int, *, api_key: str = "", relaxed: bool = False) -> None:
         self.port = port
         self._api_key = api_key
+        self.relaxed = relaxed
 
     def _scope(self, seeker_id: str) -> str:
         match = re.fullmatch(r"p([0-9]+)", seeker_id)
@@ -95,6 +103,8 @@ class MemoryContext(ABC):
 
     def ingest(self, seeker_id: str, history: Sequence[RawDialogHistory], *,
                limit: int | None = None) -> tuple[float, int]:
+        if self.relaxed:
+            raise MemorySetupError(f"{self.name} relaxed recall cannot ingest or modify a store.")
         scope = self._scope(seeker_id)
         if any(not isinstance(date := session.get("timestamp"), str) or not date.strip() for session in history):
             raise MemorySetupError(f"Missing session date for {seeker_id}; confirm the dates before running {self.name}.")
@@ -125,14 +135,19 @@ class MemoryContext(ABC):
         return perf_counter() - started, failed
 
     def recall(self, seeker_id: str, question: str) -> str:
+        return self.recall_with_metrics(seeker_id, question).text
+
+    def recall_with_metrics(self, seeker_id: str, question: str) -> MemoryRecall:
         results = self._search(self._scope(seeker_id), question)
-        text = "\n".join(memory[:400] for item in results[:5]
+        selected = results[:30] if self.relaxed else results[:5]
+        text = "\n".join(memory if self.relaxed else memory[:400] for item in selected
                          if isinstance(memory := item.get(self.body), str) and memory.strip())
-        if len(text.encode("utf-8")) > 2000:
-            encoding = tiktoken.get_encoding("o200k_base")
-            while len(tokens := encoding.encode_ordinary(text)) > 2000:
-                text = encoding.decode(tokens[:2000], errors="ignore")
-        return text
+        if not text:
+            return MemoryRecall(text, len(results), 0)
+        encoding = tiktoken.get_encoding("o200k_base")
+        while len(tokens := encoding.encode_ordinary(text)) > 2000:
+            text = encoding.decode(tokens[:2000], errors="ignore")
+        return MemoryRecall(text, len(results), len(tokens))
 
 
 class Mem0Context(MemoryContext):
@@ -140,11 +155,13 @@ class Mem0Context(MemoryContext):
     name = "Mem0"
     body = "memory"
 
-    def __init__(self, port: int = 18761) -> None:
-        super().__init__(port)
+    def __init__(self, port: int = 18761, *, relaxed: bool = False) -> None:
+        super().__init__(port, relaxed=relaxed)
 
     def _search(self, scope: str, query: str) -> list[dict[str, object]]:
-        results = self._post("/search", {"query": query, "user_id": scope, "limit": 5}).get("results")
+        results = self._post("/search", {
+            "query": query, "user_id": scope, "limit": 20 if self.relaxed else 5,
+        }).get("results")
         return self._scoped_results(results, "user_id", scope)
 
     def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
@@ -156,8 +173,8 @@ class ReMeContext(MemoryContext):
     name = "ReMe"
     body = "content"
 
-    def __init__(self, run_dir: Path | None = None, port: int = 18762) -> None:
-        super().__init__(port)
+    def __init__(self, run_dir: Path | None = None, port: int = 18762, *, relaxed: bool = False) -> None:
+        super().__init__(port, relaxed=relaxed)
         self._run_dir = run_dir
 
     def _scope_has_data(self, scope: str) -> bool:
@@ -176,7 +193,9 @@ class ReMeContext(MemoryContext):
             raise MemoryRequestError(type(error).__name__) from None
 
     def _search(self, scope: str, query: str) -> list[dict[str, object]]:
-        result = self._post("/retrieve_personal_memory", {"query": query, "workspace_id": scope, "top_k": 5})
+        result = self._post("/retrieve_personal_memory", {
+            "query": query, "workspace_id": scope, "top_k": 20 if self.relaxed else 5,
+        })
         metadata = result.get("metadata")
         return self._scoped_results(
             metadata.get("memory_list") if isinstance(metadata, dict) else None, "workspace_id", scope
@@ -195,9 +214,26 @@ class CogneeContext(MemoryContext):
     name = "Cognee"
     body = "content"
 
-    def __init__(self, disk: Path | None = None, api_key: str = "", port: int = 18763) -> None:
-        super().__init__(port, api_key=api_key)
+    def __init__(self, disk: Path | None = None, api_key: str = "", port: int = 18763, *,
+                 relaxed: bool = False) -> None:
+        super().__init__(port, api_key=api_key, relaxed=relaxed)
         self._disk = disk
+
+    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
+        results = self._post("/recall", {"scope": scope, "text": query},
+                             timeout=60 if self.relaxed else 12).get("results")
+        return self._scoped_results(results, "scope", scope)
+
+    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
+        try:
+            session_date = date.fromisoformat(timestamp).isoformat()
+        except ValueError:
+            raise MemorySetupError(f"Invalid ISO session date for {scope}.") from None
+        result = self._post("/write", {
+            "scope": scope, "text": text, "timestamp": f"{session_date}T00:00:00Z", "message_id": message_id,
+        }, timeout=180)
+        if result.get("success") is not True:
+            raise MemoryRequestError("invalid Cognee write acknowledgement")
 
     def _scope_has_data(self, scope: str) -> bool:
         if self._disk is None or len(self._api_key) < 32:
@@ -215,21 +251,6 @@ class CogneeContext(MemoryContext):
         except (OSError, sqlite3.Error) as error:
             raise MemoryRequestError(type(error).__name__) from None
 
-    def _search(self, scope: str, query: str) -> list[dict[str, object]]:
-        results = self._post("/recall", {"scope": scope, "text": query}, timeout=12).get("results")
-        return self._scoped_results(results, "scope", scope)
-
-    def _write(self, scope: str, text: str, timestamp: str, message_id: int) -> None:
-        try:
-            session_date = date.fromisoformat(timestamp).isoformat()
-        except ValueError:
-            raise MemorySetupError(f"Invalid ISO session date for {scope}.") from None
-        result = self._post("/write", {
-            "scope": scope, "text": text, "timestamp": f"{session_date}T00:00:00Z", "message_id": message_id,
-        }, timeout=180)
-        if result.get("success") is not True:
-            raise MemoryRequestError("invalid Cognee write acknowledgement")
-
 
 CONDITIONS: dict[str, HistoryContext | MemoryContext] = {
     "no_memory": no_memory,
@@ -237,4 +258,7 @@ CONDITIONS: dict[str, HistoryContext | MemoryContext] = {
     "mem0": Mem0Context(),
     "reme": ReMeContext(),
     "cognee": CogneeContext(),
+    "mem0_relaxed": Mem0Context(relaxed=True),
+    "reme_relaxed": ReMeContext(relaxed=True),
+    "cognee_relaxed": CogneeContext(relaxed=True),
 }

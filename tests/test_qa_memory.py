@@ -65,6 +65,21 @@ def write_payload(text: str) -> tuple[str, dict[str, object]]:
 
 
 class Mem0Test(unittest.TestCase):
+    def test_relaxed_recall_preserves_long_items_and_refuses_ingestion(self):
+        hits = [{"user_id": SCOPE, "memory": ch * 610} for ch in "abcde"]
+        encoding = Mock()
+        encoding.encode_ordinary.side_effect = lambda text: list(text.encode())
+        encoding.decode.side_effect = lambda tokens, **_: bytes(tokens).decode()
+        with fake_memory_service(lambda *_: (200, {"results": hits}),
+                                 lambda port: Mem0Context(port, relaxed=True)) as (mem0, requests):
+            with self.assertRaisesRegex(MemorySetupError, "cannot ingest"):
+                mem0.ingest("p17", HISTORY)
+            with patch("lib.qa.qa_context.tiktoken.get_encoding", return_value=encoding):
+                result = mem0.recall_with_metrics("p17", "Notebook?")
+        self.assertEqual(requests, [("/search", {"query": "Notebook?", "user_id": SCOPE, "limit": 20})])
+        self.assertEqual(result.text.splitlines(), ["a" * 610, "b" * 610, "c" * 610, "d" * 167])
+        self.assertEqual((result.recalled_item_count, result.memory_text_tokens), (5, 2000))
+
     def test_ingests_only_user_turns_in_order_and_logs_permanent_write_failure(self):
         def respond(path, payload):
             if path == "/memories" and payload["messages"][0]["content"] == "Notebook is turquoise.":

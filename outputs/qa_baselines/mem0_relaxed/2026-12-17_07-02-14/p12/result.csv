@@ -1,0 +1,2137 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency,recalled_item_count,memory_text_tokens
+p12,timeline:1,mem0_relaxed,information extraction,unknown,0,yes,0.5073470000061207,488,3,,0,0,0,"Had a breakup with boyfriend
+Has a friend named Sam who is back in town and has been supportive
+Has been in a relationship for 5 years
+Has a new friend who has been understanding
+Alex reached out to the user last night
+Recently reconnected with a childhood friend who just moved to Chicago
+Has known the cousin since they were kids
+Jessica is moving away for a job
+The user is dealing with an issue involving a friend
+Missed the user's cousin's wedding, which added to their frustration
+User's partner walked out on them and they feel sad
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Enjoys revisiting old friendships as a nice distraction
+Has not yet discussed family issues with their therapist
+Has a therapist and has spoken briefly about stress and career concerns
+Has been having a tough few days
+Met a couple of interesting people and has a supportive friend
+User's family was really disappointed in them
+Feels it is unacceptable that the partner did not give any reasons for his actions
+Worried that she will be too hurt",,,0.418608125008177,20,225
+p12,timeline:2,mem0_relaxed,temporal reasoning,"unknown. The provided memories describe Charlotte's work stress and that she decided it might be time to start looking for a new job, but they do not include any date or timeframe for when she began considering new job opportunities.",0,no,1.1718489170016255,501,46,,0,0,0,"Experiences more work stress
+Work has been tough lately with increased hours without official notice, causing stress
+Has been feeling a lot of pressure at work lately
+Has a therapist and has spoken briefly about stress and career concerns
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has experienced a panic attack at work
+Attends therapy and uses it as a space to talk candidly about work stress
+Decided it might be time to start looking for a new job
+Wants a job with better work-life balance
+Plans to talk to someone at work about easing their workload
+Has been working through stress management techniques, but finds it a slow process
+Experiencing lingering tension from office issues
+Has been under a lot of pressure and stress in recent months
+Wants to avoid letting personal struggles affect their job too much
+Workload has been increasing
+Wants to find a way to manage stress better
+Feels overwhelmed at times by pressure from work and personal life",,,0.5293447909934912,20,238
+p12,timeline:3,mem0_relaxed,conflict detection,"Yes, Charlotte received negative feedback from her job—she experienced a bad performance review a few months ago and was also called out by her boss in front of everyone, which was humiliating.",1,no,0.7241353749996051,503,39,,1,1,1,"Experienced negative feedback not so long ago
+Experienced a bad performance review a few months ago
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Feeling down and questioning their abilities and contributions at work
+Has been feeling a lot of pressure at work lately
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has a therapist and has spoken briefly about stress and career concerns
+Had a rough week at work
+Was called out by boss in front of everyone, which was humiliating
+Often feels judged or like not doing enough
+Work has been tough lately with increased hours without official notice, causing stress
+Experiencing lingering tension from office issues
+User's family was really disappointed in them
+Fears their boss will judge them or fire them
+Work has been a mess lately and the user feels overwhelmed
+Worried that if their suggestion is rejected, it will come back to bite them and others will think negatively about them
+Wants to avoid letting personal struggles affect their job too much
+Jessica is moving away for a job
+Had another disagreement at work with a coworker",,,0.5476454580202699,20,242
+p12,timeline:4,mem0_relaxed,abstention,unknown,2,yes,0.4635872500075493,498,1,,2,2,2,"Feels like they are managing too many things at once
+Worried about messing things up with their boss
+Has a friend named Sam who is back in town and has been supportive
+Plans to have a talk with their boss
+Has a therapist and has spoken briefly about stress and career concerns
+Plans to talk to someone at work about easing their workload
+Jessica has been a big help to the user
+Has a lot going on at work
+Jessica is moving away for a job
+Has been feeling a lot of pressure at work lately
+Has a new friend who has been understanding
+Wants to redeem themselves with their boss
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+The user is dealing with an issue involving a friend
+Was called out by boss in front of everyone, which was humiliating
+Works in an office that is mostly full of women
+Wants to build the courage to talk to their boss if needed
+Attends therapy and uses it as a space to talk candidly about work stress
+Alex reached out to the user last night
+Wants to avoid letting personal struggles affect their job too much",,,0.31872354200459085,20,235
+p12,timeline:5,mem0_relaxed,user modeling,"Charlotte has been attending therapy and finds it helpful, using it as a space to talk candidly about work stress and personal issues, though she has not yet discussed family issues with her therapist. Over time, she has been working through stress management techniques (finding it a slow process), tried meditation and breathing exercises (somewhat helpful but inconsistent), and recently started a new self-care routine that she wants to make a regular habit rather than only turning to it when things get really bad. She experiences anxiety triggered by small things but sometimes feels things are improving, and she is trying to stay positive and hopeful about a change that could help her get back on a healthy path—while worrying about maintaining long-term progress given past burnout and finding it hard to stay consistent due to work stress and events from last year.",2,no,1.547940832999302,552,162,,2,2,1,"Plans to continue working through personal issues with therapy
+Has been keeping up with therapy and finds it helpful
+Has been working through stress management techniques, but finds it a slow process
+Has a therapist and has spoken briefly about stress and career concerns
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Attends therapy and uses it as a space to talk candidly about work stress
+Thinks talking about better moments in therapy could be helpful
+Started a new self-care routine recently
+Wants to make it a routine instead of only turning to it when things get really bad
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Wants to find a way to manage stress better
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feeling that something is taking a toll on them both physically and mentally
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Trying to focus more on self-care but finds it hard to find time
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has not yet discussed family issues with their therapist
+Still feels underlying stress despite a more relaxed period
+Wants to create a small daily routine to help ground themselves",,,0.394606791989645,20,287
+p12,esc894:1,mem0_relaxed,information extraction,The user had been in a relationship with their partner for 5 years.,2,no,0.8510297920147423,502,17,,2,2,2,"Has been in a relationship for 5 years
+User's partner walked out on them and they feel sad
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Feels it is unacceptable that the partner did not give any reasons for his actions
+The user is dealing with an issue involving a friend
+Had a breakup with boyfriend
+Has been working for 10 years
+User's family was really disappointed in them
+Alex reached out to the user last night
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Has known the cousin since they were kids
+Has not yet discussed family issues with their therapist
+Feeling that something is taking a toll on them both physically and mentally
+Has a new friend who has been understanding
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+User feels guilty
+Jessica has been a big help to the user
+Missed the user's cousin's wedding, which added to their frustration
+Experienced a bad performance review a few months ago",,,0.5893082499969751,20,238
+p12,esc894:2,mem0_relaxed,temporal reasoning,"After the breakup, the user plans to switch to activities other than work, look for something new to do in their free time, find ways to relax more and possibly pick up a hobby, create a small daily routine to help ground themselves, get back to practicing yoga, and make reconnecting with old friendships a routine rather than only turning to it when things get really bad.",0,no,0.9308257910015527,535,77,,0,0,1,"Had a breakup with boyfriend
+Wants to switch to activities other than work
+Plans to start looking for something new to do in free time
+User's partner walked out on them and they feel sad
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Plans to continue working through personal issues with therapy
+Wants to find a way to relax more and maybe pick up a hobby
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Plans to take a pause in life for now
+Wants to create a small daily routine to help ground themselves
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Feels that starting over somewhere else is scary but necessary for their well-being
+Feeling depressed and seeking advice
+Enjoys revisiting old friendships as a nice distraction
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Wants to make it a routine instead of only turning to it when things get really bad
+Has a therapist and has spoken briefly about stress and career concerns
+Wants to get back to practicing yoga
+Has been keeping up with therapy and finds it helpful
+Work has been a mess lately and the user feels overwhelmed",,,0.3656543340184726,20,266
+p12,esc894:3,mem0_relaxed,conflict detection,"False. The memories indicate the user ""usually tends to blame oneself, but has found that it is not right,"" and ""considers that maybe they did nothing wrong,"" so they do not intend to blame themselves entirely for the breakup.",2,no,1.3732751669886056,556,47,,2,2,2,"Usually tends to blame oneself, but has found that it is not right
+User feels guilty
+User's partner walked out on them and they feel sad
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Considers that maybe they did nothing wrong
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+The user is dealing with an issue involving a friend
+Had a breakup with boyfriend
+User's family was really disappointed in them
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Feels it is unacceptable that the partner did not give any reasons for his actions
+Keeps thinking about a time they were called out for mistakes, which shook their confidence
+Received an apology from someone for the way things ended, who said they wanted to offer some closure
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Feeling down and questioning their abilities and contributions at work
+Told someone they are not sure if they can handle reopening old wounds
+Work has been a mess lately and the user feels overwhelmed
+Wants to allow themselves to enjoy good things, such as recognition, despite what has happened
+Afraid that taking action might make things worse or that they will be seen as incapable
+Feels that starting over somewhere else is scary but necessary for their well-being",,,0.33933845898718573,20,287
+p12,esc894:4,mem0_relaxed,user modeling,"The user describes wanting to find a way to relax more and possibly pick up a hobby, to pursue an interest in photography, and to switch to activities other than work. They plan to start looking for something new to do in their free time, and they love walking and being outdoors. They are also interested in yoga and meditation.",1,no,1.4011801659944467,487,66,,1,1,1,"Wants to find a way to relax more and maybe pick up a hobby
+Wants to pursue an interest in photography
+Wants to switch to activities other than work
+Enjoys moments when they really connect with a project at work
+Describes self as not a very direct person
+Wants a role aligned with their values and skills
+Wants to create a small daily routine to help ground themselves
+Plans to start looking for something new to do in free time
+Has a therapist and has spoken briefly about stress and career concerns
+Prefers engaging one-on-one, which helps a bit
+Open to a supportive friendship and values feeling connected
+Interested in yoga and meditation links
+Finds it difficult to strike a balance between everything
+Has been working through stress management techniques, but finds it a slow process
+Feels anxious whenever thinking about their career
+Plans to continue working through personal issues with therapy
+Considering reaching out to others more
+Loves walking and being outdoors
+Has been keeping up with therapy and finds it helpful
+Wants to try setting some boundaries, though finds it hard to navigate sometimes",,,0.728813708992675,20,221
+p12,esc1212:1,mem0_relaxed,information extraction,"The user's current emotional struggle stems from multiple overlapping pressures: work stress (including a bad performance review, tight deadlines, and lingering office tension), a recent falling out with one of their closest friends who said the user has been distant, a disagreement with a friend, and their partner walking out on them, which has left them feeling sad and guilty. These personal and professional struggles are taking a toll both physically and mentally, and the user is trying to stay positive about a great opportunity while feeling upset inside.",1,no,31.252867916977266,508,103,,1,1,1,"Work has been a mess lately and the user feels overwhelmed
+The user is dealing with an issue involving a friend
+Is currently dealing with a disagreement that is adding stress
+User's partner walked out on them and they feel sad
+Feeling that something is taking a toll on them both physically and mentally
+Experiencing comfort mixed with unresolved feelings from the past
+User feels guilty
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Wants to avoid letting personal struggles affect their job too much
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has been under stress since the bad performance review
+Still feels underlying stress despite a more relaxed period
+Feels sad and needs help
+Feeling down and questioning their abilities and contributions at work
+Feels overwhelmed at times by pressure from work and personal life
+Has been feeling a lot of pressure at work lately
+Plans to continue working through personal issues with therapy
+Experiencing lingering tension from office issues",,,0.6671373750141356,20,243
+p12,esc1212:2,mem0_relaxed,temporal reasoning,unknown,0,yes,0.869603790983092,486,3,,0,0,0,"The user is dealing with an issue involving a friend
+Wants to switch to activities other than work
+Wants to find a way to communicate with a friend
+Additional work is being assigned to the user
+Jessica has been a big help to the user
+Plans to have a talk with their boss
+Met a couple of interesting people and has a supportive friend
+Prefers engaging one-on-one, which helps a bit
+Alex reached out to the user last night
+Considering leaning on Sam for support more
+Considering reaching out to others more
+Plans to continue working through personal issues with therapy
+Open to a supportive friendship and values feeling connected
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to create a small daily routine to help ground themselves
+Wants to find a way to relax more and maybe pick up a hobby
+Plans to start looking for something new to do in free time
+Has discussed regular video calls and visiting each other when possible
+Considering going for a walk or doing something creative
+Has been keeping up with therapy and finds it helpful",,,1.2844711249927059,20,220
+p12,esc1212:3,mem0_relaxed,user modeling,"The user finds it appealing to revisit old friendships as a nice distraction, and also wants to create a small daily routine to help ground herself.",0,no,1.1882559589867014,538,30,,0,0,0,"Experiencing comfort mixed with unresolved feelings from the past
+Finds it comforting to be reminded they are not alone when work feels isolating
+Has been keeping up with therapy and finds it helpful
+Has been working through stress management techniques, but finds it a slow process
+Wants to make it a routine instead of only turning to it when things get really bad
+Wants to find a way to manage stress better
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Wants to allow themselves to enjoy good things, such as recognition, despite what has happened
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Enjoys revisiting old friendships as a nice distraction
+Plans to continue working through personal issues with therapy
+Thinks talking about better moments in therapy could be helpful
+Attends therapy and uses it as a space to talk candidly about work stress
+Still feels underlying stress despite a more relaxed period
+Wants to find a way to relax more and maybe pick up a hobby
+Feeling that something is taking a toll on them both physically and mentally
+User feels guilty
+Wants to avoid letting personal struggles affect their job too much
+Wants to create a small daily routine to help ground themselves
+Enjoys moments when they really connect with a project at work",,,0.6135096660000272,20,273
+p12,esc1212:4,mem0_relaxed,abstention,unknown.,2,yes,0.8181513339804951,520,4,,2,2,2,"Had a breakup with boyfriend
+User's partner walked out on them and they feel sad
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Feeling depressed and seeking advice
+Plans to continue working through personal issues with therapy
+User feels guilty
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+The user is dealing with an issue involving a friend
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Received an apology from someone for the way things ended, who said they wanted to offer some closure
+Work has been a mess lately and the user feels overwhelmed
+Started a new self-care routine recently
+Alex reached out to the user last night
+Worried that she will be too hurt
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Is moving on from a difficult situation, even though it is hard
+Has been keeping up with therapy and finds it helpful
+Feels it is unacceptable that the partner did not give any reasons for his actions
+Wants to create a small daily routine to help ground themselves
+Missed the user's cousin's wedding, which added to their frustration",,,0.8710020830039866,20,255
+p12,esc989:1,mem0_relaxed,temporal reasoning,unknown,0,yes,0.8407962500059512,495,1,,0,0,0,"Has a sleep disorder problem
+Sleep has been inconsistent and is adding to stress
+Has difficulty falling asleep on time daily
+Likes to sleep
+Has been working extended hours since last fall
+Has difficulty focusing sometimes
+Has a therapist and has spoken briefly about stress and career concerns
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been working through stress management techniques, but finds it a slow process
+Experienced a stressful episode with a racing heart and difficulty breathing
+Has experienced a panic attack at work
+Has not yet discussed family issues with their therapist
+Feeling that something is taking a toll on them both physically and mentally
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Experiencing lingering tension from office issues
+Is currently dealing with a disagreement that is adding stress
+Considering talking to their boss about cutting back their work hours
+Has been keeping up with therapy and finds it helpful",,,0.41870187502354383,20,227
+p12,esc989:2,mem0_relaxed,temporal reasoning,"Based on the available information, Charlotte has experienced increased work hours without official notice, ongoing work stress and pressure, anxiety triggered by small things, and events from last year that have made it hard to stay consistent. She has also recently started a new self-care routine and is working through stress management techniques, though she finds it a slow process. These recent stressors and changes—particularly the increased work demands and persistent anxiety—could be contributing to her inconsistent sleep and difficulty falling asleep on time.",1,no,1.6149303750135005,482,99,,1,1,1,"Sleep has been inconsistent and is adding to stress
+Has a sleep disorder problem
+Has difficulty falling asleep on time daily
+Likes to sleep
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Work has been tough lately with increased hours without official notice, causing stress
+Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Still feels underlying stress despite a more relaxed period
+Has been working through stress management techniques, but finds it a slow process
+Has been under a lot of pressure and stress in recent months
+Has difficulty focusing sometimes
+Feeling that something is taking a toll on them both physically and mentally
+Started a new self-care routine recently
+Wants to find a way to manage stress better
+Has been having a tough few days
+Has been keeping up with therapy and finds it helpful
+Experiences more work stress
+Experienced a stressful episode with a racing heart and difficulty breathing",,,0.8356884999957401,20,215
+p12,esc989:3,mem0_relaxed,conflict detection,"unknown. The memories describe Charlotte's sleep difficulties, stress, extended work hours, therapy, and plans to discuss workload adjustments, but they do not state whether work adjustments immediately solved her sleeping problem.",1,no,1.0373850829782896,489,41,,1,1,1,"Has a sleep disorder problem
+Sleep has been inconsistent and is adding to stress
+Has difficulty falling asleep on time daily
+Has been working through stress management techniques, but finds it a slow process
+Has been working extended hours since last fall
+Wants to find a way to manage stress better
+Plans to talk to someone at work about easing their workload
+Has been keeping up with therapy and finds it helpful
+Plans to continue working through personal issues with therapy
+Has experienced a panic attack at work
+Has been putting in extra hours and feels it is never enough
+Spending more time on work
+Has a therapist and has spoken briefly about stress and career concerns
+Likes to sleep
+Considering talking to their boss about cutting back their work hours
+Missed a family event because of work and is questioning whether the job is worth it
+Wants a job with better work-life balance
+Has been feeling a lot of pressure at work lately
+Felt more relaxed by the end of the night after talking and laughing about random things, which was a nice distraction from work issues
+Experiencing lingering tension from office issues",,,0.529547249985626,20,223
+p12,esc989:4,mem0_relaxed,information extraction,unknown,0,yes,0.5212777910055593,494,3,,0,0,0,"Likes to sleep
+Sleep has been inconsistent and is adding to stress
+Has a sleep disorder problem
+Has difficulty falling asleep on time daily
+Wants to create a small daily routine to help ground themselves
+Plans to watch some movies and then take a nap
+Wants to find a way to relax more and maybe pick up a hobby
+Wants to find a way to manage stress better
+Started a new self-care routine recently
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Wants to switch to activities other than work
+Trying to focus more on self-care but finds it hard to find time
+Has been keeping up with therapy and finds it helpful
+Has been working through stress management techniques, but finds it a slow process
+Wants to make it a routine instead of only turning to it when things get really bad
+Plans to set up a daily time to meditate
+Considering going for a walk or doing something creative
+Would like to spend more time outdoors
+Wants to get back to practicing yoga
+Attends therapy and uses it as a space to talk candidly about work stress",,,0.4491049589996692,20,230
+p12,esc989:5,mem0_relaxed,user modeling,"unknown. The provided memories describe Charlotte’s ongoing work stress, therapy, and coping efforts, but they do not establish how her attitude toward handling that stress changed over the course of the conversation.",0,no,1.1774011250236072,516,41,,0,0,0,"Has a therapist and has spoken briefly about stress and career concerns
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been working through stress management techniques, but finds it a slow process
+Has been feeling a lot of pressure at work lately
+Experiences more work stress
+Wants to find a way to manage stress better
+Wants to avoid letting personal struggles affect their job too much
+Had a stressful event at work recently
+Still feels underlying stress despite a more relaxed period
+Has been under stress since the bad performance review
+Plans to talk to someone at work about easing their workload
+Work has been tough lately with increased hours without official notice, causing stress
+Is currently dealing with a disagreement that is adding stress
+Experiencing lingering tension from office issues
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has experienced a panic attack at work
+Has been keeping up with therapy and finds it helpful
+Felt more relaxed by the end of the night after talking and laughing about random things, which was a nice distraction from work issues
+Plans to continue working through personal issues with therapy
+Considering talking to their boss about cutting back their work hours",,,0.528374834015267,20,246
+p12,esc989:6,mem0_relaxed,abstention,"Based on the memory fragments, Charlotte's additional work stress is specifically caused by:
+
+- **Increased work hours without official notice**, which makes her feel constantly behind
+- **A growing workload** — she feels she's being given more and more to handle, and the additional workload feels like too much
+- **A disagreement** that is adding stress
+- **A stressful event at work recently**
+- **A bad performance review**, after which she has been under stress
+- **Lingering tension from office issues**
+- **Missing a family event because of work**, which has led her to question whether the job is worth it
+
+In short, the main drivers are unannounced extra hours, an expanding workload, interpersonal/office tension (including a disagreement and a bad performance review), and work interfering with her personal/family life.",0,no,1.1208836669975426,483,168,,0,0,0,"Experiences more work stress
+Work has been tough lately with increased hours without official notice, causing stress
+Has additional workload that feels like too much
+Has been feeling a lot of pressure at work lately
+Workload has been increasing
+Is currently dealing with a disagreement that is adding stress
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Experiencing lingering tension from office issues
+Feels constantly behind due to extra work hours without notice
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has a lot going on at work
+Has been under a lot of pressure and stress in recent months
+Feels overwhelmed at times by pressure from work and personal life
+Feeling overwhelmed at work and having a hard time keeping up
+Spending more time on work
+Feels like they are being given more and more to handle
+Still feels underlying stress despite a more relaxed period
+Missed a family event because of work and is questioning whether the job is worth it
+Has been working through stress management techniques, but finds it a slow process",,,0.38135404099011794,20,220
+p12,esc559:1,mem0_relaxed,information extraction,unknown,0,yes,1.1795050830114633,524,3,,0,0,0,"Worried that she will be too hurt
+Worried that if their suggestion is rejected, it will come back to bite them and others will think negatively about them
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Has a therapist and has spoken briefly about stress and career concerns
+Worried about family
+Wants to avoid letting personal struggles affect their job too much
+The user is dealing with an issue involving a friend
+Is currently dealing with a disagreement that is adding stress
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Afraid that taking action might make things worse or that they will be seen as incapable
+Worried about messing things up with their boss
+Has not yet discussed family issues with their therapist
+Worried that something might happen again
+Does not want to delve further into the situation
+Is doubting whether they should have asked him more questions after he said he understood and respected their decision
+Finds it difficult to strike a balance between everything
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Doesn't like confronting people
+Wants a role aligned with their values and skills
+Does not feel comfortable sharing personal matters with boss or coworkers",,,0.42228079101187177,20,262
+p12,esc559:2,mem0_relaxed,temporal reasoning,unknown,0,yes,0.40433183300774544,507,3,,0,0,0,"Has a therapist and has spoken briefly about stress and career concerns
+Feels anxious whenever thinking about their career
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has experienced a panic attack at work
+Missed a family event because of work and is questioning whether the job is worth it
+Has been feeling a lot of pressure at work lately
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Wants to avoid letting personal struggles affect their job too much
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been under a lot of pressure and stress in recent months
+Had a panic attack at the office this week
+Worried about family
+Attends therapy and uses it as a space to talk candidly about work stress
+Jessica is moving away for a job
+Experiences more work stress
+Plans to continue working through personal issues with therapy
+Experienced a stressful episode with a racing heart and difficulty breathing
+Work has been tough lately with increased hours without official notice, causing stress",,,0.5292567500146106,20,240
+p12,esc559:3,mem0_relaxed,conflict detection,"Yes, Charlotte has planned to have a talk with her boss and wants to build the courage to talk to her boss if needed, though she is worried about messing things up with her boss and fears being judged or fired.",0,no,0.7895532499824185,514,47,,0,0,0,"Has a therapist and has spoken briefly about stress and career concerns
+Plans to have a talk with their boss
+Wants to build the courage to talk to their boss if needed
+Worried about messing things up with their boss
+Has experienced a panic attack at work
+Plans to talk to someone at work about easing their workload
+Does not feel comfortable sharing personal matters with boss or coworkers
+Considering talking to their boss about cutting back their work hours
+Wants to avoid letting personal struggles affect their job too much
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been feeling a lot of pressure at work lately
+Feels anxious whenever thinking about their career
+Fears their boss will judge them or fire them
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Has not yet discussed family issues with their therapist
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Had a panic attack at the office this week
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Experiencing lingering tension from office issues",,,0.33902979199774563,20,248
+p12,esc559:4,mem0_relaxed,abstention,unknown,2,yes,0.3824935420125257,485,1,,2,2,2,"Jessica is moving away for a job
+Has been working for 10 years
+Has a lot going on at work
+Wants a job with better work-life balance
+Works in an office that is mostly full of women
+Missed a family event because of work and is questioning whether the job is worth it
+Has been feeling a lot of pressure at work lately
+Jessica has been a big help to the user
+Has a therapist and has spoken briefly about stress and career concerns
+Has experienced a panic attack at work
+Plans to have a talk with their boss
+Attends therapy and uses it as a space to talk candidly about work stress
+Worried about messing things up with their boss
+Additional work is being assigned to the user
+Plans to talk to someone at work about easing their workload
+Has been working extended hours since last fall
+Work has been tough lately with increased hours without official notice, causing stress
+Wants a role aligned with their values and skills
+Enjoys moments when they really connect with a project at work
+Does not feel comfortable sharing personal matters with boss or coworkers",,,0.32852645800448954,20,222
+p12,esc559:5,mem0_relaxed,user modeling,"unknown. The provided memories describe Charlotte's stress, therapy use, and intentions to talk with her boss, but they do not indicate how her attitude toward discussing her career with her boss changed during the conversation.",1,no,0.9137847500096541,533,43,,1,1,1,"Wants to build the courage to talk to their boss if needed
+Plans to have a talk with their boss
+Has a therapist and has spoken briefly about stress and career concerns
+Does not feel comfortable sharing personal matters with boss or coworkers
+Has been feeling a lot of pressure at work lately
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Worried about messing things up with their boss
+Considering talking to their boss about cutting back their work hours
+Plans to talk to someone at work about easing their workload
+Wants to avoid letting personal struggles affect their job too much
+Has been under stress since the bad performance review
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to redeem themselves with their boss
+Feeling down and questioning their abilities and contributions at work
+Had another disagreement at work with a coworker
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Missed a family event because of work and is questioning whether the job is worth it
+Has not yet discussed family issues with their therapist
+Experienced a bad performance review a few months ago",,,0.7081907500105444,20,261
+p12,esc1149:1,mem0_relaxed,temporal reasoning,unknown,0,yes,0.5164015409827698,516,3,,0,0,0,"Feels anxious whenever thinking about their career
+Missed a family event because of work and is questioning whether the job is worth it
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Worried about messing things up with their boss
+Was feeling anxious at first
+Has experienced a panic attack at work
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Had a stressful event at work recently
+Wants to avoid letting personal struggles affect their job too much
+Had a panic attack at the office this week
+Has been under stress since the bad performance review
+Experiencing lingering tension from office issues
+Wants to build the courage to talk to their boss if needed
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Feeling down and questioning their abilities and contributions at work
+Fears their boss will judge them or fire them
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences more work stress",,,0.3218840839981567,20,240
+p12,esc1149:2,mem0_relaxed,information extraction,Charlotte is worried about showing up to work after getting super drunk in front of her boss at the staff appreciation event on Thursday.,0,no,0.7291382499970496,507,27,,0,0,0,"Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Has been feeling a lot of pressure at work lately
+Has experienced a panic attack at work
+Work has been tough lately with increased hours without official notice, causing stress
+Had a stressful event at work recently
+Experiencing lingering tension from office issues
+Experienced a bad performance review a few months ago
+Feels embarrassed about a recent office incident involving the doctor and two drunk office managers
+Feeling down and questioning their abilities and contributions at work
+Had a rough week at work
+Was called out by boss in front of everyone, which was humiliating
+Worried about messing things up with their boss
+Had another disagreement at work with a coworker
+Had a panic attack at the office this week
+Has a therapist and has spoken briefly about stress and career concerns
+Fears their boss will judge them or fire them
+Has a lot going on at work
+Wants to avoid letting personal struggles affect their job too much",,,0.3149075420224108,20,238
+p12,esc1149:3,mem0_relaxed,conflict detection,"No, Charlotte has been working for 10 years. She has been in a relationship for 5 years.",2,no,0.48156295900116675,488,22,,2,2,2,"Has been working for 10 years
+Has been in a relationship for 5 years
+Has been working extended hours since last fall
+Has been putting in extra hours and feels it is never enough
+Jessica is moving away for a job
+Has been feeling a lot of pressure at work lately
+Missed a family event because of work and is questioning whether the job is worth it
+Work has been relentless
+Feels constantly behind due to extra work hours without notice
+Has a lot going on at work
+Wants a job with better work-life balance
+Has been finding it hard to stay consistent due to work stress and events from last year
+Work has been tough lately with increased hours without official notice, causing stress
+Has experienced a panic attack at work
+Has a therapist and has spoken briefly about stress and career concerns
+Works in an office that is mostly full of women
+Has been having a tough few days
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Has been under a lot of pressure and stress in recent months
+Considering talking to their boss about cutting back their work hours",,,0.5086271250038408,20,228
+p12,esc1149:4,mem0_relaxed,user modeling,"unknown. The provided memories describe workplace stress, disagreements, and plans to talk with a boss, but they do not identify Charlotte or show how her approach to resolving conflicts with her boss shifted over the conversation.",0,no,0.9115863750048447,522,43,,0,0,0,"Plans to have a talk with their boss
+Wants to build the courage to talk to their boss if needed
+Had another disagreement at work with a coworker
+Considering talking to their boss about cutting back their work hours
+Is currently dealing with a disagreement that is adding stress
+Experiencing lingering tension from office issues
+Plans to talk to someone at work about easing their workload
+Worried about messing things up with their boss
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Has been feeling a lot of pressure at work lately
+Has a therapist and has spoken briefly about stress and career concerns
+Does not feel comfortable sharing personal matters with boss or coworkers
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to redeem themselves with their boss
+Wants to avoid letting personal struggles affect their job too much
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Has been under stress since the bad performance review
+Has been working through stress management techniques, but finds it a slow process
+Plans to continue working through personal issues with therapy",,,0.3513167499913834,20,251
+p12,esc1149:5,mem0_relaxed,abstention,unknown,2,yes,0.32221937499707565,507,3,,2,2,2,"Worried about messing things up with their boss
+Plans to have a talk with their boss
+Was called out by boss in front of everyone, which was humiliating
+Wants to build the courage to talk to their boss if needed
+Wants to redeem themselves with their boss
+Fears their boss will judge them or fire them
+Has a lot going on at work
+Has been feeling a lot of pressure at work lately
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Considering talking to their boss about cutting back their work hours
+Works in an office that is mostly full of women
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Does not feel comfortable sharing personal matters with boss or coworkers
+Plans to talk to someone at work about easing their workload
+Jessica is moving away for a job
+Has experienced a panic attack at work
+Had another disagreement at work with a coworker
+Experiencing lingering tension from office issues
+Wants to avoid letting personal struggles affect their job too much
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday",,,0.32665279202046804,20,244
+p12,p12_conv_1:1,mem0_relaxed,information extraction,unknown. The provided memories do not mention Charlotte or what event triggered her to seek support.,0,no,0.5481062500039116,509,20,,0,0,0,"Considering leaning on Sam for support more
+Has experienced a panic attack at work
+Experienced a stressful episode with a racing heart and difficulty breathing
+Has a therapist and has spoken briefly about stress and career concerns
+Plans to continue working through personal issues with therapy
+Met a couple of interesting people and has a supportive friend
+Had a stressful event at work recently
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to make it a routine instead of only turning to it when things get really bad
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Recently attended a social gathering and felt very nervous
+Has been keeping up with therapy and finds it helpful
+Jessica has been a big help to the user
+Has a friend named Sam who is back in town and has been supportive
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+The user is dealing with an issue involving a friend
+Has been finding it hard to stay consistent due to work stress and events from last year
+Missed a family event because of work and is questioning whether the job is worth it
+Has a new friend who has been understanding
+Worried about family",,,0.35286454198649153,20,251
+p12,p12_conv_1:2,mem0_relaxed,temporal reasoning,"Charlotte recently had a panic attack at the office (this week), which has affected her.",1,no,0.83508091699332,504,20,,1,1,1,"Has been feeling a lot of pressure at work lately
+Had a stressful event at work recently
+Has experienced a panic attack at work
+Missed a family event because of work and is questioning whether the job is worth it
+Experiences more work stress
+Has a therapist and has spoken briefly about stress and career concerns
+Has a lot going on at work
+Experienced a bad performance review a few months ago
+Work has been tough lately with increased hours without official notice, causing stress
+Had a rough week at work
+Experiencing lingering tension from office issues
+Has been under stress since the bad performance review
+Wants to avoid letting personal struggles affect their job too much
+Has been finding it hard to stay consistent due to work stress and events from last year
+Had a panic attack at the office this week
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Feeling overwhelmed at work and having a hard time keeping up
+Work has been a mess lately and the user feels overwhelmed
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside",,,0.34176350000780076,20,241
+p12,p12_conv_1:3,mem0_relaxed,conflict detection,"Yes, Charlotte has experienced panic attacks before — she had a panic attack at work/the office this week, described as a stressful episode with a racing heart and difficulty breathing.",0,no,1.1304590420040768,480,34,,0,0,0,"Has experienced a panic attack at work
+Had a panic attack at the office this week
+Experienced a stressful episode with a racing heart and difficulty breathing
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Worried that something might happen again
+Was feeling anxious at first
+Has been under a lot of pressure and stress in recent months
+Had a stressful event at work recently
+Recently attended a social gathering and felt very nervous
+Has been working through stress management techniques, but finds it a slow process
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has been having a tough few days
+Has been under stress since the bad performance review
+Has difficulty focusing sometimes
+Feeling that something is taking a toll on them both physically and mentally
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has not yet discussed family issues with their therapist
+Experiences more work stress",,,1.5226139999867883,20,223
+p12,p12_conv_1:4,mem0_relaxed,abstention,unknown,2,yes,0.39038195900502615,507,3,,2,2,2,"Worried about messing things up with their boss
+Plans to have a talk with their boss
+Was called out by boss in front of everyone, which was humiliating
+Wants to build the courage to talk to their boss if needed
+Wants to redeem themselves with their boss
+Fears their boss will judge them or fire them
+Has a lot going on at work
+Has been feeling a lot of pressure at work lately
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Considering talking to their boss about cutting back their work hours
+Works in an office that is mostly full of women
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Does not feel comfortable sharing personal matters with boss or coworkers
+Plans to talk to someone at work about easing their workload
+Jessica is moving away for a job
+Has experienced a panic attack at work
+Had another disagreement at work with a coworker
+Experiencing lingering tension from office issues
+Wants to avoid letting personal struggles affect their job too much
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday",,,0.33098604099359363,20,244
+p12,p12_conv_1:5,mem0_relaxed,user modeling,"Charlotte has been working through stress management techniques but finds it a slow process. She has tried meditation and breathing exercises, which were somewhat helpful, but she has not been consistent with them. She attends therapy and uses it as a space to talk candidly about work stress, finding it helpful, and plans to continue working through personal issues with therapy. She also started a new self-care routine recently.",1,no,2.1344643750053365,512,81,,1,1,1,"Has been working through stress management techniques, but finds it a slow process
+Wants to find a way to manage stress better
+Has a therapist and has spoken briefly about stress and career concerns
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiences more work stress
+Still feels underlying stress despite a more relaxed period
+Has been under stress since the bad performance review
+Has been keeping up with therapy and finds it helpful
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has been under a lot of pressure and stress in recent months
+Has been feeling a lot of pressure at work lately
+Plans to continue working through personal issues with therapy
+Had a stressful event at work recently
+Started a new self-care routine recently
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Is currently dealing with a disagreement that is adding stress
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Experienced a stressful episode with a racing heart and difficulty breathing",,,0.4127324160072021,20,252
+p12,p12_conv_2:1,mem0_relaxed,information extraction,"unknown. The provided memories describe Charlotte experiencing general work stress, pressure, and panic attacks, but they do not identify a specific recent stressful event at work.",0,no,0.8759884999890346,494,33,,0,0,0,"Had a stressful event at work recently
+Has been feeling a lot of pressure at work lately
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences more work stress
+Has been under stress since the bad performance review
+Has experienced a panic attack at work
+Has been finding it hard to stay consistent due to work stress and events from last year
+Missed a family event because of work and is questioning whether the job is worth it
+Has been under a lot of pressure and stress in recent months
+Has a lot going on at work
+Is currently dealing with a disagreement that is adding stress
+Experiencing lingering tension from office issues
+Had a panic attack at the office this week
+Feeling overwhelmed at work and having a hard time keeping up
+Feels overwhelmed at times by pressure from work and personal life
+Has a therapist and has spoken briefly about stress and career concerns
+Had a rough week at work
+Has been working through stress management techniques, but finds it a slow process
+Attends therapy and uses it as a space to talk candidly about work stress
+Plans to talk to someone at work about easing their workload",,,0.4495215829811059,20,232
+p12,p12_conv_2:2,mem0_relaxed,temporal reasoning,"unknown. The available memories describe Charlotte's work-related stress in general terms (increased hours without notice, a bad performance review, office tension, a disagreement, a panic attack at work, and a growing workload), but they contain no dated information establishing a consecutive sequence of events from June 2024 to now.",1,no,0.7494738340028562,499,65,,1,1,1,"Had a stressful event at work recently
+Has been feeling a lot of pressure at work lately
+Experiences more work stress
+Has been finding it hard to stay consistent due to work stress and events from last year
+Work has been tough lately with increased hours without official notice, causing stress
+Has been under stress since the bad performance review
+Experiencing lingering tension from office issues
+Has been under a lot of pressure and stress in recent months
+Expects the next few weeks to be hard for everyone at the office
+Missed a family event because of work and is questioning whether the job is worth it
+Still feels underlying stress despite a more relaxed period
+Feels constantly behind due to extra work hours without notice
+Feels overwhelmed at times by pressure from work and personal life
+Workload has been increasing
+Feels like everything has been piling up and is struggling to keep up with expectations
+Has a therapist and has spoken briefly about stress and career concerns
+Has a lot going on at work
+Is currently dealing with a disagreement that is adding stress
+Has experienced a panic attack at work
+Has additional workload that feels like too much",,,0.5641770830261521,20,226
+p12,p12_conv_2:3,mem0_relaxed,conflict detection,"No, Charlotte has tried meditation and breathing exercises, which were somewhat helpful, but she has not been consistent with them.",2,no,1.9348790000076406,514,26,,2,2,2,"Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has been working through stress management techniques, but finds it a slow process
+Wants to find a way to manage stress better
+Has a therapist and has spoken briefly about stress and career concerns
+Still feels underlying stress despite a more relaxed period
+Has been keeping up with therapy and finds it helpful
+Has been finding it hard to stay consistent due to work stress and events from last year
+Sleep has been inconsistent and is adding to stress
+Attends therapy and uses it as a space to talk candidly about work stress
+Experienced a stressful episode with a racing heart and difficulty breathing
+Has been under a lot of pressure and stress in recent months
+Experiences more work stress
+Has been under stress since the bad performance review
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Started a new self-care routine recently
+Wants to create a small daily routine to help ground themselves
+Patience has not been a strength lately, but wants to try to improve it
+Has been feeling a lot of pressure at work lately
+Plans to continue working through personal issues with therapy
+Interested in yoga and meditation links",,,0.5581954160006717,20,249
+p12,p12_conv_2:4,mem0_relaxed,abstention,unknown,2,yes,1.883317875006469,533,3,,2,2,2,"Was the most drunk among the group during an incident where someone got hit in the face with a golf club and had to be taken to the ER
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Feels embarrassed about a recent office incident involving the doctor and two drunk office managers
+Had another disagreement at work with a coworker
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Showed up to work hungover on Friday with coworkers
+Has experienced a panic attack at work
+Had a stressful event at work recently
+Was called out by boss in front of everyone, which was humiliating
+The user is dealing with an issue involving a friend
+Has a lot going on at work
+Worried about messing things up with their boss
+Had a rough week at work
+Has a friend named Sam who is back in town and has been supportive
+Works in an office that is mostly full of women
+Does not feel comfortable sharing personal matters with boss or coworkers
+Has been feeling a lot of pressure at work lately
+Missed the user's cousin's wedding, which added to their frustration
+Had a panic attack at the office this week
+Experiencing lingering tension from office issues",,,0.39246724999975413,20,263
+p12,p12_conv_2:5,mem0_relaxed,user modeling,"Charlotte's approach has evolved from simply enduring an increasing workload—using stress management techniques she found slow and attending therapy to talk candidly about work stress—toward taking more active steps. Over the dialogue, she moves from feeling overwhelmed and putting in extra hours to planning concrete actions: talking to someone at work about easing her workload, considering talking to her boss about cutting back her work hours, and planning to have a talk with her boss. She also continues to rely on therapy as a helpful space to work through personal issues and career concerns.",1,no,2.3479034999909345,492,110,,1,1,1,"Plans to talk to someone at work about easing their workload
+Workload has been increasing
+Has been working through stress management techniques, but finds it a slow process
+Has a therapist and has spoken briefly about stress and career concerns
+Has additional workload that feels like too much
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been feeling a lot of pressure at work lately
+Considering talking to their boss about cutting back their work hours
+Has a lot going on at work
+Spending more time on work
+Feeling overwhelmed at work and having a hard time keeping up
+Has been putting in extra hours and feels it is never enough
+Feels like they are being given more and more to handle
+Feels like they are managing too many things at once
+Has been keeping up with therapy and finds it helpful
+Experiences more work stress
+Plans to have a talk with their boss
+Has been finding it hard to stay consistent due to work stress and events from last year
+Plans to continue working through personal issues with therapy
+Has been under stress since the bad performance review",,,0.4129032499913592,20,221
+p12,p12_conv_3:1,mem0_relaxed,information extraction,"Charlotte's main workplace stressors include increased hours without official notice, a recent bad performance review, lingering tension from office issues, a disagreement adding stress, pressure from her boss, and general overwhelm from work demands—she has even experienced a panic attack at work and missed a family event due to work.",1,no,1.4308148749987595,501,61,,1,1,1,"Experiences more work stress
+Has been feeling a lot of pressure at work lately
+Work has been tough lately with increased hours without official notice, causing stress
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Feels overwhelmed at times by pressure from work and personal life
+Has a therapist and has spoken briefly about stress and career concerns
+Has a lot going on at work
+Missed a family event because of work and is questioning whether the job is worth it
+Feeling overwhelmed at work and having a hard time keeping up
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been under a lot of pressure and stress in recent months
+Experiencing lingering tension from office issues
+Has experienced a panic attack at work
+Is currently dealing with a disagreement that is adding stress
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to avoid letting personal struggles affect their job too much
+Has been working through stress management techniques, but finds it a slow process
+Work has been a mess lately and the user feels overwhelmed
+Worried about messing things up with their boss",,,0.45489445797284134,20,239
+p12,p12_conv_3:2,mem0_relaxed,temporal reasoning,unknown,0,yes,0.509849458001554,503,3,,0,0,0,"Has been under stress since the bad performance review
+Experienced a bad performance review a few months ago
+Was called out by boss in front of everyone, which was humiliating
+Has been feeling a lot of pressure at work lately
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Fears their boss will judge them or fire them
+Had another disagreement at work with a coworker
+Worried about messing things up with their boss
+Plans to have a talk with their boss
+Considering talking to their boss about cutting back their work hours
+Missed a family event because of work and is questioning whether the job is worth it
+Had a stressful event at work recently
+Does not feel comfortable sharing personal matters with boss or coworkers
+Experiencing lingering tension from office issues
+Wants to redeem themselves with their boss
+Has been under a lot of pressure and stress in recent months
+Feeling down and questioning their abilities and contributions at work
+Wants to build the courage to talk to their boss if needed
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Experienced negative feedback not so long ago",,,0.4567293750005774,20,237
+p12,p12_conv_3:3,mem0_relaxed,conflict detection,unknown,0,yes,0.5577291660010815,493,3,,0,0,0,"Has a therapist and has spoken briefly about stress and career concerns
+Plans to talk to someone at work about easing their workload
+Has been feeling a lot of pressure at work lately
+Has been under stress since the bad performance review
+Work has been tough lately with increased hours without official notice, causing stress
+Considering talking to their boss about cutting back their work hours
+Has been under a lot of pressure and stress in recent months
+Experiences more work stress
+Had a stressful event at work recently
+Has been working through stress management techniques, but finds it a slow process
+Attends therapy and uses it as a space to talk candidly about work stress
+Is currently dealing with a disagreement that is adding stress
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has experienced a panic attack at work
+Missed a family event because of work and is questioning whether the job is worth it
+Plans to have a talk with their boss
+Workload has been increasing
+Has a lot going on at work
+Wants to find a way to manage stress better
+Work has been a mess lately and the user feels overwhelmed",,,0.5244149999925867,20,232
+p12,p12_conv_3:4,mem0_relaxed,abstention,unknown,2,yes,0.515378708980279,489,1,,2,2,2,"Jessica is moving away for a job
+Has a therapist and has spoken briefly about stress and career concerns
+Wants a job with better work-life balance
+Has a lot going on at work
+Has been working for 10 years
+Jessica has been a big help to the user
+Missed a family event because of work and is questioning whether the job is worth it
+Has been feeling a lot of pressure at work lately
+Additional work is being assigned to the user
+Works in an office that is mostly full of women
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Received recognition from a higher department for work on an interdepartmental project
+Has been working extended hours since last fall
+Wants a role aligned with their values and skills
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiencing lingering tension from office issues
+Plans to talk to someone at work about easing their workload
+Has experienced a panic attack at work
+Work has been tough lately with increased hours without official notice, causing stress
+Wants to switch to activities other than work",,,0.3331439580069855,20,231
+p12,p12_conv_3:5,mem0_relaxed,user modeling,"Charlotte's anxiety manifests as fear that her manager will judge her or fire her, worry about messing things up with her boss, and worry about repeating past mistakes or disappointing her boss again. She also feels pressure and anxiety when she feels others are watching and expecting her to fail, and she is afraid that taking action might make things worse or that she will be seen as incapable.",1,no,0.8294696249940898,517,78,,1,1,1,"Feels anxious whenever thinking about their career
+Worried about messing things up with their boss
+Wants to build the courage to talk to their boss if needed
+Has a therapist and has spoken briefly about stress and career concerns
+Has experienced a panic attack at work
+Feels always on edge, worried about repeating past mistakes or disappointing their boss again
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Plans to have a talk with their boss
+Fears their boss will judge them or fire them
+Does not feel comfortable sharing personal matters with boss or coworkers
+Has been feeling a lot of pressure at work lately
+Attends therapy and uses it as a space to talk candidly about work stress
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Worried that she will be too hurt
+Wants to avoid letting personal struggles affect their job too much
+Had a panic attack at the office this week
+Was feeling anxious at first
+Feels pressure and anxiety when feeling like others are watching and expecting them to fail
+Afraid that taking action might make things worse or that they will be seen as incapable
+Has been under stress since the bad performance review",,,0.47649358300259337,20,249
+p12,p12_conv_3:6,mem0_relaxed,user modeling,"Charlotte has expressed interest in trying a small daily routine to help ground herself, picking up a hobby, getting back to practicing yoga (and making it a routine rather than only turning to it when things get really bad), setting boundaries, and reaching out to others more. She has also tried meditation and breathing exercises, which she found somewhat helpful but has not been consistent with.",1,no,1.0924628749780823,530,76,,1,1,1,"Started a new self-care routine recently
+Trying to focus more on self-care but finds it hard to find time
+Wants to find a way to relax more and maybe pick up a hobby
+Wants to create a small daily routine to help ground themselves
+Wants to find a way to manage stress better
+Has been working through stress management techniques, but finds it a slow process
+Plans to continue working through personal issues with therapy
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has a therapist and has spoken briefly about stress and career concerns
+Has been keeping up with therapy and finds it helpful
+Thinks talking about better moments in therapy could be helpful
+Constantly trying to juggle work, personal commitments, and self-care
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to switch to activities other than work
+Wants to get back to practicing yoga
+Wants to make it a routine instead of only turning to it when things get really bad
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Patience has not been a strength lately, but wants to try to improve it
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Considering reaching out to others more",,,0.37322424998274073,20,269
+p12,p12_conv_4:1,mem0_relaxed,information extraction,"Charlotte is experiencing significant work stress, including increased hours without official notice, pressure from a bad performance review, a disagreement adding stress, a panic attack at work, and an overwhelming workload that feels like too much. She has also missed a family event because of work and is questioning whether the job is worth it.",1,no,1.4550157909980044,506,64,,1,1,1,"Experiences more work stress
+Has been feeling a lot of pressure at work lately
+Work has been tough lately with increased hours without official notice, causing stress
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Is currently dealing with a disagreement that is adding stress
+Missed a family event because of work and is questioning whether the job is worth it
+Has experienced a panic attack at work
+Has a therapist and has spoken briefly about stress and career concerns
+Feeling overwhelmed at work and having a hard time keeping up
+Experiencing lingering tension from office issues
+Has been working through stress management techniques, but finds it a slow process
+Feels overwhelmed at times by pressure from work and personal life
+Has been under a lot of pressure and stress in recent months
+Has a lot going on at work
+Has been finding it hard to stay consistent due to work stress and events from last year
+Attends therapy and uses it as a space to talk candidly about work stress
+Work has been a mess lately and the user feels overwhelmed
+Has additional workload that feels like too much
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside",,,0.5239660420047585,20,243
+p12,p12_conv_4:2,mem0_relaxed,temporal reasoning,"Based on the available information, I cannot determine the specific order of events that impacted Charlotte's mental health starting from June 2024. The memory fragments describe various stressors (work stress, a bad performance review, a stressful event at work, office issues, events from last year, and something that happened last month) but do not provide dates or a clear chronological sequence tied to June 2024.
+
+Answer: unknown",0,no,0.7569147500034887,518,83,,0,0,0,"Plans to continue working through personal issues with therapy
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has been finding it hard to stay consistent due to work stress and events from last year
+Thinks talking about better moments in therapy could be helpful
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Has a therapist and has spoken briefly about stress and career concerns
+Feels like there is no end in sight, especially after everything that happened last month
+Has been under a lot of pressure and stress in recent months
+Had a stressful event at work recently
+Feeling that something is taking a toll on them both physically and mentally
+Started a new self-care routine recently
+Still feels underlying stress despite a more relaxed period
+Attends therapy and uses it as a space to talk candidly about work stress
+Experienced a stressful episode with a racing heart and difficulty breathing
+Feels overwhelmed and like things keep getting worse
+Is ready for something positive and uplifting
+Has been keeping up with therapy and finds it helpful
+Has been under stress since the bad performance review
+Worried about feeling even more isolated
+Experiencing lingering tension from office issues",,,0.5566381660173647,20,244
+p12,p12_conv_4:3,mem0_relaxed,conflict detection,unknown.,0,yes,0.34511154200299643,482,4,,0,0,0,"Has a lot going on at work
+Has been working extended hours since last fall
+Has been working for 10 years
+Has been feeling a lot of pressure at work lately
+Missed a family event because of work and is questioning whether the job is worth it
+Has been putting in extra hours and feels it is never enough
+Constantly trying to juggle work, personal commitments, and self-care
+Has been under stress since the bad performance review
+Feels like they are being given more and more to handle
+Feels like they are managing too many things at once
+Work has been relentless
+Has additional workload that feels like too much
+Received recognition from a higher department for work on an interdepartmental project
+Workload has been increasing
+Work has been tough lately with increased hours without official notice, causing stress
+Experiencing lingering tension from office issues
+Considering talking to their boss about cutting back their work hours
+Is currently dealing with a disagreement that is adding stress
+Finds it difficult to strike a balance between everything
+Wants to avoid letting personal struggles affect their job too much",,,0.3852400000032503,20,220
+p12,p12_conv_4:4,mem0_relaxed,abstention,unknown,2,yes,0.570083958999021,536,1,,2,2,2,"Has experienced a panic attack at work
+Had a stressful event at work recently
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Was the most drunk among the group during an incident where someone got hit in the face with a golf club and had to be taken to the ER
+Had another disagreement at work with a coworker
+Feels embarrassed about a recent office incident involving the doctor and two drunk office managers
+Had a panic attack at the office this week
+Missed a big family event this past weekend because of work
+Missed a family event because of work and is questioning whether the job is worth it
+Had a rough week at work
+Showed up to work hungover on Friday with coworkers
+Has a lot going on at work
+Expects the next few weeks to be hard for everyone at the office
+Missed the user's cousin's wedding, which added to their frustration
+Works in an office that is mostly full of women
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Has been feeling a lot of pressure at work lately
+Experiencing lingering tension from office issues
+Work has been tough lately with increased hours without official notice, causing stress
+Does not feel comfortable sharing personal matters with boss or coworkers",,,0.44842958298977464,20,272
+p12,p12_conv_4:5,mem0_relaxed,user modeling,"Charlotte has been working through stress management techniques, though she finds it a slow process. She attends therapy and uses it as a space to talk candidly about work stress and career concerns, and she finds therapy helpful. She plans to continue working through personal issues in therapy and wants to avoid letting personal struggles affect her job too much. Her stress has been significant—she has felt pressure at work, including since a bad performance review, increased hours without official notice, a recent stressful event at work, and a disagreement adding stress—and she still feels underlying stress even during more relaxed periods. She worries about maintaining long-term progress given past burnout and feels she may need to rebuild neglected parts of her personal life.",1,no,1.1983168339938857,513,143,,1,1,1,"Has been working through stress management techniques, but finds it a slow process
+Has a therapist and has spoken briefly about stress and career concerns
+Wants to find a way to manage stress better
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiences more work stress
+Plans to continue working through personal issues with therapy
+Wants to avoid letting personal struggles affect their job too much
+Has been keeping up with therapy and finds it helpful
+Has been feeling a lot of pressure at work lately
+Has been under stress since the bad performance review
+Has been finding it hard to stay consistent due to work stress and events from last year
+Still feels underlying stress despite a more relaxed period
+Had a stressful event at work recently
+Feels overwhelmed at times by pressure from work and personal life
+Work has been tough lately with increased hours without official notice, causing stress
+Is currently dealing with a disagreement that is adding stress
+Has been under a lot of pressure and stress in recent months
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Experiencing lingering tension from office issues",,,0.49505641698488034,20,248
+p12,p12_conv_5:1,mem0_relaxed,information extraction,"The user is currently feeling overwhelmed by work, including a heavy workload, pressure, and stress, along with pressure from personal life and a disagreement involving a friend that is adding stress.",1,no,0.6590268749860115,488,38,,1,1,1,"Work has been a mess lately and the user feels overwhelmed
+Feeling overwhelmed at work and having a hard time keeping up
+Feeling overwhelmed and finding even smaller tasks daunting right now
+Feels overwhelmed at times by pressure from work and personal life
+Feels overwhelmed and like things keep getting worse
+Feels like everything has been piling up and is struggling to keep up with expectations
+Has additional workload that feels like too much
+Has been feeling a lot of pressure at work lately
+Feeling that something is taking a toll on them both physically and mentally
+Feels like they are being given more and more to handle
+Feels like they are managing too many things at once
+Is currently dealing with a disagreement that is adding stress
+User feels guilty
+Experiences more work stress
+Has been under a lot of pressure and stress in recent months
+Feels exhausted all the time, which makes it hard to start things
+Additional work is being assigned to the user
+Still feels underlying stress despite a more relaxed period
+Has been working through stress management techniques, but finds it a slow process
+The user is dealing with an issue involving a friend",,,0.5846563750237692,20,221
+p12,p12_conv_5:2,mem0_relaxed,temporal reasoning,"According to the recent conversation, Charlotte's stress and anxiety were triggered by a stressful event at work, a bad performance review, increased work hours without official notice, a disagreement, and pressure from both work and personal life. She also experienced a stressful episode with a racing heart and difficulty breathing, and felt very nervous at a recent social gathering.",1,no,0.9338633329898585,503,70,,1,1,1,"Had a stressful event at work recently
+Has a therapist and has spoken briefly about stress and career concerns
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has been under a lot of pressure and stress in recent months
+Has been feeling a lot of pressure at work lately
+Experienced a stressful episode with a racing heart and difficulty breathing
+Still feels underlying stress despite a more relaxed period
+Is currently dealing with a disagreement that is adding stress
+Has been under stress since the bad performance review
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences more work stress
+Was feeling anxious at first
+Wants to find a way to manage stress better
+Attends therapy and uses it as a space to talk candidly about work stress
+Recently attended a social gathering and felt very nervous
+Has experienced a panic attack at work
+Work has been tough lately with increased hours without official notice, causing stress
+Feeling that something is taking a toll on them both physically and mentally
+Has been working through stress management techniques, but finds it a slow process
+Feels overwhelmed at times by pressure from work and personal life",,,0.5000419159769081,20,237
+p12,p12_conv_5:3,mem0_relaxed,conflict detection,unknown,0,yes,0.8195306249835994,492,3,,0,0,0,"Sleep has been inconsistent and is adding to stress
+Has a sleep disorder problem
+Has difficulty falling asleep on time daily
+Likes to sleep
+Started a new self-care routine recently
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Still feels underlying stress despite a more relaxed period
+Has been keeping up with therapy and finds it helpful
+Has been working through stress management techniques, but finds it a slow process
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has more time now to focus on things they always wanted to do
+Has been putting in extra hours and feels it is never enough
+Has difficulty focusing sometimes
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Has been working extended hours since last fall
+Workload has been increasing
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Spending more time on work
+Patience has not been a strength lately, but wants to try to improve it",,,0.5471730830031447,20,233
+p12,p12_conv_5:4,mem0_relaxed,abstention,unknown,2,yes,0.7729210840188898,481,3,,2,2,2,"Works in an office that is mostly full of women
+Has a lot going on at work
+Has been feeling a lot of pressure at work lately
+Wants a role aligned with their values and skills
+Has a therapist and has spoken briefly about stress and career concerns
+Wants a job with better work-life balance
+Wants to build the courage to talk to their boss if needed
+Plans to talk to someone at work about easing their workload
+Attends therapy and uses it as a space to talk candidly about work stress
+Worried about messing things up with their boss
+Jessica is moving away for a job
+Missed a family event because of work and is questioning whether the job is worth it
+Has experienced a panic attack at work
+Plans to have a talk with their boss
+Wants to avoid letting personal struggles affect their job too much
+Does not feel comfortable sharing personal matters with boss or coworkers
+Jessica has been a big help to the user
+Additional work is being assigned to the user
+Experiencing lingering tension from office issues
+Experiences more work stress",,,0.3537791249982547,20,219
+p12,p12_conv_5:5,mem0_relaxed,user modeling,"Charlotte has recently started a new self-care routine and is trying to focus more on self-care, though she finds it hard to find time. She has been working through stress management techniques (finding it a slow process), has tried meditation and breathing exercises (somewhat helpful but inconsistent), and wants to make these a routine rather than only using them when things get really bad. She also wants to create a small daily routine to help ground herself, and is attending therapy, which she finds helpful and uses as a space to talk candidly about work stress.",1,no,1.2285820420074742,565,112,,1,1,1,"Started a new self-care routine recently
+Trying to focus more on self-care but finds it hard to find time
+Has been keeping up with therapy and finds it helpful
+Has been working through stress management techniques, but finds it a slow process
+Has a therapist and has spoken briefly about stress and career concerns
+Plans to continue working through personal issues with therapy
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Constantly trying to juggle work, personal commitments, and self-care
+Wants to create a small daily routine to help ground themselves
+Attends therapy and uses it as a space to talk candidly about work stress
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Wants to find a way to manage stress better
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Wants to make it a routine instead of only turning to it when things get really bad
+Has been finding it hard to stay consistent due to work stress and events from last year
+Thinks talking about better moments in therapy could be helpful
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has been feeling a lot of pressure at work lately
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving",,,0.4266336659784429,20,300
+p12,p12_conv_6:1,mem0_relaxed,information extraction,unknown.,0,yes,0.5095723750127945,512,4,,0,0,0,"Recently attended a social gathering and felt very nervous
+Was feeling anxious at first
+Wants to find a way to manage stress better
+Has been working through stress management techniques, but finds it a slow process
+Has experienced a panic attack at work
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Attends therapy and uses it as a space to talk candidly about work stress
+Attended a casual meet-up that had many potential networking opportunities and felt high-stakes
+Had a panic attack at the office this week
+Experienced a stressful episode with a racing heart and difficulty breathing
+Has a therapist and has spoken briefly about stress and career concerns
+Worried about feeling even more isolated
+Had a stressful event at work recently
+Has been keeping up with therapy and finds it helpful
+Feels pressure and anxiety when feeling like others are watching and expecting them to fail
+Plans to continue working through personal issues with therapy
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+The user is dealing with an issue involving a friend
+Met some new people at a gathering
+Wants to avoid letting personal struggles affect their job too much",,,0.39864075000514276,20,248
+p12,p12_conv_6:2,mem0_relaxed,temporal reasoning,"The user felt very nervous at the social gathering and was anxious at first. Their anxiety can be triggered by small things, and they feel pressure and anxiety when they feel others are watching and expecting them to fail. The gathering was a casual meet-up with many potential networking opportunities, which felt high-stakes to them.",1,no,0.9537339159869589,500,65,,1,1,1,"Recently attended a social gathering and felt very nervous
+Was feeling anxious at first
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Feels pressure and anxiety when feeling like others are watching and expecting them to fail
+Attended a casual meet-up that had many potential networking opportunities and felt high-stakes
+Has experienced a panic attack at work
+Met some new people at a gathering
+Worried about feeling even more isolated
+Feels anxious whenever thinking about their career
+Experiences more work stress
+Missed the user's cousin's wedding, which added to their frustration
+Experienced a stressful episode with a racing heart and difficulty breathing
+Had a panic attack at the office this week
+Had a stressful event at work recently
+Experiencing comfort mixed with unresolved feelings from the past
+Worried about family
+Is scared of making a mistake again, now in any setting
+Keeps thinking about a time they were called out for mistakes, which shook their confidence
+The user is dealing with an issue involving a friend
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday",,,0.3308338329952676,20,235
+p12,p12_conv_6:3,mem0_relaxed,conflict detection,"Based on the available information, this cannot be definitively confirmed as true or false. The memories indicate the user ""recently attended a social gathering and felt very nervous"" and ""prefers engaging one-on-one, which helps a bit,"" but there is no clear statement that the user is unable to engage successfully with others in social settings.
+
+Answer: unknown",1,no,1.2203657909994945,497,72,,1,1,1,"Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Prefers engaging one-on-one, which helps a bit
+The user is dealing with an issue involving a friend
+Tends to isolate themselves when things are going on
+Doesn't like confronting people
+Describes self as not a very direct person
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+User's partner walked out on them and they feel sad
+Does not feel comfortable sharing personal matters with boss or coworkers
+Experienced negative feedback not so long ago
+Recently attended a social gathering and felt very nervous
+Has not yet discussed family issues with their therapist
+Has difficulty focusing sometimes
+Prefers honesty and is scared of saying the wrong thing, which has led to avoidance
+User's family was really disappointed in them
+Considering reaching out to others more
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Feels like losing touch with people who matter
+Worried about feeling even more isolated
+Usually tends to blame oneself, but has found that it is not right",,,0.6517582919914275,20,227
+p12,p12_conv_6:4,mem0_relaxed,abstention,Sam,0,no,0.45375575000070967,500,3,,0,0,0,"The user is dealing with an issue involving a friend
+Has a friend named Sam who is back in town and has been supportive
+Has a new friend who has been understanding
+Met a couple of interesting people and has a supportive friend
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Open to a supportive friendship and values feeling connected
+Jessica has been a big help to the user
+Talking to friends sometimes helps
+Considering leaning on Sam for support more
+Wants to find a way to communicate with a friend
+Enjoys revisiting old friendships as a nice distraction
+Alex reached out to the user last night
+User's partner walked out on them and they feel sad
+Finds it comforting to be reminded they are not alone when work feels isolating
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Prefers engaging one-on-one, which helps a bit
+Has been keeping up with therapy and finds it helpful
+Additional work is being assigned to the user
+Went on a New Year's trip and made a new friend
+Recently reconnected with a childhood friend who just moved to Chicago",,,0.45869158298592083,20,236
+p12,p12_conv_6:5,mem0_relaxed,user modeling,"The user has traditionally preferred one-on-one engagement, which they say ""helps a bit,"" but through the dialogue they are now considering reaching out to others more. Reconnecting with people reminded them of how much they've changed and how their priorities have shifted, especially with work. They remain open to a supportive friendship and value feeling connected, though they are worried about feeling even more isolated—suggesting a shift toward greater openness to social engagement alongside some lingering hesitation.",1,no,1.1497168749920093,523,95,,1,1,1,"Prefers engaging one-on-one, which helps a bit
+Considering reaching out to others more
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+The user is dealing with an issue involving a friend
+Experienced negative feedback not so long ago
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Thinks talking about better moments in therapy could be helpful
+Jessica has been a big help to the user
+Has been keeping up with therapy and finds it helpful
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Alex reached out to the user last night
+Has discussed regular video calls and visiting each other when possible
+Open to a supportive friendship and values feeling connected
+Is doubting whether they should have asked him more questions after he said he understood and respected their decision
+Enjoys moments when they really connect with a project at work
+Met a couple of interesting people and has a supportive friend
+Has a new friend who has been understanding
+User's partner walked out on them and they feel sad
+Worried about feeling even more isolated",,,0.4394506660173647,20,256
+p12,p12_conv_7:1,mem0_relaxed,information extraction,unknown.,0,yes,0.5016964160022326,495,4,,0,0,0,"Went on a New Year's trip and made a new friend
+Has a new friend who has been understanding
+Met some new people at a gathering
+Met a couple of interesting people and has a supportive friend
+Recently reconnected with a childhood friend who just moved to Chicago
+Has a friend named Sam who is back in town and has been supportive
+Wants to find a way to communicate with a friend
+Enjoys revisiting old friendships as a nice distraction
+Recently attended a social gathering and felt very nervous
+Attended a casual meet-up that had many potential networking opportunities and felt high-stakes
+The user is dealing with an issue involving a friend
+Open to a supportive friendship and values feeling connected
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Has known the cousin since they were kids
+Jessica is moving away for a job
+Alex reached out to the user last night
+Talking to friends sometimes helps
+Missed the user's cousin's wedding, which added to their frustration
+Jessica has been a big help to the user
+Has been keeping up with therapy and finds it helpful",,,0.3811868329939898,20,228
+p12,p12_conv_7:2,mem0_relaxed,temporal reasoning,"Since last fall, Charlotte has been working extended hours and has been under a lot of pressure and stress in recent months. She has been finding it hard to stay consistent due to work stress and events from last year, and feels like there is no end in sight, especially after everything that happened last month. She has also been under stress since a bad performance review, is dealing with a disagreement that is adding stress, and is experiencing lingering tension from office issues. Work has been tough lately with increased hours without official notice, causing stress, and she has been feeling a lot of pressure at work. She feels like everything has been piling up and is struggling to keep up with expectations, has a lot going on at work, and expects the next few weeks to be hard for everyone at the office. She feels judged more harshly because of past incidents, such as a project last year with errors, and feels overwhelmed and like things keep getting worse. Work has been a mess lately and relentless, and she experiences anxiety that can be triggered by small things, though sometimes feels things are improving. She also had a stressful event at work recently and plans to continue working through personal issues with therapy.",1,no,1.5163892920245416,505,240,,1,1,1,"Has been working extended hours since last fall
+Has been under a lot of pressure and stress in recent months
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feels like there is no end in sight, especially after everything that happened last month
+Has been under stress since the bad performance review
+Is currently dealing with a disagreement that is adding stress
+Experiencing lingering tension from office issues
+Has been having a tough few days
+Work has been tough lately with increased hours without official notice, causing stress
+Has been feeling a lot of pressure at work lately
+Feels like everything has been piling up and is struggling to keep up with expectations
+Has a lot going on at work
+Expects the next few weeks to be hard for everyone at the office
+Feels judged more harshly because of past incidents, such as a project last year with errors
+Feels overwhelmed and like things keep getting worse
+Work has been a mess lately and the user feels overwhelmed
+Plans to continue working through personal issues with therapy
+Work has been relentless
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Had a stressful event at work recently",,,0.3802532080153469,20,240
+p12,p12_conv_7:3,mem0_relaxed,conflict detection,unknown,0,yes,0.678993209003238,520,3,,0,0,0,"Worried about feeling even more isolated
+Finds it comforting to be reminded they are not alone when work feels isolating
+Has been keeping up with therapy and finds it helpful
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Feeling that something is taking a toll on them both physically and mentally
+Has not yet discussed family issues with their therapist
+Has been putting in extra hours and feels it is never enough
+Experiencing comfort mixed with unresolved feelings from the past
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has a therapist and has spoken briefly about stress and career concerns
+Still feels underlying stress despite a more relaxed period
+Has been having a tough few days
+Has been feeling a lot of pressure at work lately
+Has been finding it hard to stay consistent due to work stress and events from last year
+Often feels judged or like not doing enough
+Experiencing lingering tension from office issues
+Feeling down and questioning their abilities and contributions at work
+Worried that she will be too hurt
+Feels like there is no end in sight, especially after everything that happened last month",,,0.46274962500319816,20,258
+p12,p12_conv_7:4,mem0_relaxed,conflict detection,"unknown. The available memories indicate Charlotte has been dealing with ongoing workplace stress, therapy, and stress management efforts, but they do not state that she has completely resolved it.",1,no,1.7642930419824552,494,36,,1,1,1,"Has a therapist and has spoken briefly about stress and career concerns
+Has been working through stress management techniques, but finds it a slow process
+Experiencing lingering tension from office issues
+Has been feeling a lot of pressure at work lately
+Had a stressful event at work recently
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences more work stress
+Attends therapy and uses it as a space to talk candidly about work stress
+Still feels underlying stress despite a more relaxed period
+Has been under stress since the bad performance review
+Has experienced a panic attack at work
+Work has been tough lately with increased hours without official notice, causing stress
+Wants to find a way to manage stress better
+Is currently dealing with a disagreement that is adding stress
+Plans to continue working through personal issues with therapy
+Wants to avoid letting personal struggles affect their job too much
+Has been under a lot of pressure and stress in recent months
+Has been keeping up with therapy and finds it helpful
+Missed a family event because of work and is questioning whether the job is worth it
+Has a lot going on at work",,,0.32898829100304283,20,234
+p12,p12_conv_7:5,mem0_relaxed,abstention,unknown,2,yes,1.0255918329930864,542,1,,2,2,2,"Was the most drunk among the group during an incident where someone got hit in the face with a golf club and had to be taken to the ER
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Feels embarrassed about a recent office incident involving the doctor and two drunk office managers
+Showed up to work hungover on Friday with coworkers
+Had a stressful event at work recently
+Boss made comments and jokes about the hungover employees and now seems to view the user and coworkers differently
+Has experienced a panic attack at work
+Missed the user's cousin's wedding, which added to their frustration
+Missed a big family event this past weekend because of work
+Recently attended a social gathering and felt very nervous
+Met some new people at a gathering
+Attended a casual meet-up that had many potential networking opportunities and felt high-stakes
+Had a rough week at work
+Had a panic attack at the office this week
+Was called out by boss in front of everyone, which was humiliating
+Has a lot going on at work
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Worried that she will be too hurt
+Has been finding it hard to stay consistent due to work stress and events from last year",,,0.4690457920078188,20,278
+p12,p12_conv_7:6,mem0_relaxed,user modeling,"Charlotte appears to be opening up to new friendships—she has met new people at gatherings, made a new friend on a New Year's trip, and is considering reaching out to others more. She values feeling connected and is open to supportive friendships, though she also finds it hard sometimes to set boundaries and has experienced anxiety at social gatherings. Overall, her attitude is evolving toward greater openness and a desire for connection, while still navigating some nervousness and caution.",1,no,1.7284742500050925,530,93,,1,1,1,"Has a new friend who has been understanding
+Open to a supportive friendship and values feeling connected
+Met some new people at a gathering
+Enjoys revisiting old friendships as a nice distraction
+Met a couple of interesting people and has a supportive friend
+Went on a New Year's trip and made a new friend
+Recently reconnected with a childhood friend who just moved to Chicago
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Has been keeping up with therapy and finds it helpful
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Has a friend named Sam who is back in town and has been supportive
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Considering reaching out to others more
+Feels that starting over somewhere else is scary but necessary for their well-being
+The user is dealing with an issue involving a friend
+Is ready for something positive and uplifting
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Recently attended a social gathering and felt very nervous
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work",,,0.5172129579877947,20,265
+p12,p12_conv_8:1,mem0_relaxed,information extraction,unknown,0,yes,0.664822416001698,485,3,,0,0,0,"Has been in a relationship for 5 years
+User's partner walked out on them and they feel sad
+Has a friend named Sam who is back in town and has been supportive
+Has a new friend who has been understanding
+Has known the cousin since they were kids
+Jessica is moving away for a job
+Met a couple of interesting people and has a supportive friend
+The user is dealing with an issue involving a friend
+Has a therapist and has spoken briefly about stress and career concerns
+Jessica has been a big help to the user
+Recently reconnected with a childhood friend who just moved to Chicago
+Feels it is unacceptable that the partner did not give any reasons for his actions
+Has not yet discussed family issues with their therapist
+Enjoys revisiting old friendships as a nice distraction
+Worried that she will be too hurt
+Wants to find a way to communicate with a friend
+Went on a New Year's trip and made a new friend
+Alex reached out to the user last night
+Open to a supportive friendship and values feeling connected
+Had a breakup with boyfriend",,,0.45910254199407063,20,217
+p12,p12_conv_8:2,mem0_relaxed,temporal reasoning,"unknown. The provided memories mention Alex reaching out and various stressors, but they do not identify any significant recent event involving Alex that affected Charlotte's emotions.",1,no,0.7733306669979356,537,32,,1,1,1,"Alex reached out to the user last night
+Had a stressful event at work recently
+Has been under a lot of pressure and stress in recent months
+Has been having a tough few days
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has been feeling a lot of pressure at work lately
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Has been under stress since the bad performance review
+Jessica is moving away for a job
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Experienced a stressful episode with a racing heart and difficulty breathing
+Missed the user's cousin's wedding, which added to their frustration
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Is currently dealing with a disagreement that is adding stress
+Has a friend named Sam who is back in town and has been supportive
+Missed a family event because of work and is questioning whether the job is worth it
+Has experienced a panic attack at work
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feeling that something is taking a toll on them both physically and mentally",,,0.7447194579872303,20,274
+p12,p12_conv_8:3,mem0_relaxed,temporal reasoning,"Charlotte has said that attending therapy is helping her deal with stress and career issues—she uses it as a space to talk candidly about work stress, finds it helpful, and plans to continue working through personal issues in therapy. She has also been working through stress management techniques, though she finds it a slow process.",2,no,0.8480646249954589,518,65,,2,2,2,"Has a therapist and has spoken briefly about stress and career concerns
+Has been working through stress management techniques, but finds it a slow process
+Attends therapy and uses it as a space to talk candidly about work stress
+Wants to find a way to manage stress better
+Plans to continue working through personal issues with therapy
+Has been keeping up with therapy and finds it helpful
+Experiences more work stress
+Wants to avoid letting personal struggles affect their job too much
+Has been finding it hard to stay consistent due to work stress and events from last year
+Is currently dealing with a disagreement that is adding stress
+Has been feeling a lot of pressure at work lately
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Work has been tough lately with increased hours without official notice, causing stress
+Wants to find a way to relax more and maybe pick up a hobby
+Feels anxious whenever thinking about their career
+Had a stressful event at work recently
+Has been under stress since the bad performance review
+Has been under a lot of pressure and stress in recent months
+Thinks talking about better moments in therapy could be helpful
+Missed a family event because of work and is questioning whether the job is worth it",,,0.39681458298582584,20,254
+p12,p12_conv_8:4,mem0_relaxed,conflict detection,unknown,0,yes,0.4408759160141926,545,3,,0,0,0,"Had a breakup with boyfriend
+Alex reached out to the user last night
+Jessica is moving away for a job
+Worried that she will be too hurt
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has a therapist and has spoken briefly about stress and career concerns
+Has not yet discussed family issues with their therapist
+Has been in a relationship for 5 years
+Does not want to delve further into the situation
+Received an apology from someone for the way things ended, who said they wanted to offer some closure
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Is doubting whether they should have asked him more questions after he said he understood and respected their decision
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Plans to continue working through personal issues with therapy
+User's partner walked out on them and they feel sad
+Has a friend named Sam who is back in town and has been supportive
+Is moving on from a difficult situation, even though it is hard
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Told someone they are not sure if they can handle reopening old wounds
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work",,,0.3802762500126846,20,282
+p12,p12_conv_8:5,mem0_relaxed,abstention,unknown,2,yes,0.49198154199984856,538,1,,2,2,2,"Had a breakup with boyfriend
+Feels it is unacceptable that the partner did not give any reasons for his actions
+Alex reached out to the user last night
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+User's partner walked out on them and they feel sad
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+User's family was really disappointed in them
+Received an apology from someone for the way things ended, who said they wanted to offer some closure
+Jessica is moving away for a job
+Is doubting whether they should have asked him more questions after he said he understood and respected their decision
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Had another disagreement at work with a coworker
+Does not want to delve further into the situation
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Missed the user's cousin's wedding, which added to their frustration
+Has been in a relationship for 5 years
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has been under stress since the bad performance review
+The user is dealing with an issue involving a friend
+Is currently dealing with a disagreement that is adding stress",,,1.4231053750263527,20,274
+p12,p12_conv_8:6,mem0_relaxed,user modeling,"Charlotte has been working through stress management techniques, though she finds it a slow process. She has a therapist and uses therapy as a space to talk candidly about work stress and career concerns, and she finds it helpful. Recently she started a new self-care routine and has tried meditation and breathing exercises, which were somewhat helpful but she has not been consistent with them. She experiences anxiety that can be triggered by small things, though she sometimes feels things are improving, and she is trying to stay positive and focus on the great opportunity she has while feeling upset inside. She wants to avoid letting personal struggles affect her job too much, and plans to continue working through personal issues with therapy.",1,no,1.210749209014466,519,138,,1,1,1,"Has been working through stress management techniques, but finds it a slow process
+Wants to find a way to manage stress better
+Has a therapist and has spoken briefly about stress and career concerns
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been keeping up with therapy and finds it helpful
+Still feels underlying stress despite a more relaxed period
+Plans to continue working through personal issues with therapy
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been under a lot of pressure and stress in recent months
+Has been feeling a lot of pressure at work lately
+Experiences more work stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has been under stress since the bad performance review
+Is currently dealing with a disagreement that is adding stress
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Started a new self-care routine recently
+Had a stressful event at work recently
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Wants to avoid letting personal struggles affect their job too much
+Work has been tough lately with increased hours without official notice, causing stress",,,0.3430120419943705,20,256
+p12,p12_conv_9:1,mem0_relaxed,information extraction,Charlotte received recognition for a project and recognition from a higher department for her work on an interdepartmental project.,2,no,0.6962768329831306,498,24,,2,2,2,"Received recognition for a project
+Received recognition from a higher department for work on an interdepartmental project
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Has experienced a panic attack at work
+Was called out by boss in front of everyone, which was humiliating
+Has been feeling a lot of pressure at work lately
+Has a lot going on at work
+Works in an office that is mostly full of women
+Has been working for 10 years
+Missed a family event because of work and is questioning whether the job is worth it
+Had a stressful event at work recently
+Feeling down and questioning their abilities and contributions at work
+Wants a job with better work-life balance
+Felt unable to say no to the assignment, especially after everything that happened at work last year
+Jessica is moving away for a job
+Has a therapist and has spoken briefly about stress and career concerns
+Had a rough week at work
+Had another disagreement at work with a coworker
+Wants to allow themselves to enjoy good things, such as recognition, despite what has happened
+Enjoys moments when they really connect with a project at work",,,0.5173505829880014,20,238
+p12,p12_conv_9:2,mem0_relaxed,temporal reasoning,unknown,0,yes,0.518355000007432,503,3,,0,0,0,"Met some new people at a gathering
+Went on a New Year's trip and made a new friend
+Met a couple of interesting people and has a supportive friend
+Has a new friend who has been understanding
+Recently reconnected with a childhood friend who just moved to Chicago
+Attended a casual meet-up that had many potential networking opportunities and felt high-stakes
+Enjoys revisiting old friendships as a nice distraction
+Recently attended a social gathering and felt very nervous
+Has a friend named Sam who is back in town and has been supportive
+Open to a supportive friendship and values feeling connected
+Talking to friends sometimes helps
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Wants to find a way to communicate with a friend
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has known the cousin since they were kids
+The user is dealing with an issue involving a friend
+Jessica is moving away for a job
+Considering reaching out to others more
+Plans to start looking for something new to do in free time
+Missed the user's cousin's wedding, which added to their frustration",,,0.5302630000223871,20,238
+p12,p12_conv_9:3,mem0_relaxed,conflict detection,"No, Charlotte is not predominantly happy about her recognition at work. While she received recognition for a project and from a higher department for an interdepartmental project, she is trying to stay positive and focus on the great opportunity she has but feels upset inside. She has been feeling a lot of pressure at work, is feeling down and questioning her abilities and contributions, and has experienced a panic attack at work. She also missed a family event because of work and is questioning whether the job is worth it.",2,no,1.2333961249969434,535,102,,2,2,2,"Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Received recognition for a project
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Received recognition from a higher department for work on an interdepartmental project
+Has been feeling a lot of pressure at work lately
+Missed a family event because of work and is questioning whether the job is worth it
+Wants to allow themselves to enjoy good things, such as recognition, despite what has happened
+Feeling down and questioning their abilities and contributions at work
+Has a lot going on at work
+Wants a job with better work-life balance
+Has a therapist and has spoken briefly about stress and career concerns
+Has experienced a panic attack at work
+Enjoys moments when they really connect with a project at work
+Wants to avoid letting personal struggles affect their job too much
+Finds it comforting to be reminded they are not alone when work feels isolating
+Believes not everything has to revolve around job performance and that it's okay to just enjoy the moment
+Works in an office that is mostly full of women
+Has been under stress since the bad performance review
+Worried about showing up to work after getting super drunk in front of their boss at a staff appreciation event on Thursday
+Is ready for something positive and uplifting",,,0.43939495901577175,20,274
+p12,p12_conv_9:4,mem0_relaxed,abstention,unknown,2,yes,0.47992929100291803,488,3,,2,2,2,"Has a new friend who has been understanding
+Met some new people at a gathering
+Has a friend named Sam who is back in town and has been supportive
+Met a couple of interesting people and has a supportive friend
+Went on a New Year's trip and made a new friend
+Recently reconnected with a childhood friend who just moved to Chicago
+Enjoys revisiting old friendships as a nice distraction
+Jessica is moving away for a job
+Has known the cousin since they were kids
+Jessica has been a big help to the user
+The user is dealing with an issue involving a friend
+Wants to find a way to communicate with a friend
+Open to a supportive friendship and values feeling connected
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Worried that she will be too hurt
+Talking to friends sometimes helps
+Has not yet discussed family issues with their therapist
+Has been keeping up with therapy and finds it helpful
+Is ready for something positive and uplifting
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work",,,0.4621662499848753,20,225
+p12,p12_conv_9:5,mem0_relaxed,user modeling,"Charlotte has been working through stress management techniques, though she finds it a slow process. She attends therapy and uses it as a space to talk candidly about work stress and career concerns, and she finds therapy helpful. She has tried meditation and breathing exercises, which were somewhat helpful, but she has not been consistent with them. She wants to find a way to manage stress better and plans to continue working through personal issues in therapy, while worrying about maintaining long-term progress given past experiences with burnout.",1,no,1.4815286670054775,517,101,,1,1,1,"Has been working through stress management techniques, but finds it a slow process
+Wants to find a way to manage stress better
+Has a therapist and has spoken briefly about stress and career concerns
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiences more work stress
+Still feels underlying stress despite a more relaxed period
+Has been keeping up with therapy and finds it helpful
+Has been under stress since the bad performance review
+Plans to continue working through personal issues with therapy
+Has been under a lot of pressure and stress in recent months
+Has been finding it hard to stay consistent due to work stress and events from last year
+Is currently dealing with a disagreement that is adding stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Had a stressful event at work recently
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Has been feeling a lot of pressure at work lately
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Work has been tough lately with increased hours without official notice, causing stress
+Experienced a stressful episode with a racing heart and difficulty breathing
+Wants to avoid letting personal struggles affect their job too much",,,0.3774109999940265,20,257
+p12,p12_conv_10:1,mem0_relaxed,temporal reasoning,unknown.,0,yes,1.061694541014731,494,4,,0,0,0,"Received recognition for a project
+Received recognition from a higher department for work on an interdepartmental project
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Has been feeling a lot of pressure at work lately
+Has experienced a panic attack at work
+Has a lot going on at work
+Received an urgent work assignment at the last minute
+Had a stressful event at work recently
+Work has been tough lately with increased hours without official notice, causing stress
+Missed a family event because of work and is questioning whether the job is worth it
+Experienced a bad performance review a few months ago
+Has been under stress since the bad performance review
+Felt unable to say no to the assignment, especially after everything that happened at work last year
+Was called out by boss in front of everyone, which was humiliating
+Enjoys moments when they really connect with a project at work
+Has been working extended hours since last fall
+Has been working for 10 years
+Feels constantly behind due to extra work hours without notice
+Works in an office that is mostly full of women
+Had a rough week at work",,,0.525612875004299,20,232
+p12,p12_conv_10:2,mem0_relaxed,user modeling,"The memories indicate that Charlotte has been worried about family, missed a family event because of work, and feels like she is losing touch with people who matter. Her family was also really disappointed in her, and she worries about feeling even more isolated. She has not yet discussed these family issues with her therapist, though she is keeping up with therapy and finds it helpful. Overall, her sense of connection with her family appears to have weakened recently, partly due to work demands, and she feels a need to rebuild neglected parts of her personal life.",1,no,1.366144917003112,525,110,,1,1,1,"Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Worried about family
+Missed a family event because of work and is questioning whether the job is worth it
+Feels like losing touch with people who matter
+Has not yet discussed family issues with their therapist
+Recently reconnected with a childhood friend who just moved to Chicago
+Has known the cousin since they were kids
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has a new friend who has been understanding
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has been feeling a lot of pressure at work lately
+Has been under a lot of pressure and stress in recent months
+Open to a supportive friendship and values feeling connected
+Has a therapist and has spoken briefly about stress and career concerns
+Experiencing comfort mixed with unresolved feelings from the past
+User's family was really disappointed in them
+Worried about feeling even more isolated
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been keeping up with therapy and finds it helpful",,,0.4367007079999894,20,258
+p12,p12_conv_10:3,mem0_relaxed,information extraction,Charlotte missed her cousin's wedding due to work.,2,no,0.5193618329940364,487,12,,2,2,2,"Missed a big family event this past weekend because of work
+Missed a family event because of work and is questioning whether the job is worth it
+Missed the user's cousin's wedding, which added to their frustration
+Worried about family
+Had a stressful event at work recently
+Has been finding it hard to stay consistent due to work stress and events from last year
+Received an urgent work assignment at the last minute
+User's family was really disappointed in them
+Jessica is moving away for a job
+Work has been tough lately with increased hours without official notice, causing stress
+Has a lot going on at work
+Has not yet discussed family issues with their therapist
+Felt unable to say no to the assignment, especially after everything that happened at work last year
+Work has been relentless
+Has experienced a panic attack at work
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has been feeling a lot of pressure at work lately
+Spending more time on work
+Feels constantly behind due to extra work hours without notice
+Had a rough week at work",,,0.4413188330072444,20,225
+p12,p12_conv_10:4,mem0_relaxed,conflict detection,"Based on the available information, there is no mention of anyone named Charlotte. The memories refer to ""the user"" and ""Sarah,"" but not Charlotte. Therefore, this question cannot be answered.
+
+unknown",0,no,0.8345067499903962,511,40,,0,0,0,"Has a therapist and has spoken briefly about stress and career concerns
+Has not yet discussed family issues with their therapist
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has been keeping up with therapy and finds it helpful
+Thinks talking about better moments in therapy could be helpful
+Has been in a relationship for 5 years
+Talking to friends sometimes helps
+Worried that she will be too hurt
+Has been feeling a lot of pressure at work lately
+Does not feel comfortable sharing personal matters with boss or coworkers
+Attends therapy and uses it as a space to talk candidly about work stress
+Has a new friend who has been understanding
+Open to a supportive friendship and values feeling connected
+Plans to continue working through personal issues with therapy
+Is currently dealing with a disagreement that is adding stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+The user is dealing with an issue involving a friend
+Told someone they are not sure if they can handle reopening old wounds
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Met a couple of interesting people and has a supportive friend",,,0.4580680829822086,20,247
+p12,p12_conv_10:5,mem0_relaxed,abstention,unknown,2,yes,1.2548548750055488,493,3,,2,2,2,"Missed the user's cousin's wedding, which added to their frustration
+Has known the cousin since they were kids
+Missed a big family event this past weekend because of work
+Missed a family event because of work and is questioning whether the job is worth it
+Worried that she will be too hurt
+Has a friend named Sam who is back in town and has been supportive
+Jessica is moving away for a job
+Has a new friend who has been understanding
+Worried about family
+Recently reconnected with a childhood friend who just moved to Chicago
+Has not yet discussed family issues with their therapist
+Went on a New Year's trip and made a new friend
+Met some new people at a gathering
+Met a couple of interesting people and has a supportive friend
+User's family was really disappointed in them
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Recently attended a social gathering and felt very nervous
+Has a therapist and has spoken briefly about stress and career concerns
+The user is dealing with an issue involving a friend
+Is losing someone nearby, which adds to the weight",,,0.43650987499859184,20,229
+p12,p12_conv_11:1,mem0_relaxed,information extraction,unknown,0,yes,0.7807500420021825,527,1,,0,0,0,"Experienced a bad performance review a few months ago
+Has been under stress since the bad performance review
+Experienced negative feedback not so long ago
+Feeling down and questioning their abilities and contributions at work
+Often feels judged or like not doing enough
+Has been feeling a lot of pressure at work lately
+Received recognition from a higher department for work on an interdepartmental project
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Was called out by boss in front of everyone, which was humiliating
+Received recognition for a project
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Feels judged more harshly because of past incidents, such as a project last year with errors
+Has been putting in extra hours and feels it is never enough
+Had a conflict with someone because they felt the user wasn't contributing enough to the team
+Feels constantly behind due to extra work hours without notice
+Fears their boss will judge them or fire them
+Has a therapist and has spoken briefly about stress and career concerns
+Missed a family event because of work and is questioning whether the job is worth it
+Wants a job with better work-life balance
+Work has been tough lately with increased hours without official notice, causing stress",,,0.4999373330210801,20,260
+p12,p12_conv_11:2,mem0_relaxed,temporal reasoning,"Yes, Charlotte mentioned that she has been working through stress management techniques, though she finds it a slow process. She also attends therapy and uses it as a space to talk candidly about work stress, and she plans to continue working through personal issues with therapy.",1,no,1.335437625006307,510,54,,1,1,1,"Has a therapist and has spoken briefly about stress and career concerns
+Wants to find a way to manage stress better
+Has been working through stress management techniques, but finds it a slow process
+Attends therapy and uses it as a space to talk candidly about work stress
+Is currently dealing with a disagreement that is adding stress
+Still feels underlying stress despite a more relaxed period
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Plans to continue working through personal issues with therapy
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been under stress since the bad performance review
+Had a stressful event at work recently
+Experiences more work stress
+Has been feeling a lot of pressure at work lately
+Wants to avoid letting personal struggles affect their job too much
+Has been keeping up with therapy and finds it helpful
+Has been under a lot of pressure and stress in recent months
+Experienced a stressful episode with a racing heart and difficulty breathing
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has experienced a panic attack at work",,,0.6602215000020806,20,248
+p12,p12_conv_11:3,mem0_relaxed,conflict detection,"Yes, Charlotte has received recognition for her work in recent times — specifically, she received recognition for a project and recognition from a higher department for her work on an interdepartmental project.",1,no,0.6298245000070892,486,37,,1,1,1,"Received recognition for a project
+Received recognition from a higher department for work on an interdepartmental project
+Has been under a lot of pressure and stress in recent months
+Has been working for 10 years
+Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Work has been relentless
+Has been having a tough few days
+Has been under stress since the bad performance review
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been working extended hours since last fall
+Has a lot going on at work
+Has been in a relationship for 5 years
+Has experienced a panic attack at work
+Jessica has been a big help to the user
+Has been putting in extra hours and feels it is never enough
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Met a couple of interesting people and has a supportive friend
+Has not yet discussed family issues with their therapist",,,0.4519604170054663,20,225
+p12,p12_conv_11:4,mem0_relaxed,abstention,unknown,2,yes,0.7426012500072829,499,1,,2,2,2,"Has a therapist and has spoken briefly about stress and career concerns
+Has been keeping up with therapy and finds it helpful
+Has not yet discussed family issues with their therapist
+Attends therapy and uses it as a space to talk candidly about work stress
+Plans to continue working through personal issues with therapy
+Thinks talking about better moments in therapy could be helpful
+Jessica has been a big help to the user
+Has a new friend who has been understanding
+Has been working through stress management techniques, but finds it a slow process
+Worried that she will be too hurt
+Has a friend named Sam who is back in town and has been supportive
+Jessica is moving away for a job
+Wants to find a way to manage stress better
+Wants to avoid letting personal struggles affect their job too much
+Feeling that something is taking a toll on them both physically and mentally
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Talking to friends sometimes helps
+The user is dealing with an issue involving a friend
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Has been feeling a lot of pressure at work lately",,,0.34488616697490215,20,242
+p12,p12_conv_11:5,mem0_relaxed,user modeling,"According to the conversation, Charlotte's perspective on her job has shifted as she reflects on how much she and others have changed and how priorities have shifted, especially with work. She missed a family event because of work and is questioning whether the job is worth it, feeling pressure and doubting her abilities and contributions, while trying to stay positive about the ""great opportunity"" but feeling upset inside. She wants better work-life balance, plans to talk with her boss and someone at work about easing her workload, and is building the courage to speak up if needed.",1,no,1.8534037499921396,536,113,,1,1,1,"Has a therapist and has spoken briefly about stress and career concerns
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Missed a family event because of work and is questioning whether the job is worth it
+Attends therapy and uses it as a space to talk candidly about work stress
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has been feeling a lot of pressure at work lately
+Wants to avoid letting personal struggles affect their job too much
+Enjoys moments when they really connect with a project at work
+Has been keeping up with therapy and finds it helpful
+Has a lot going on at work
+Wants to build the courage to talk to their boss if needed
+Wants a job with better work-life balance
+Feeling down and questioning their abilities and contributions at work
+Plans to have a talk with their boss
+Jessica is moving away for a job
+Is doubting whether they should have asked him more questions after he said he understood and respected their decision
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Thinks talking about better moments in therapy could be helpful
+Plans to talk to someone at work about easing their workload
+Has a new friend who has been understanding",,,0.8273694580129813,20,268
+p12,p12_conv_12:1,mem0_relaxed,information extraction,The user's childhood friend recently moved to Chicago.,2,no,0.49070550000760704,490,12,,2,2,2,"Recently reconnected with a childhood friend who just moved to Chicago
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Jessica is moving away for a job
+Has a new friend who has been understanding
+Has a friend named Sam who is back in town and has been supportive
+The user is dealing with an issue involving a friend
+Went on a New Year's trip and made a new friend
+Wants to find a way to communicate with a friend
+Alex reached out to the user last night
+Has known the cousin since they were kids
+Met a couple of interesting people and has a supportive friend
+Missed the user's cousin's wedding, which added to their frustration
+Met some new people at a gathering
+Enjoys revisiting old friendships as a nice distraction
+User's partner walked out on them and they feel sad
+Feels that starting over somewhere else is scary but necessary for their well-being
+User's family was really disappointed in them
+Jessica has been a big help to the user
+Worried about family
+Is losing someone nearby, which adds to the weight",,,0.4361880000215024,20,226
+p12,p12_conv_12:2,mem0_relaxed,temporal reasoning,unknown.,0,yes,0.5517793330072891,519,4,,0,0,0,"Had a stressful event at work recently
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences more work stress
+Has been under stress since the bad performance review
+Still feels underlying stress despite a more relaxed period
+Work has been tough lately with increased hours without official notice, causing stress
+Has been under a lot of pressure and stress in recent months
+Feels judged more harshly because of past incidents, such as a project last year with errors
+Has been feeling a lot of pressure at work lately
+Wants to find a way to manage stress better
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Has a therapist and has spoken briefly about stress and career concerns
+Work has been a mess lately and the user feels overwhelmed
+Is currently dealing with a disagreement that is adding stress
+Has been working through stress management techniques, but finds it a slow process
+Received recognition for a project
+Experiencing lingering tension from office issues
+Keeps thinking about a time they were called out for mistakes, which shook their confidence
+Feels overwhelmed at times by pressure from work and personal life
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving",,,0.33286029199371114,20,250
+p12,p12_conv_12:3,mem0_relaxed,conflict detection,"True. The memories consistently indicate that the user's work situation is hectic and stressful—work has been ""a mess,"" ""relentless,"" with increasing workload, long hours, pressure, and even a panic attack at work.",0,no,1.610486374993343,480,48,,0,0,0,"Work has been a mess lately and the user feels overwhelmed
+Work has been tough lately with increased hours without official notice, causing stress
+Experiences more work stress
+Has been feeling a lot of pressure at work lately
+Had a stressful event at work recently
+Is currently dealing with a disagreement that is adding stress
+Has been under a lot of pressure and stress in recent months
+Has a lot going on at work
+Feels overwhelmed at times by pressure from work and personal life
+Has been under stress since the bad performance review
+Still feels underlying stress despite a more relaxed period
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feeling overwhelmed at work and having a hard time keeping up
+Missed a family event because of work and is questioning whether the job is worth it
+Workload has been increasing
+Expects the next few weeks to be hard for everyone at the office
+Has additional workload that feels like too much
+Work has been relentless
+Has experienced a panic attack at work
+Additional work is being assigned to the user",,,0.32136158397770487,20,215
+p12,p12_conv_12:4,mem0_relaxed,abstention,"Reconnecting with her childhood friend stirred up comfort mixed with unresolved feelings from the past, reminded her of how much they've changed and how their priorities have shifted (especially with work), and left her wondering whether she did anything wrong to cause things to end—a question that stays with her.",0,no,1.3087978750118054,533,60,,0,0,0,"Experiencing comfort mixed with unresolved feelings from the past
+Enjoys revisiting old friendships as a nice distraction
+Recently reconnected with a childhood friend who just moved to Chicago
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Open to a supportive friendship and values feeling connected
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Experiencing lingering tension from office issues
+Worried that she will be too hurt
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Feels that starting over somewhere else is scary but necessary for their well-being
+Has a new friend who has been understanding
+Has a friend named Sam who is back in town and has been supportive
+Plans to continue working through personal issues with therapy
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Worried that something might happen again
+Still feels underlying stress despite a more relaxed period
+The user is dealing with an issue involving a friend
+Feels like losing touch with people who matter
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Wants to find a way to communicate with a friend",,,0.4031116669939365,20,261
+p12,p12_conv_12:5,mem0_relaxed,user modeling,"unknown. The available memories describe Charlotte's ongoing work stress, therapy, and efforts to juggle work and personal life, but they do not provide enough information to trace how her approach to managing work-life balance has evolved over time.",0,no,0.8204283749801107,531,48,,0,0,0,"Wants a job with better work-life balance
+Has been working through stress management techniques, but finds it a slow process
+Spending more time on work
+Constantly trying to juggle work, personal commitments, and self-care
+Attends therapy and uses it as a space to talk candidly about work stress
+Has a therapist and has spoken briefly about stress and career concerns
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has been finding it hard to stay consistent due to work stress and events from last year
+Plans to talk to someone at work about easing their workload
+Feels overwhelmed at times by pressure from work and personal life
+Missed a family event because of work and is questioning whether the job is worth it
+Wants to avoid letting personal struggles affect their job too much
+Has been feeling a lot of pressure at work lately
+Wants to find a way to manage stress better
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Plans to continue working through personal issues with therapy
+Experiences more work stress
+Has been putting in extra hours and feels it is never enough
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has a lot going on at work",,,0.4686760419863276,20,264
+p12,p12_conv_13:1,mem0_relaxed,information extraction,Charlotte finds therapy helpful.,0,no,0.4813480000011623,538,7,,0,0,0,"Trying to focus more on self-care but finds it hard to find time
+Started a new self-care routine recently
+Has been keeping up with therapy and finds it helpful
+Wants to create a small daily routine to help ground themselves
+Has been working through stress management techniques, but finds it a slow process
+Attends therapy and uses it as a space to talk candidly about work stress
+Plans to continue working through personal issues with therapy
+Wants to find a way to manage stress better
+Finds it comforting to be reminded they are not alone when work feels isolating
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Thinks talking about better moments in therapy could be helpful
+Constantly trying to juggle work, personal commitments, and self-care
+Wants to find a way to relax more and maybe pick up a hobby
+Wants to make it a routine instead of only turning to it when things get really bad
+Wants to get back to practicing yoga
+Has a therapist and has spoken briefly about stress and career concerns
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Prefers engaging one-on-one, which helps a bit
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Considering going for a walk or doing something creative",,,0.4268342920113355,20,279
+p12,p12_conv_13:2,mem0_relaxed,conflict detection,"unknown. The memories indicate Charlotte started a new self-care routine and has been trying stress management techniques, but they note she has not been consistent with meditation/breathing exercises and finds it hard to stay consistent due to work stress—so there is no clear information that she finds the routine consistently beneficial.",1,no,0.9616840420057997,546,62,,1,1,1,"Started a new self-care routine recently
+Has been keeping up with therapy and finds it helpful
+Trying to focus more on self-care but finds it hard to find time
+Wants to create a small daily routine to help ground themselves
+Wants to make it a routine instead of only turning to it when things get really bad
+Has been working through stress management techniques, but finds it a slow process
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Plans to continue working through personal issues with therapy
+Constantly trying to juggle work, personal commitments, and self-care
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Wants to find a way to relax more and maybe pick up a hobby
+Wants to find a way to manage stress better
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Still feels underlying stress despite a more relaxed period
+Attends therapy and uses it as a space to talk candidly about work stress
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Thinks talking about better moments in therapy could be helpful
+Has a therapist and has spoken briefly about stress and career concerns
+Wants to get back to practicing yoga
+Has been finding it hard to stay consistent due to work stress and events from last year",,,0.4724800419935491,20,284
+p12,p12_conv_13:3,mem0_relaxed,abstention,"Charlotte wants to implement several changes in her life, including creating a small daily routine to help ground herself, switching to activities other than work, continuing therapy to work through personal issues, finding a job with better work-life balance, relaxing more and possibly picking up a hobby, managing stress better, getting back to practicing yoga as a routine, setting boundaries, starting a new self-care routine, looking for something new to do in her free time, and finding a role aligned with her values and skills. She also wants to rebuild parts of her personal life she has neglected due to work and feels that starting over somewhere else is scary but necessary for her well-being.",0,no,1.2960924170038197,537,133,,0,0,0,"Wants to create a small daily routine to help ground themselves
+Wants to switch to activities other than work
+Plans to continue working through personal issues with therapy
+Wants a fresh start this year
+Wants a job with better work-life balance
+Wants to find a way to relax more and maybe pick up a hobby
+Wants to find a way to manage stress better
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Wants to get back to practicing yoga
+Wants to make it a routine instead of only turning to it when things get really bad
+Wants to try setting some boundaries, though finds it hard to navigate sometimes
+Started a new self-care routine recently
+Plans to start looking for something new to do in free time
+Wants a role aligned with their values and skills
+Patience has not been a strength lately, but wants to try to improve it
+Feels that starting over somewhere else is scary but necessary for their well-being
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has a therapist and has spoken briefly about stress and career concerns
+Has been working through stress management techniques, but finds it a slow process",,,0.42995683298795484,20,271
+p12,p12_conv_13:4,mem0_relaxed,user modeling,"Charlotte has started a new self-care routine and is trying to focus more on self-care, though she finds it hard to find time. She wants to create a small daily routine to help ground herself and make it a consistent habit rather than only turning to it when things get really bad. She has been keeping up with therapy and finds it helpful, and has been working through stress management techniques, though she finds it a slow process. She has tried meditation and breathing exercises, which were somewhat helpful but not consistent. She feels a bit anxious but hopeful about a change that could help get her back on a healthy path, and is worried about maintaining long-term progress given past experiences with burnout. Overall, her attitude reflects a shift toward prioritizing consistent, proactive self-care while acknowledging the challenges of time, patience, and long-term sustainability.",2,no,1.5991492919856682,567,167,,2,2,2,"Started a new self-care routine recently
+Trying to focus more on self-care but finds it hard to find time
+Has been keeping up with therapy and finds it helpful
+Wants to create a small daily routine to help ground themselves
+Wants to make it a routine instead of only turning to it when things get really bad
+Has been working through stress management techniques, but finds it a slow process
+Constantly trying to juggle work, personal commitments, and self-care
+Plans to continue working through personal issues with therapy
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Feeling a bit anxious but hopeful about a change that could help get back on a healthy path
+Has tried meditation and breathing exercises, which were somewhat helpful, but has not been consistent with them
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Patience has not been a strength lately, but wants to try to improve it
+Has a therapist and has spoken briefly about stress and career concerns
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has been putting in extra hours and feels it is never enough
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has more time now to focus on things they always wanted to do
+Still feels underlying stress despite a more relaxed period
+Wants to find a way to relax more and maybe pick up a hobby",,,0.4552514999813866,20,301
+p12,p12_conv_14:1,mem0_relaxed,information extraction,"Charlotte has been feeling overwhelmed at work recently due to increased workload and pressure, including increased hours without official notice, a heavy additional workload, and stress following a bad performance review.",2,no,0.6220523749943823,495,37,,2,2,2,"Has been feeling a lot of pressure at work lately
+Feeling overwhelmed at work and having a hard time keeping up
+Work has been a mess lately and the user feels overwhelmed
+Feels overwhelmed at times by pressure from work and personal life
+Work has been tough lately with increased hours without official notice, causing stress
+Had a stressful event at work recently
+Has a lot going on at work
+Has been under a lot of pressure and stress in recent months
+Has experienced a panic attack at work
+Feels like everything has been piling up and is struggling to keep up with expectations
+Has additional workload that feels like too much
+Has been under stress since the bad performance review
+Missed a family event because of work and is questioning whether the job is worth it
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiences more work stress
+Feeling overwhelmed and finding even smaller tasks daunting right now
+Feels overwhelmed and like things keep getting worse
+Feels like they are being given more and more to handle
+Feels like they are managing too many things at once
+Had a panic attack at the office this week",,,0.38881204201607034,20,228
+p12,p12_conv_14:2,mem0_relaxed,temporal reasoning,"Charlotte considered finding a new job after missing a family event because of work and questioning whether the job was worth it, along with feeling pressure and stress at work—including increased hours without official notice, a bad performance review, and lingering office tension—and wanting better work-life balance.",1,no,0.7966694589995313,514,58,,1,1,2,"Decided it might be time to start looking for a new job
+Missed a family event because of work and is questioning whether the job is worth it
+Jessica is moving away for a job
+Wants a job with better work-life balance
+Plans to start looking for something new to do in free time
+Has been feeling a lot of pressure at work lately
+Wants to switch to activities other than work
+Had a stressful event at work recently
+Work has been tough lately with increased hours without official notice, causing stress
+Has been under stress since the bad performance review
+Felt unable to say no to the assignment, especially after everything that happened at work last year
+Has a lot going on at work
+Plans to talk to someone at work about easing their workload
+Has a therapist and has spoken briefly about stress and career concerns
+Feeling down and questioning their abilities and contributions at work
+Has been finding it hard to stay consistent due to work stress and events from last year
+Experiencing lingering tension from office issues
+Experienced a bad performance review a few months ago
+Work has been a mess lately and the user feels overwhelmed
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work",,,0.41183045899379067,20,249
+p12,p12_conv_14:3,mem0_relaxed,conflict detection,"No. The memories indicate Charlotte is dissatisfied with her current job—she has been feeling pressure and stress at work, missed a family event because of work, is questioning whether the job is worth it, and has decided it might be time to start looking for a new job. She wants better work-life balance and feels upset inside despite trying to stay positive.",2,no,0.9490362909855321,520,73,,1,2,2,"Missed a family event because of work and is questioning whether the job is worth it
+Has been feeling a lot of pressure at work lately
+Wants a job with better work-life balance
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Feels that people around them are achieving great things and getting promoted while they remain at their current position
+Has a therapist and has spoken briefly about stress and career concerns
+Jessica is moving away for a job
+Has been under stress since the bad performance review
+Feeling down and questioning their abilities and contributions at work
+Has been putting in extra hours and feels it is never enough
+Has a lot going on at work
+Experiencing lingering tension from office issues
+Decided it might be time to start looking for a new job
+Enjoys moments when they really connect with a project at work
+Experienced a bad performance review a few months ago
+Believes not everything has to revolve around job performance and that it's okay to just enjoy the moment
+Wants to avoid letting personal struggles affect their job too much
+Feels anxious whenever thinking about their career
+Felt unable to say no to the assignment, especially after everything that happened at work last year
+Plans to have a talk with their boss",,,0.4062395000073593,20,256
+p12,p12_conv_14:4,mem0_relaxed,abstention,"unknown. The memories indicate Charlotte plans to talk with her boss and wants to build the courage to do so, but there is no information confirming she has actually discussed her work stress with her boss.",2,no,0.9158021250041202,492,41,,2,2,2,"Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Considering talking to their boss about cutting back their work hours
+Work has been tough lately with increased hours without official notice, causing stress
+Plans to have a talk with their boss
+Plans to talk to someone at work about easing their workload
+Attends therapy and uses it as a space to talk candidly about work stress
+Worried about messing things up with their boss
+Had a stressful event at work recently
+Experiences more work stress
+Has experienced a panic attack at work
+Has been under stress since the bad performance review
+Does not feel comfortable sharing personal matters with boss or coworkers
+Missed a family event because of work and is questioning whether the job is worth it
+Experiencing lingering tension from office issues
+Wants to avoid letting personal struggles affect their job too much
+Wants to build the courage to talk to their boss if needed
+Has been working through stress management techniques, but finds it a slow process
+Has a lot going on at work
+Is currently dealing with a disagreement that is adding stress",,,0.46345437498530373,20,231
+p12,p12_conv_14:5,mem0_relaxed,user modeling,"Charlotte has been dealing with significant work stress and pressure, including a bad performance review, and has questioned whether her job is worth it after missing a family event. She attends therapy and finds it helpful for talking candidly about work stress, though she finds stress management a slow process and worries about long-term progress given past burnout. Over the conversation, she has been trying to stay positive about her ""great opportunity"" while feeling upset inside, and she's come to recognize that her priorities have shifted and that she may need to rebuild neglected parts of her personal life. She also believes not everything has to revolve around job performance and that it's okay to just enjoy the moment—and she felt more relaxed by the end of the night after talking and laughing, a nice distraction from work issues. She plans to talk to someone at work about easing her workload and wants a job with better work-life balance.",1,no,1.2477656670089345,566,181,,2,1,1,"Has a therapist and has spoken briefly about stress and career concerns
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been keeping up with therapy and finds it helpful
+Wants to avoid letting personal struggles affect their job too much
+Plans to continue working through personal issues with therapy
+Missed a family event because of work and is questioning whether the job is worth it
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Has been feeling a lot of pressure at work lately
+Wants a job with better work-life balance
+Feeling down and questioning their abilities and contributions at work
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Has been working through stress management techniques, but finds it a slow process
+Worried about maintaining long-term progress, especially given past experiences with burnout
+Thinks talking about better moments in therapy could be helpful
+Experiencing lingering tension from office issues
+Believes not everything has to revolve around job performance and that it's okay to just enjoy the moment
+Has been under stress since the bad performance review
+Felt more relaxed by the end of the night after talking and laughing about random things, which was a nice distraction from work issues
+Plans to talk to someone at work about easing their workload",,,0.3768538750009611,20,293
+p12,p12_conv_15:1,mem0_relaxed,information extraction,unknown,0,yes,0.4085624160070438,505,1,,0,0,0,"Jessica is moving away for a job
+Has a friend named Sam who is back in town and has been supportive
+Has a new friend who has been understanding
+Recently reconnected with a childhood friend who just moved to Chicago
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Missed a family event because of work and is questioning whether the job is worth it
+Feels that starting over somewhere else is scary but necessary for their well-being
+The user is dealing with an issue involving a friend
+Is losing someone nearby, which adds to the weight
+Worried that she will be too hurt
+Wants to find a way to communicate with a friend
+Has a therapist and has spoken briefly about stress and career concerns
+Feels anxious whenever thinking about their career
+Went on a New Year's trip and made a new friend
+Worried about family
+Met a couple of interesting people and has a supportive friend
+Wants a job with better work-life balance
+Enjoys revisiting old friendships as a nice distraction
+Has a lot going on at work
+Missed the user's cousin's wedding, which added to their frustration",,,0.4010042499867268,20,236
+p12,p12_conv_15:2,mem0_relaxed,temporal reasoning,unknown,0,yes,0.5869010000023991,543,3,,0,0,0,"Worried about feeling even more isolated
+Tends to isolate themselves when things are going on
+Feels like losing touch with people who matter
+Recently had a falling out with one of their closest friends, who said the user has been distant lately
+Experiences anxiety that can be triggered by small things, though sometimes feels things are improving
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Wonders whether they did anything wrong to cause things to end, and this question stays with them
+Feels like there is no end in sight, especially after everything that happened last month
+Finds it comforting to be reminded they are not alone when work feels isolating
+Experiencing comfort mixed with unresolved feelings from the past
+Reconnecting reminded them of how much they've changed and how their priorities have shifted, especially with work
+Has been under a lot of pressure and stress in recent months
+Experiencing lingering tension from office issues
+Feels overwhelmed and like things keep getting worse
+Recently attended a social gathering and felt very nervous
+Has been having a tough few days
+Has been finding it hard to stay consistent due to work stress and events from last year
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Still feels underlying stress despite a more relaxed period
+Is currently dealing with a disagreement that is adding stress",,,0.3412895840010606,20,280
+p12,p12_conv_15:3,mem0_relaxed,user modeling,"unknown. The provided memories mention worries about isolation, therapy, and supportive friends, but they do not identify Charlotte or describe how she plans to cope with a friend's move.",0,no,0.7373153329826891,506,37,,0,0,0,"Worried about feeling even more isolated
+Jessica is moving away for a job
+Worried that she will be too hurt
+Has a new friend who has been understanding
+Wants to find a way to communicate with a friend
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Finds it comforting to be reminded they are not alone when work feels isolating
+Plans to continue working through personal issues with therapy
+The user is dealing with an issue involving a friend
+Has a friend named Sam who is back in town and has been supportive
+Open to a supportive friendship and values feeling connected
+Enjoys revisiting old friendships as a nice distraction
+Recently reconnected with a childhood friend who just moved to Chicago
+Feels that starting over somewhere else is scary but necessary for their well-being
+Feels they may need to focus on rebuilding parts of their personal life that they've neglected due to work
+Worried about family
+Met a couple of interesting people and has a supportive friend
+Talking to friends sometimes helps
+Has been keeping up with therapy and finds it helpful
+Is moving on from a difficult situation, even though it is hard",,,0.562359417002881,20,237
+p12,p12_conv_15:4,mem0_relaxed,abstention,unknown,2,yes,0.6481181250128429,466,3,,2,2,2,"Works in an office that is mostly full of women
+Has a lot going on at work
+Jessica is moving away for a job
+Attends therapy and uses it as a space to talk candidly about work stress
+Has been feeling a lot of pressure at work lately
+Has experienced a panic attack at work
+Missed a family event because of work and is questioning whether the job is worth it
+Experiencing lingering tension from office issues
+Wants a job with better work-life balance
+Had a stressful event at work recently
+Has been working for 10 years
+Had a panic attack at the office this week
+Has a therapist and has spoken briefly about stress and career concerns
+Expects the next few weeks to be hard for everyone at the office
+Worried about messing things up with their boss
+Plans to have a talk with their boss
+Has been working extended hours since last fall
+Had a rough week at work
+Plans to talk to someone at work about easing their workload
+Work has been relentless",,,0.5371497920132242,20,206
+p12,p12_conv_15:5,mem0_relaxed,conflict detection,"False. The memories indicate Charlotte experiences more work stress, has been under a lot of pressure and stress in recent months, feels overwhelmed at times, and finds stress management a slow process—so she is not currently managing her work stress successfully.",2,no,0.8741037920117378,508,50,,2,2,2,"Has been working through stress management techniques, but finds it a slow process
+Experiences more work stress
+Has a therapist and has spoken briefly about stress and career concerns
+Has been feeling a lot of pressure at work lately
+Still feels underlying stress despite a more relaxed period
+Work has been tough lately with increased hours without official notice, causing stress
+Wants to find a way to manage stress better
+Attends therapy and uses it as a space to talk candidly about work stress
+Is currently dealing with a disagreement that is adding stress
+Had a stressful event at work recently
+Has been finding it hard to stay consistent due to work stress and events from last year
+Has been under a lot of pressure and stress in recent months
+Has been under stress since the bad performance review
+Has experienced a panic attack at work
+Feels like they are managing too many things at once
+Is trying to stay positive and focus on the great opportunity she has, but feels upset inside
+Feels overwhelmed at times by pressure from work and personal life
+Constantly trying to juggle work, personal commitments, and self-care
+Has been keeping up with therapy and finds it helpful
+Work has been a mess lately and the user feels overwhelmed",,,0.33374612499028444,20,245

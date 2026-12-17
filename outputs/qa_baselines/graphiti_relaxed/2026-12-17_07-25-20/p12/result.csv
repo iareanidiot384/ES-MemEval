@@ -1,0 +1,509 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency,recalled_item_count,memory_text_tokens
+p12,timeline:1,graphiti_relaxed,information extraction,unknown,0,yes,0.8974785830068868,327,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.6197426249855198,5,66
+p12,timeline:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.6634584160055965,353,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.5567907910153735,5,91
+p12,timeline:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5060414580220822,343,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.33818762499140576,5,84
+p12,timeline:4,graphiti_relaxed,abstention,unknown,2,yes,0.3107060000183992,303,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.34806645798380487,4,45
+p12,timeline:5,graphiti_relaxed,user modeling,unknown,0,yes,0.673648833995685,334,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.37572412501322106,5,73
+p12,esc894:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5155811669828836,343,1,,0,0,0,"Alex reached out to the user last night, on the night of January 11, 2025.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.4710856660094578,5,85
+p12,esc894:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.8079316249932162,332,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.29894045798573643,5,72
+p12,esc894:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.7763037499971688,357,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Sam is the user's friend and has returned to town.",,,0.4233060830156319,5,91
+p12,esc894:4,graphiti_relaxed,user modeling,"I don't have enough information to answer that question. The memory fragments mention a camera that could be used to pursue an interest in photography, but they don't describe how the user approaches their interests and hobbies in general.
+
+Answer: unknown",1,no,0.7354878330079373,319,47,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.",,,0.8366622079920489,3,59
+p12,esc1212:1,graphiti_relaxed,information extraction,"Based on the available information, the user's current emotional struggle appears to be related to stress and career concerns, which they briefly discussed with their therapist. Contributing factors may include a humiliating incident at work (being called out by their boss after finding errors in a project report) and missing their cousin's wedding due to work obligations. However, the memories do not explicitly state a single definitive reason for the user's emotional struggle, so the precise cause is **unknown**.",0,no,0.6960679999901913,354,95,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3295314589922782,5,92
+p12,esc1212:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.501536916999612,344,3,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.",,,0.4810021670127753,5,80
+p12,esc1212:3,graphiti_relaxed,user modeling,unknown.,0,yes,0.4920806660084054,343,4,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.",,,0.553431707987329,5,81
+p12,esc1212:4,graphiti_relaxed,abstention,unknown,2,yes,0.4741492500179447,336,1,,2,2,2,"Alex reached out to the user last night, on the night of January 11, 2025.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.",,,0.31674662500154227,5,77
+p12,esc989:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5925631670106668,324,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.6904299999878276,3,60
+p12,esc989:2,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention stress and career concerns, a childhood friend moving to Chicago, and Jessica moving away for a job, but none of these are attributed to Charlotte, so they cannot be used to answer what recent changes in Charlotte’s life might be contributing to her sleep problems.",0,no,0.6022887909784913,320,60,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.4085836249869317,4,56
+p12,esc989:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.7052908750192728,347,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.37858350001624785,5,85
+p12,esc989:4,graphiti_relaxed,information extraction,unknown,0,yes,1.038041833002353,293,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.",,,0.5369859579950571,2,34
+p12,esc989:5,graphiti_relaxed,user modeling,unknown,0,yes,0.3154543749988079,361,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.6190387919778004,5,92
+p12,esc989:6,graphiti_relaxed,abstention,unknown,2,yes,0.3588162499945611,351,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.3170288330002222,5,91
+p12,esc559:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3132601660036016,333,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3584607089869678,5,73
+p12,esc559:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.273567374999402,336,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.30963808301021345,5,72
+p12,esc559:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4613108750199899,358,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4352149170008488,5,95
+p12,esc559:4,graphiti_relaxed,abstention,unknown,2,yes,0.36907662500743754,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3350010839931201,5,84
+p12,esc559:5,graphiti_relaxed,user modeling,unknown,0,yes,0.7256550830206834,358,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3213084579911083,5,92
+p12,esc1149:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4126920420094393,364,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.64668629100197,5,91
+p12,esc1149:2,graphiti_relaxed,information extraction,unknown,0,yes,0.7637621249887161,356,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.363626459002262,5,91
+p12,esc1149:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4924413340049796,321,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.",,,0.46677466700202785,5,62
+p12,esc1149:4,graphiti_relaxed,user modeling,unknown,0,yes,1.0549160829978064,358,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.32120683300308883,5,92
+p12,esc1149:5,graphiti_relaxed,abstention,unknown,2,yes,0.37092354099149816,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.",,,0.3086754579853732,5,73
+p12,p12_conv_1:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6929007090220693,342,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.",,,0.4213602080126293,5,86
+p12,p12_conv_1:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5269528329954483,347,3,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.",,,0.3970383749983739,5,84
+p12,p12_conv_1:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.40293408298748545,322,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.40465620800387114,4,67
+p12,p12_conv_1:4,graphiti_relaxed,abstention,unknown,2,yes,0.5655562079919036,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.",,,0.5303992079861928,5,73
+p12,p12_conv_1:5,graphiti_relaxed,user modeling,unknown,0,yes,1.3002089170040563,331,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.43433545899461024,5,73
+p12,p12_conv_2:1,graphiti_relaxed,information extraction,"Charlotte recently found it stressful when her boss called her out in front of everyone after she found errors in the project report she submitted, which was humiliating.",2,no,0.8142240419983864,351,34,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.4172548330097925,5,91
+p12,p12_conv_2:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.44783900000038557,361,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4707667920156382,5,91
+p12,p12_conv_2:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.022893249988556,329,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.",,,0.3174447499914095,4,67
+p12,p12_conv_2:4,graphiti_relaxed,abstention,unknown,2,yes,0.7359878330025822,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.4282032079936471,5,78
+p12,p12_conv_2:5,graphiti_relaxed,user modeling,unknown,0,yes,0.46182508300989866,358,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.36608499998692423,5,92
+p12,p12_conv_3:1,graphiti_relaxed,information extraction,"unknown. The available memories mention workplace stress, a humiliating incident with the boss over errors in a project report, and missing a cousin's wedding due to work, but they do not identify the person as Charlotte or clearly establish her main workplace stressors.",1,no,0.857990874996176,351,53,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3859394579776563,5,91
+p12,p12_conv_3:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7219226250017527,344,3,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.8423767909989692,5,84
+p12,p12_conv_3:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5159036660043057,356,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.43729325002641417,5,95
+p12,p12_conv_3:4,graphiti_relaxed,abstention,unknown,2,yes,0.40097666598740034,312,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3356697089911904,4,56
+p12,p12_conv_3:5,graphiti_relaxed,user modeling,unknown,0,yes,1.7395887919992674,356,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.2947092080139555,5,92
+p12,p12_conv_3:6,graphiti_relaxed,user modeling,unknown,0,yes,0.4217921249801293,322,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.41418429199256934,4,64
+p12,p12_conv_4:1,graphiti_relaxed,information extraction,unknown.,0,yes,0.3938511250016745,353,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3316683339944575,5,91
+p12,p12_conv_4:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4736142909969203,377,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.
+Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.3433537920063827,5,108
+p12,p12_conv_4:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5493442909792066,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.31610033300239593,5,75
+p12,p12_conv_4:4,graphiti_relaxed,abstention,unknown,2,yes,0.9090572090062778,341,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.",,,0.36716558298212476,5,78
+p12,p12_conv_4:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.545388250000542,334,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.5328852499951608,5,73
+p12,p12_conv_5:1,graphiti_relaxed,information extraction,"The user is feeling overwhelmed by stress and career concerns, particularly after their boss publicly called them out for errors in a project report, which was humiliating.",1,no,0.5873033750103787,363,34,,1,1,1,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.33384729200042784,5,105
+p12,p12_conv_5:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.4363481670152396,335,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.",,,0.41595987501204945,5,72
+p12,p12_conv_5:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.47337745799450204,324,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.5956255409982987,4,67
+p12,p12_conv_5:4,graphiti_relaxed,abstention,unknown,2,yes,1.0472552500141319,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.",,,0.33171595897874795,5,84
+p12,p12_conv_5:5,graphiti_relaxed,user modeling,"unknown. The available memories discuss the user's therapy, work stress, and support from Jessica and Sam, but contain no information about Charlotte or her self-care.",0,no,0.6696784579835366,332,34,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.",,,0.3807928749884013,5,73
+p12,p12_conv_6:1,graphiti_relaxed,information extraction,unknown,0,yes,0.4152071670105215,362,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica's presence has been a big help while things have been going on at work.",,,0.34801179097848944,5,100
+p12,p12_conv_6:2,graphiti_relaxed,temporal reasoning,"The available memories do not describe a social gathering or identify what contributed to the user's anxiety there. They mention stress and career concerns discussed with a therapist, missing a cousin's wedding due to work, being publicly called out by a boss over errors in a project report, a childhood friend moving to Chicago, and Sam being supportive—but none of these are tied to anxiety at a social gathering. Therefore, the answer is unknown.",1,no,1.0464153340144549,355,88,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.36314783300622366,5,92
+p12,p12_conv_6:3,graphiti_relaxed,conflict detection,"Based on the available information, this cannot be determined. The memories mention stress, career concerns, a humiliating incident with the boss, missing a cousin's wedding, a camera for photography, and a friend moving to Chicago—but none of these directly address the user's ability to engage successfully with others in social settings.
+
+Answer: unknown",0,no,1.1014549999963492,363,68,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.
+The user's childhood friend recently moved to Chicago.",,,0.384300958015956,5,95
+p12,p12_conv_6:4,graphiti_relaxed,abstention,Sam,0,no,0.5838950000179466,336,3,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.48531845898833126,5,75
+p12,p12_conv_6:5,graphiti_relaxed,user modeling,unknown,0,yes,0.5583253750228323,348,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.",,,0.4023907500086352,5,86
+p12,p12_conv_7:1,graphiti_relaxed,information extraction,unknown,0,yes,0.636417125002481,329,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.3135400830069557,5,66
+p12,p12_conv_7:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.37854070801404305,297,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.41494545797468163,2,39
+p12,p12_conv_7:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.35510379102197476,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.",,,0.3529072079982143,5,75
+p12,p12_conv_7:4,graphiti_relaxed,conflict detection,"unknown. The available memories mention workplace stress and career concerns discussed briefly with a therapist, but they do not mention Charlotte or indicate whether her workplace stress has been completely resolved.",0,no,0.605322540999623,334,36,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.36159800001769327,5,75
+p12,p12_conv_7:5,graphiti_relaxed,abstention,unknown,2,yes,0.5660117079969496,322,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4505147500021849,3,61
+p12,p12_conv_7:6,graphiti_relaxed,user modeling,unknown.,0,yes,0.434205916011706,321,4,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.318564957997296,5,62
+p12,p12_conv_8:1,graphiti_relaxed,information extraction,unknown,0,yes,0.42854579200502485,332,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.36522904099547304,5,67
+p12,p12_conv_8:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.5468036670063157,336,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.324443749996135,5,77
+p12,p12_conv_8:3,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention that the user spoke briefly to their therapist about stress and career concerns, but they do not identify Charlotte or state what she has said is helping her deal with stress and career issues.",0,no,0.8234772919968236,335,44,,0,1,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.8181939580244943,5,73
+p12,p12_conv_8:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.5147165840025991,336,1,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.",,,0.38908641700982116,5,77
+p12,p12_conv_8:5,graphiti_relaxed,abstention,unknown,2,yes,0.5715519590012264,354,1,,2,2,2,"Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.36236279201693833,5,95
+p12,p12_conv_8:6,graphiti_relaxed,user modeling,unknown.,0,yes,0.5250503749994095,335,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.3930869580071885,5,73
+p12,p12_conv_9:1,graphiti_relaxed,information extraction,unknown,0,yes,0.47062062498298474,336,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.342626666999422,5,78
+p12,p12_conv_9:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4653976660047192,325,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.5823277909948956,5,66
+p12,p12_conv_9:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.3991985409811605,333,3,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.35685450001619756,5,75
+p12,p12_conv_9:4,graphiti_relaxed,abstention,unknown,2,yes,0.46204333400237374,304,1,,2,2,2,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.436377290985547,4,45
+p12,p12_conv_9:5,graphiti_relaxed,user modeling,unknown,0,yes,0.45334350000484847,321,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.6149609169806354,4,64
+p12,p12_conv_10:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.41600337499403395,342,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.37991004198556766,5,83
+p12,p12_conv_10:2,graphiti_relaxed,user modeling,unknown.,0,yes,0.3790198340138886,335,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.5894832079939079,5,72
+p12,p12_conv_10:3,graphiti_relaxed,information extraction,unknown.,0,yes,0.5425868339953013,330,4,,0,0,0,"The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.",,,0.32531395900878124,5,72
+p12,p12_conv_10:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.3718790000129957,337,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.3012472499976866,5,75
+p12,p12_conv_10:5,graphiti_relaxed,abstention,unknown,2,yes,0.4430703340040054,323,3,,2,2,2,"The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.306643666990567,5,61
+p12,p12_conv_11:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6924740409885999,352,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3348254589946009,5,92
+p12,p12_conv_11:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4238555409829132,333,3,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.3417319580039475,5,73
+p12,p12_conv_11:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5184670410235412,327,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.30414833399117924,4,67
+p12,p12_conv_11:4,graphiti_relaxed,abstention,unknown,2,yes,0.4125408330000937,322,1,,2,2,2,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.31133133301045746,5,67
+p12,p12_conv_11:5,graphiti_relaxed,user modeling,unknown,0,yes,0.6576988339948002,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.340911250008503,5,73
+p12,p12_conv_12:1,graphiti_relaxed,information extraction,The user's childhood friend recently moved to Chicago.,2,no,0.49122537500807084,325,10,,2,2,2,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user missed their cousin's wedding, a family event, because of work.",,,0.32624445800320245,5,65
+p12,p12_conv_12:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5505594580026809,372,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user missed their cousin's wedding, a family event, because of work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.4293680840055458,5,104
+p12,p12_conv_12:3,graphiti_relaxed,conflict detection,"Based on the available information, this is **true**. The memories indicate the user has stress and career concerns (discussed with their therapist), missed a cousin's wedding because of work, and was humiliated when their boss called them out in front of everyone after they found errors in a project report they submitted. These details support the conclusion that the user's work situation is hectic and stressful.",0,no,0.7743559170048684,359,78,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+The user missed their cousin's wedding, a family event, because of work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.538943499996094,5,94
+p12,p12_conv_12:4,graphiti_relaxed,abstention,"unknown. The available memories mention that the user's childhood friend recently moved to Chicago, but they do not describe any unresolved feelings stirred up for Charlotte after reconnecting with that friend.",2,no,0.9263769169920124,333,38,,2,2,2,"The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.5259362499928102,5,67
+p12,p12_conv_12:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.6786595419980586,334,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.39135304201045074,5,73
+p12,p12_conv_13:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5156835830130149,312,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.35926366699277423,3,56
+p12,p12_conv_13:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.6864346660149749,322,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.3640417919959873,4,64
+p12,p12_conv_13:3,graphiti_relaxed,abstention,unknown,2,yes,0.40229195801657625,333,1,,2,2,2,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3254943329957314,5,73
+p12,p12_conv_13:4,graphiti_relaxed,user modeling,unknown,0,yes,0.37888200001907535,323,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.32631120798760094,4,64
+p12,p12_conv_14:1,graphiti_relaxed,information extraction,unknown.,0,yes,0.4859488749934826,351,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3199086250097025,5,91
+p12,p12_conv_14:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.3731458330003079,331,4,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.41123720901669003,5,72
+p12,p12_conv_14:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.48604970797896385,343,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.36891825002385303,5,84
+p12,p12_conv_14:4,graphiti_relaxed,abstention,unknown,2,yes,0.7929057499859482,355,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.3362750420055818,5,95
+p12,p12_conv_14:5,graphiti_relaxed,user modeling,"unknown. The available memories mention the user's stress and career concerns, Jessica moving away for a job, and Sam's support, but they contain no information about Charlotte or her outlook on her job and personal well-being.",0,no,0.5897938749985769,339,46,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.32553812497644685,5,73
+p12,p12_conv_15:1,graphiti_relaxed,information extraction,"unknown. The provided memories mention Jessica moving away for a job, but they do not identify Charlotte or state that Jessica is Charlotte's close friend.",1,no,0.488208750000922,325,31,,1,1,1,"Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user missed their cousin's wedding, a family event, because of work.",,,0.5263894590025302,5,61
+p12,p12_conv_15:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.41048599997884594,330,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3193488340184558,5,72
+p12,p12_conv_15:3,graphiti_relaxed,user modeling,unknown,0,yes,0.3611525410087779,332,1,,0,0,0,"Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3209643340087496,5,67
+p12,p12_conv_15:4,graphiti_relaxed,abstention,unknown,2,yes,0.3484138750063721,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam is the user's friend and has returned to town.",,,0.29762945798574947,5,73
+p12,p12_conv_15:5,graphiti_relaxed,conflict detection,unknown,0,yes,0.3288044999935664,354,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3488921670068521,5,92

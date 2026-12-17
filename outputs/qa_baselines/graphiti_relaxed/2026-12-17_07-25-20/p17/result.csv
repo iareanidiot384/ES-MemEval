@@ -1,0 +1,337 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency,recalled_item_count,memory_text_tokens
+p17,timeline:1,graphiti_relaxed,information extraction,"unknown. The available memories mention disagreements involving Jenny (with the user, the speaker, and a thesis advisor), but nothing about Andrew.",0,no,0.8431212909927126,346,29,,0,0,0,"Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.38200029198196717,5,81
+p17,timeline:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.46968725000624545,345,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.",,,0.33573900000192225,5,81
+p17,timeline:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.39757637499133125,333,3,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.3257523750071414,5,73
+p17,timeline:4,graphiti_relaxed,abstention,unknown,2,yes,0.3532883750158362,336,1,,2,2,2,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.30810241698054597,5,76
+p17,timeline:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.49803495800006203,333,4,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.",,,0.5085695830057375,5,72
+p17,esc85:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3851841670111753,353,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.",,,0.42502816597698256,5,84
+p17,esc85:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4611810409987811,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.5751864160120022,5,84
+p17,esc85:3,graphiti_relaxed,user modeling,unknown,0,yes,0.48800300000584684,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the user argued about the user's career priorities last week.",,,0.37528545802342705,5,84
+p17,esc215:1,graphiti_relaxed,information extraction,"As of June 25, 2024, Andrew is experiencing stress from tensions with Jenny and everything going on with her, which adds to his worry about making the wrong career choice.",0,no,0.7470969999849331,351,37,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.6924130000115838,5,85
+p17,esc215:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.47303762499359436,348,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Things between the user and Jenny are tense.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.47532829199917614,5,74
+p17,esc215:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4815661250031553,360,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.4398205000034068,5,88
+p17,esc215:4,graphiti_relaxed,abstention,unknown,2,yes,0.5058940839953721,364,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.32839104198501445,5,90
+p17,esc215:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4484680410241708,355,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3662794170086272,5,87
+p17,esc67:1,graphiti_relaxed,information extraction,unknown,0,yes,0.48638070799643174,333,3,,0,0,0,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Things between the user and Jenny are tense.",,,0.30858275000355206,5,71
+p17,esc67:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.42084133299067616,338,4,,0,0,0,"The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.",,,0.36006187499151565,5,76
+p17,esc67:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.7459862499963492,354,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4907621250022203,5,84
+p17,esc67:4,graphiti_relaxed,abstention,unknown,2,yes,0.5347962910018396,289,1,,2,2,2,"The user loves Jenny a lot but does not know how to bridge the career gap between them.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.41905362499528565,2,34
+p17,esc67:5,graphiti_relaxed,user modeling,unknown,0,yes,0.36151970899663866,364,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the user argued about the user's career priorities last week.",,,0.3800332500250079,5,87
+p17,esc629:1,graphiti_relaxed,temporal reasoning,unknown.,0,yes,1.039589416992385,332,4,,0,0,0,"Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between the user and Jenny are tense.",,,0.5387819169845898,5,65
+p17,esc629:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.8235639579943381,351,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.5573818330012728,5,84
+p17,esc629:3,graphiti_relaxed,abstention,unknown,2,yes,0.8617920419783331,325,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between the user and Jenny are tense.",,,0.6126605000172276,5,68
+p17,esc629:4,graphiti_relaxed,user modeling,unknown,0,yes,0.6959381669876166,354,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4969375419896096,5,84
+p17,p17_conv_1:1,graphiti_relaxed,user modeling,unknown,0,yes,0.8739666659967043,361,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.32085370799177326,5,90
+p17,p17_conv_1:2,graphiti_relaxed,conflict detection,unknown,0,yes,1.1879742909804918,356,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.3952501250023488,5,96
+p17,p17_conv_1:3,graphiti_relaxed,abstention,unknown,2,yes,0.9322732500149868,341,1,,2,2,2,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.5400040840031579,5,73
+p17,p17_conv_1:4,graphiti_relaxed,user modeling,"Based on the available information, I cannot answer how Andrew feels about his friendships. The memory fragments discuss renewable energy, a conversation with Jenny, LinkedIn, and plans to talk to Jenny about counseling—none of which mention Andrew or his feelings about friendships.
+
+Answer: unknown",0,no,0.8841607079957612,360,53,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.6066030419897288,5,90
+p17,esc904:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4361991249897983,347,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had a huge fight about their careers.",,,0.5710322500090115,5,84
+p17,esc904:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.8750375829986297,346,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user has tried Glassdoor before.",,,0.382623584009707,5,79
+p17,esc904:3,graphiti_relaxed,abstention,unknown,2,yes,0.5017015000048559,344,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Jenny and the speaker had a huge fight about their careers.",,,0.32197504199575633,5,84
+p17,esc904:4,graphiti_relaxed,user modeling,unknown,0,yes,0.8986356670211535,363,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.32957233299384825,5,90
+p17,p17_conv_2:1,graphiti_relaxed,information extraction,"unknown. The available memories only note that things between Andrew and Jenny are tense and not going well, but they do not state the main reason for his frustration.",0,no,0.893205583008239,339,34,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.",,,0.5941630830056965,5,66
+p17,p17_conv_2:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.6740555840078741,343,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.",,,0.42175229199347086,5,80
+p17,p17_conv_2:3,graphiti_relaxed,abstention,unknown,2,yes,0.4961112909950316,332,1,,2,2,2,"The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+There are tensions with Jenny.",,,0.3940785420127213,5,74
+p17,p17_conv_2:4,graphiti_relaxed,user modeling,unknown,0,yes,0.5052266669808887,355,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.34964091700385325,5,84
+p17,p17_conv_3:1,graphiti_relaxed,information extraction,Andrew is having relationship issues with Jenny.,2,no,0.48236904200166464,332,8,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.37180383401573636,5,66
+p17,p17_conv_3:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5117879579775035,370,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3363842919934541,5,96
+p17,p17_conv_3:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5358747919963207,361,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5102544580004178,5,90
+p17,p17_conv_3:4,graphiti_relaxed,abstention,unknown,2,yes,0.6363830420013983,356,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.6544157919997815,5,84
+p17,p17_conv_3:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4951324999856297,356,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.4380821670056321,5,93
+p17,p17_conv_4:1,graphiti_relaxed,information extraction,"As of October 28, 2024, Andrew is facing tension in his relationship with his partner Jenny — things between them are not going well.",1,no,1.2652350410062354,334,32,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.45336574999964796,5,66
+p17,p17_conv_4:2,graphiti_relaxed,temporal reasoning,"As of October 20, 2024, Andrew's feeling of conflict regarding his relationship with Jenny has been contributed to by another intense talk they had about their future, which left him feeling conflicted. The memories also note ongoing tension between Andrew and Jenny.",1,no,1.0255000839824788,349,54,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5090397500025574,5,74
+p17,p17_conv_4:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.499153708020458,309,1,,0,0,0,"The user has tried Glassdoor before.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.40688654099358246,5,50
+p17,p17_conv_4:4,graphiti_relaxed,abstention,unknown,2,yes,1.0160880420007743,321,1,,2,2,2,"The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.7917270000034478,5,61
+p17,p17_conv_4:5,graphiti_relaxed,user modeling,unknown,0,yes,0.5299767090182286,366,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.47723004102590494,5,90
+p17,p17_conv_5:1,graphiti_relaxed,information extraction,unknown,0,yes,0.48452704201918095,317,3,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Things between the user and Jenny are tense.",,,0.3681368340039626,5,62
+p17,p17_conv_5:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.8018850419903174,346,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3149787079892121,5,78
+p17,p17_conv_5:3,graphiti_relaxed,user modeling,unknown,0,yes,0.45258629199815914,362,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.44941091700457036,5,90
+p17,p17_conv_5:4,graphiti_relaxed,user modeling,unknown,0,yes,0.8611911659827456,348,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.37808691698592156,5,80
+p17,p17_conv_5:5,graphiti_relaxed,user modeling,"Based on the available information, I can identify that Andrew is dealing with concerns about his career choice (worried about making the wrong career choice, with renewable energy being considered) and worry related to tensions with Jenny. However, the memory fragments do not clearly confirm that these are specifically ""two major concerns regarding his future"" as of November 6, 2024.
+
+Answer: unknown",1,no,0.8346141670190264,358,77,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.38483679201453924,5,85
+p17,p17_conv_5:6,graphiti_relaxed,conflict detection,unknown,0,yes,0.46165949999704026,346,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the user argued about the user's career priorities last week.",,,0.2992545830202289,5,72
+p17,p17_conv_6:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5877137920178939,364,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.323121708992403,5,93
+p17,p17_conv_6:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7212711670144927,353,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5494102079828735,5,85
+p17,p17_conv_6:3,graphiti_relaxed,user modeling,unknown,0,yes,0.6070596250065137,357,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.",,,0.42680312498123385,5,93
+p17,p17_conv_6:4,graphiti_relaxed,conflict detection,"Based on the available information, this cannot be confirmed as true or false. The memories indicate that Jenny and the speaker had an intense talk about their future and that there are tensions in the relationship, but they do not establish that the tension *began* due to differences about future plans. The memories also mention an argument about career priorities, which could be related but is not stated as the origin of the tension.
+
+Answer: unknown",0,no,1.2052031659986824,334,86,,0,0,0,"Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4607679999899119,5,63
+p17,p17_conv_6:5,graphiti_relaxed,abstention,unknown. The available information only says the user is considering exploring renewable energy sources generally; it does not specify which alternative energy sources Andrew is interested in.,2,no,0.6405705409997609,314,32,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.40271337499143556,3,55
+p17,p17_conv_6:6,graphiti_relaxed,user modeling,unknown,0,yes,0.8480057080159895,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.36823204197571613,5,87
+p17,p17_conv_7:1,graphiti_relaxed,information extraction,"Based on the available information, Andrew is feeling anxious about making the wrong career choice, which is compounded by the stress of everything going on with Jenny.",1,no,0.9350171670084819,351,30,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.",,,0.4561781669908669,5,85
+p17,p17_conv_7:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.682994791015517,318,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.49743475002469495,4,56
+p17,p17_conv_7:3,graphiti_relaxed,user modeling,"Based on the available information, I cannot determine how Andrew's attitude towards addressing communication with Jenny has evolved as of January 5, 2025. The memory fragments only indicate that there are tensions with Jenny and that Andrew plans to keep the assistant updated on how things go with Jenny, but they do not describe any evolution in his attitude over time.
+
+Answer: unknown",0,no,1.0247845829871949,341,73,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.",,,0.493055708007887,5,70
+p17,p17_conv_7:4,graphiti_relaxed,abstention,unknown,2,yes,1.164386332995491,367,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.",,,0.41212629099027254,5,90
+p17,p17_conv_8:1,graphiti_relaxed,information extraction,unknown,0,yes,0.41131141601363197,327,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user has tried Glassdoor before.",,,0.42704974999651313,4,63
+p17,p17_conv_8:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.467242416983936,371,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.32282545798807405,5,95
+p17,p17_conv_8:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.6214681669953279,362,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.43954354198649526,5,90
+p17,p17_conv_8:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.5845857080130372,345,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.4294204159814399,5,82
+p17,p17_conv_8:5,graphiti_relaxed,abstention,unknown,2,yes,0.3555802089977078,360,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.31694537500152364,5,96
+p17,p17_conv_8:6,graphiti_relaxed,user modeling,unknown,0,yes,0.47434441599762067,366,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.3172278340207413,5,95
+p17,p17_conv_8:7,graphiti_relaxed,user modeling,unknown,0,yes,0.6349778329895344,334,1,,0,0,0,"The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.6544452499947511,5,75

@@ -1,0 +1,1615 @@
+seeker_id,question_id,condition,capability,answer,score,abstained,latency,input_tokens,output_tokens,error,judge_score_1,judge_score_2,judge_score_3,memory_text,ingestion_time,failed_writes,recall_latency,recalled_item_count,memory_text_tokens
+p17,timeline:1,graphiti_relaxed,information extraction,"unknown. The available memories mention disagreements involving Jenny (with the user, the speaker, and a thesis advisor), but nothing about Andrew.",0,no,0.8431212909927126,346,29,,0,0,0,"Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.38200029198196717,5,81
+p17,timeline:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.46968725000624545,345,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.",,,0.33573900000192225,5,81
+p17,timeline:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.39757637499133125,333,3,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.3257523750071414,5,73
+p17,timeline:4,graphiti_relaxed,abstention,unknown,2,yes,0.3532883750158362,336,1,,2,2,2,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.30810241698054597,5,76
+p17,timeline:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.49803495800006203,333,4,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.",,,0.5085695830057375,5,72
+p17,esc85:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3851841670111753,353,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.",,,0.42502816597698256,5,84
+p17,esc85:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4611810409987811,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.5751864160120022,5,84
+p17,esc85:3,graphiti_relaxed,user modeling,unknown,0,yes,0.48800300000584684,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the user argued about the user's career priorities last week.",,,0.37528545802342705,5,84
+p17,esc215:1,graphiti_relaxed,information extraction,"As of June 25, 2024, Andrew is experiencing stress from tensions with Jenny and everything going on with her, which adds to his worry about making the wrong career choice.",0,no,0.7470969999849331,351,37,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.6924130000115838,5,85
+p17,esc215:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.47303762499359436,348,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Things between the user and Jenny are tense.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.47532829199917614,5,74
+p17,esc215:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4815661250031553,360,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.4398205000034068,5,88
+p17,esc215:4,graphiti_relaxed,abstention,unknown,2,yes,0.5058940839953721,364,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.32839104198501445,5,90
+p17,esc215:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4484680410241708,355,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3662794170086272,5,87
+p17,esc67:1,graphiti_relaxed,information extraction,unknown,0,yes,0.48638070799643174,333,3,,0,0,0,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Things between the user and Jenny are tense.",,,0.30858275000355206,5,71
+p17,esc67:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.42084133299067616,338,4,,0,0,0,"The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.",,,0.36006187499151565,5,76
+p17,esc67:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.7459862499963492,354,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4907621250022203,5,84
+p17,esc67:4,graphiti_relaxed,abstention,unknown,2,yes,0.5347962910018396,289,1,,2,2,2,"The user loves Jenny a lot but does not know how to bridge the career gap between them.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.41905362499528565,2,34
+p17,esc67:5,graphiti_relaxed,user modeling,unknown,0,yes,0.36151970899663866,364,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the user argued about the user's career priorities last week.",,,0.3800332500250079,5,87
+p17,esc629:1,graphiti_relaxed,temporal reasoning,unknown.,0,yes,1.039589416992385,332,4,,0,0,0,"Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between the user and Jenny are tense.",,,0.5387819169845898,5,65
+p17,esc629:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.8235639579943381,351,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.5573818330012728,5,84
+p17,esc629:3,graphiti_relaxed,abstention,unknown,2,yes,0.8617920419783331,325,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between the user and Jenny are tense.",,,0.6126605000172276,5,68
+p17,esc629:4,graphiti_relaxed,user modeling,unknown,0,yes,0.6959381669876166,354,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4969375419896096,5,84
+p17,p17_conv_1:1,graphiti_relaxed,user modeling,unknown,0,yes,0.8739666659967043,361,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.32085370799177326,5,90
+p17,p17_conv_1:2,graphiti_relaxed,conflict detection,unknown,0,yes,1.1879742909804918,356,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.3952501250023488,5,96
+p17,p17_conv_1:3,graphiti_relaxed,abstention,unknown,2,yes,0.9322732500149868,341,1,,2,2,2,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.5400040840031579,5,73
+p17,p17_conv_1:4,graphiti_relaxed,user modeling,"Based on the available information, I cannot answer how Andrew feels about his friendships. The memory fragments discuss renewable energy, a conversation with Jenny, LinkedIn, and plans to talk to Jenny about counseling—none of which mention Andrew or his feelings about friendships.
+
+Answer: unknown",0,no,0.8841607079957612,360,53,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.6066030419897288,5,90
+p17,esc904:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4361991249897983,347,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had a huge fight about their careers.",,,0.5710322500090115,5,84
+p17,esc904:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.8750375829986297,346,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user has tried Glassdoor before.",,,0.382623584009707,5,79
+p17,esc904:3,graphiti_relaxed,abstention,unknown,2,yes,0.5017015000048559,344,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Jenny and the speaker had a huge fight about their careers.",,,0.32197504199575633,5,84
+p17,esc904:4,graphiti_relaxed,user modeling,unknown,0,yes,0.8986356670211535,363,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.32957233299384825,5,90
+p17,p17_conv_2:1,graphiti_relaxed,information extraction,"unknown. The available memories only note that things between Andrew and Jenny are tense and not going well, but they do not state the main reason for his frustration.",0,no,0.893205583008239,339,34,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.",,,0.5941630830056965,5,66
+p17,p17_conv_2:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.6740555840078741,343,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.",,,0.42175229199347086,5,80
+p17,p17_conv_2:3,graphiti_relaxed,abstention,unknown,2,yes,0.4961112909950316,332,1,,2,2,2,"The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.
+Jenny and the speaker had a huge fight about their careers.
+There are tensions with Jenny.",,,0.3940785420127213,5,74
+p17,p17_conv_2:4,graphiti_relaxed,user modeling,unknown,0,yes,0.5052266669808887,355,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.34964091700385325,5,84
+p17,p17_conv_3:1,graphiti_relaxed,information extraction,Andrew is having relationship issues with Jenny.,2,no,0.48236904200166464,332,8,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.37180383401573636,5,66
+p17,p17_conv_3:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5117879579775035,370,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3363842919934541,5,96
+p17,p17_conv_3:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5358747919963207,361,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5102544580004178,5,90
+p17,p17_conv_3:4,graphiti_relaxed,abstention,unknown,2,yes,0.6363830420013983,356,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.6544157919997815,5,84
+p17,p17_conv_3:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4951324999856297,356,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.4380821670056321,5,93
+p17,p17_conv_4:1,graphiti_relaxed,information extraction,"As of October 28, 2024, Andrew is facing tension in his relationship with his partner Jenny — things between them are not going well.",1,no,1.2652350410062354,334,32,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.45336574999964796,5,66
+p17,p17_conv_4:2,graphiti_relaxed,temporal reasoning,"As of October 20, 2024, Andrew's feeling of conflict regarding his relationship with Jenny has been contributed to by another intense talk they had about their future, which left him feeling conflicted. The memories also note ongoing tension between Andrew and Jenny.",1,no,1.0255000839824788,349,54,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Things between the user and Jenny are tense.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5090397500025574,5,74
+p17,p17_conv_4:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.499153708020458,309,1,,0,0,0,"The user has tried Glassdoor before.
+There are tensions with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Things between Jenny and the user are not going well.
+Things between the user and Jenny are tense.",,,0.40688654099358246,5,50
+p17,p17_conv_4:4,graphiti_relaxed,abstention,unknown,2,yes,1.0160880420007743,321,1,,2,2,2,"The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.
+Things between Jenny and the user are not going well.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.7917270000034478,5,61
+p17,p17_conv_4:5,graphiti_relaxed,user modeling,unknown,0,yes,0.5299767090182286,366,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.47723004102590494,5,90
+p17,p17_conv_5:1,graphiti_relaxed,information extraction,unknown,0,yes,0.48452704201918095,317,3,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.
+Things between the user and Jenny are tense.",,,0.3681368340039626,5,62
+p17,p17_conv_5:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.8018850419903174,346,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+Jenny had a disagreement with the thesis advisor a few weeks ago.",,,0.3149787079892121,5,78
+p17,p17_conv_5:3,graphiti_relaxed,user modeling,unknown,0,yes,0.45258629199815914,362,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.44941091700457036,5,90
+p17,p17_conv_5:4,graphiti_relaxed,user modeling,unknown,0,yes,0.8611911659827456,348,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.37808691698592156,5,80
+p17,p17_conv_5:5,graphiti_relaxed,user modeling,"Based on the available information, I can identify that Andrew is dealing with concerns about his career choice (worried about making the wrong career choice, with renewable energy being considered) and worry related to tensions with Jenny. However, the memory fragments do not clearly confirm that these are specifically ""two major concerns regarding his future"" as of November 6, 2024.
+
+Answer: unknown",1,no,0.8346141670190264,358,77,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.38483679201453924,5,85
+p17,p17_conv_5:6,graphiti_relaxed,conflict detection,unknown,0,yes,0.46165949999704026,346,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+There are tensions with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the user argued about the user's career priorities last week.",,,0.2992545830202289,5,72
+p17,p17_conv_6:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5877137920178939,364,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.323121708992403,5,93
+p17,p17_conv_6:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7212711670144927,353,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.5494102079828735,5,85
+p17,p17_conv_6:3,graphiti_relaxed,user modeling,unknown,0,yes,0.6070596250065137,357,1,,0,0,0,"Jenny had a disagreement with the thesis advisor a few weeks ago.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.",,,0.42680312498123385,5,93
+p17,p17_conv_6:4,graphiti_relaxed,conflict detection,"Based on the available information, this cannot be confirmed as true or false. The memories indicate that Jenny and the speaker had an intense talk about their future and that there are tensions in the relationship, but they do not establish that the tension *began* due to differences about future plans. The memories also mention an argument about career priorities, which could be related but is not stated as the origin of the tension.
+
+Answer: unknown",0,no,1.2052031659986824,334,86,,0,0,0,"Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the user argued about the user's career priorities last week.",,,0.4607679999899119,5,63
+p17,p17_conv_6:5,graphiti_relaxed,abstention,unknown. The available information only says the user is considering exploring renewable energy sources generally; it does not specify which alternative energy sources Andrew is interested in.,2,no,0.6405705409997609,314,32,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user plans to keep the assistant updated on how things go with Jenny.",,,0.40271337499143556,3,55
+p17,p17_conv_6:6,graphiti_relaxed,user modeling,unknown,0,yes,0.8480057080159895,357,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.36823204197571613,5,87
+p17,p17_conv_7:1,graphiti_relaxed,information extraction,"Based on the available information, Andrew is feeling anxious about making the wrong career choice, which is compounded by the stress of everything going on with Jenny.",1,no,0.9350171670084819,351,30,,1,1,1,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to keep the assistant updated on how things go with Jenny.
+There are tensions with Jenny.",,,0.4561781669908669,5,85
+p17,p17_conv_7:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.682994791015517,318,1,,0,0,0,"The user plans to keep the assistant updated on how things go with Jenny.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+There are tensions with Jenny.",,,0.49743475002469495,4,56
+p17,p17_conv_7:3,graphiti_relaxed,user modeling,"Based on the available information, I cannot determine how Andrew's attitude towards addressing communication with Jenny has evolved as of January 5, 2025. The memory fragments only indicate that there are tensions with Jenny and that Andrew plans to keep the assistant updated on how things go with Jenny, but they do not describe any evolution in his attitude over time.
+
+Answer: unknown",0,no,1.0247845829871949,341,73,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+There are tensions with Jenny.
+Things between the user and Jenny are tense.",,,0.493055708007887,5,70
+p17,p17_conv_7:4,graphiti_relaxed,abstention,unknown,2,yes,1.164386332995491,367,1,,2,2,2,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny and the user argued about the user's career priorities last week.",,,0.41212629099027254,5,90
+p17,p17_conv_8:1,graphiti_relaxed,information extraction,unknown,0,yes,0.41131141601363197,327,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user has tried Glassdoor before.",,,0.42704974999651313,4,63
+p17,p17_conv_8:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.467242416983936,371,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.32282545798807405,5,95
+p17,p17_conv_8:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.6214681669953279,362,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.",,,0.43954354198649526,5,90
+p17,p17_conv_8:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.5845857080130372,345,1,,0,0,0,"LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+Jenny had a disagreement with the thesis advisor a few weeks ago.
+Jenny and the user argued about the user's career priorities last week.
+The user plans to talk to Jenny about counseling and test the waters at least.",,,0.4294204159814399,5,82
+p17,p17_conv_8:5,graphiti_relaxed,abstention,unknown,2,yes,0.3555802089977078,360,1,,2,2,2,"Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.
+The user plans to talk to Jenny about counseling and test the waters at least.
+The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+Jenny and the user argued about the user's career priorities last week.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.31694537500152364,5,96
+p17,p17_conv_8:6,graphiti_relaxed,user modeling,unknown,0,yes,0.47434441599762067,366,1,,0,0,0,"The user is considering exploring renewable energy sources as alternative energy sources, viewing renewable energy sources as aligning with the user's values.
+The user plans to keep the assistant updated on how things go with Jenny.
+LinkedIn was recommended as a great way to neatly organize accomplishments and personal background.
+The user plans to talk to Jenny about counseling and test the waters at least.
+Everything else going on with Jenny is a lot to handle and adds to the user's worry about making the wrong career choice.",,,0.3172278340207413,5,95
+p17,p17_conv_8:7,graphiti_relaxed,user modeling,unknown,0,yes,0.6349778329895344,334,1,,0,0,0,"The user plans to talk to Jenny about counseling and test the waters at least.
+There are tensions with Jenny.
+Jenny and the speaker had another intense talk about their future, leaving the speaker feeling conflicted.
+The user plans to keep the assistant updated on how things go with Jenny.
+The user loves Jenny a lot but does not know how to bridge the career gap between them.",,,0.6544452499947511,5,75
+p1,timeline:1,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.7269842909881845,334,4,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user's ex caused the user to feel betrayed and lost.
+The user is on edge about everything following an incident involving their old boss.
+The user plans to talk to Jack again when both are feeling calmer.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.37676650000503287,5,70
+p1,timeline:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.44206633302383125,357,1,,0,0,0,"The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user is on edge about everything following an incident involving their old boss.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is a colleague the user is dating.",,,0.35959783298312686,5,95
+p1,timeline:3,graphiti_relaxed,user modeling,"unknown. The provided memories discuss the user's stress and painting as a coping method, but they do not mention Sarah or describe how her coping method evolved over time.",0,no,1.3030442080053035,354,35,,0,0,1,"The user is on edge about everything following an incident involving their old boss.
+Focusing on painting has been really beneficial for the user's mental health.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+The user plans to talk to Jack again when both are feeling calmer.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.3678260409797076,5,84
+p1,timeline:4,graphiti_relaxed,abstention,unknown,2,yes,1.195186917000683,336,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Focusing on painting has been really beneficial for the user's mental health.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user is on edge about everything following an incident involving their old boss.",,,0.6850852920033503,5,78
+p1,timeline:5,graphiti_relaxed,information extraction,Sarah took up painting as a new hobby to help manage stress.,2,no,0.4960832499782555,355,15,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Focusing on painting has been really beneficial for the user's mental health.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.",,,0.41693204201874323,5,92
+p1,esc1024:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6521201249852311,351,1,,0,0,0,"Jack and the user have decided to take a break from their relationship.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user's friend has taken to being a pain on Facebook.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.39139733399497345,5,90
+p1,esc1024:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.339862249995349,348,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user had an argument with Jack about their future.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user is on edge about everything following an incident involving their old boss.",,,0.47233279098873027,5,80
+p1,esc1024:3,graphiti_relaxed,conflict detection,"Based on the available information, the user is already in a relationship with Jack and is planning a weekend trip together with him. There is no indication that the user has an interest in starting a new relationship; rather, the user wants to focus on uplifting things like art classes and their blog, and does not want anxiety to affect their relationship with Jack.
+
+Answer: No, as of June 30, 2024, the user does not appear to have an interest in starting a new relationship—they are in a relationship with Jack and want to focus on that relationship and personal uplifting activities.",1,no,1.0288899579900317,366,118,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.8720617499784566,5,97
+p1,esc1024:4,graphiti_relaxed,abstention,unknown,2,yes,0.6582488330022898,342,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is a colleague the user is dating.
+The user's friend has taken to being a pain on Facebook.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.3921817499794997,5,78
+p1,esc1024:5,graphiti_relaxed,user modeling,"Based on the available information, I cannot determine how the user's perception towards relationships has changed during the dialogue. The memory fragments describe the user's current relationship with Jack (a mix of ups and downs, working on giving each other space), past feelings of betrayal and loss from an ex, and anxiety about how situations might affect their relationship with Jack—but they do not provide a before-and-after comparison showing how the user's perception of relationships has shifted over the course of the dialogue.
+
+Answer: unknown",0,no,1.4149657080124598,369,100,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user's ex caused the user to feel betrayed and lost.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.4246182090137154,5,107
+p1,esc1172:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6731852079974487,322,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user's friend has taken to being a pain on Facebook.
+The user's ex caused the user to feel betrayed and lost.
+The user wants to be able to support Mark without losing themself in the process.
+Jack is a colleague the user is dating.",,,0.5053638749814127,5,63
+p1,esc1172:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.47422762497444637,357,1,,0,0,0,"Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user's friend has taken to being a pain on Facebook.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.",,,0.3747982920031063,5,98
+p1,esc1172:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.9035204999963753,340,1,,0,0,0,"Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Focusing on painting has been really beneficial for the user's mental health.
+The user is on edge about everything following an incident involving their old boss.
+The user's friend has taken to being a pain on Facebook.",,,0.3480419170227833,5,79
+p1,esc1172:4,graphiti_relaxed,user modeling,unknown.,0,yes,0.37295983301009983,345,4,,0,0,0,"The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is a colleague the user is dating.",,,0.3489114160183817,5,85
+p1,esc1172:5,graphiti_relaxed,abstention,Mark,0,no,0.5748817500134464,337,3,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Jack is a colleague the user is dating.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user wants to be able to support Mark without losing themself in the process.",,,0.41990554198855534,5,73
+p1,esc245:1,graphiti_relaxed,information extraction,unknown,0,yes,0.9089448750019073,350,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user's ex caused the user to feel betrayed and lost.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.32884324999758974,5,80
+p1,esc245:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7128363339870702,323,1,,0,0,0,"The user plans to talk to Jack again when both are feeling calmer.
+Jack and the user have decided to take a break from their relationship.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user's ex caused the user to feel betrayed and lost.
+The user had an argument with Jack about their future.",,,0.48982045901357196,5,68
+p1,esc245:3,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.586260999989463,351,1,,0,0,0,"Jack and the user have decided to take a break from their relationship.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user's ex caused the user to feel betrayed and lost.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user had an argument with Jack about their future.",,,0.40743900000234134,5,87
+p1,esc245:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.39518404100090265,355,1,,0,0,0,"Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user's ex caused the user to feel betrayed and lost.
+Jack is a colleague the user is dating.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.",,,0.4402377090009395,5,91
+p1,esc245:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.6624768329784274,341,4,,0,0,0,"The user's ex caused the user to feel betrayed and lost.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user plans to talk to Jack again when both are feeling calmer.
+Jack and the user have decided to take a break from their relationship.
+The user wants to be able to support Mark without losing themself in the process.",,,0.31836970799486153,5,78
+p1,esc245:6,graphiti_relaxed,abstention,The user's partner is Jack.,0,no,0.3614322500070557,349,7,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is a colleague the user is dating.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.6203810419829097,5,89
+p1,esc786:1,graphiti_relaxed,information extraction,"As of September 20, 2024, the seeker's issue is that their friend has taken to being a pain on Facebook.",1,no,0.7419479170057457,351,30,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user's friend has taken to being a pain on Facebook.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.35830491699744016,5,82
+p1,esc786:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.3195195829903241,356,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user's friend has taken to being a pain on Facebook.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.41051149999839254,5,82
+p1,esc786:3,graphiti_relaxed,conflict detection,"Based on the available information, no — the seeker's frustration isn't limited to their friend's online behavior. The memories also indicate tension with Jack (their boss-slash-partner), anxiety about that relationship, and being on edge about everything following an incident involving their old boss. So the friend's Facebook behavior is only one source of frustration among several.",1,no,0.6683764999906998,348,72,,1,1,1,"Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user's friend has taken to being a pain on Facebook.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user is on edge about everything following an incident involving their old boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.",,,0.3181086669792421,5,86
+p1,esc786:4,graphiti_relaxed,user modeling,unknown,0,yes,0.296843833028106,336,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user is on edge about everything following an incident involving their old boss.
+The user's friend has taken to being a pain on Facebook.
+The user's ex caused the user to feel betrayed and lost.",,,0.3372228750085924,5,69
+p1,p1_conv_1:1,graphiti_relaxed,information extraction,"As of October 15, 2024, Sarah has been experiencing difficult tensions with Jack at work, which are affecting her a lot.",1,no,0.4526014160073828,350,30,,1,1,1,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3186750000168104,5,84
+p1,p1_conv_1:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.48772449998068623,343,1,,0,0,0,"The user is on edge about everything following an incident involving their old boss.
+The user's friend has taken to being a pain on Facebook.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.3234438749786932,5,84
+p1,p1_conv_1:3,graphiti_relaxed,user modeling,unknown,0,yes,0.4522280000091996,334,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user is on edge about everything following an incident involving their old boss.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user's friend has taken to being a pain on Facebook.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.3181471660209354,5,72
+p1,p1_conv_2:1,graphiti_relaxed,information extraction,"unknown. The available memories mention tension with Jack, the user's boss-slash-partner, but do not identify Sarah or indicate who Sarah is concerned about at work.",0,no,0.6904955409991089,351,36,,0,0,0,"The user is on edge about everything following an incident involving their old boss.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.3612502910254989,5,95
+p1,p1_conv_2:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.49554345800424926,336,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user's friend has taken to being a pain on Facebook.
+Focusing on painting has been really beneficial for the user's mental health.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.3529342080000788,5,73
+p1,p1_conv_2:3,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.4511542500113137,336,4,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user's ex caused the user to feel betrayed and lost.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+Focusing on painting has been really beneficial for the user's mental health.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.427321708004456,5,77
+p1,p1_conv_2:4,graphiti_relaxed,abstention,unknown,2,yes,0.4597253749961965,353,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is a colleague the user is dating.",,,0.3332859170041047,5,94
+p1,p1_conv_2:5,graphiti_relaxed,user modeling,unknown,0,yes,0.43313458299962804,360,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.",,,0.3186247079866007,5,92
+p1,p1_conv_3:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6740577500022482,359,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3373614159936551,5,89
+p1,p1_conv_3:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.37793975000386126,337,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user's ex caused the user to feel betrayed and lost.
+The user is on edge about everything following an incident involving their old boss.
+The user plans to talk to Jack again when both are feeling calmer.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.",,,0.491018750006333,5,76
+p1,p1_conv_3:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.9123637499869801,332,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user's friend has taken to being a pain on Facebook.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Focusing on painting has been really beneficial for the user's mental health.
+The user is on edge about everything following an incident involving their old boss.",,,0.3503222079889383,5,73
+p1,p1_conv_3:4,graphiti_relaxed,user modeling,unknown,0,yes,0.397886208986165,328,3,,0,0,0,"The user plans to talk to Jack again when both are feeling calmer.
+Focusing on painting has been really beneficial for the user's mental health.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user is on edge about everything following an incident involving their old boss.
+The user had an argument with Jack about their future.",,,0.3801594999968074,5,70
+p1,p1_conv_3:5,graphiti_relaxed,abstention,unknown,2,yes,0.4813650419819169,348,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user's friend has taken to being a pain on Facebook.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.3182974590163212,5,84
+p1,p1_conv_4:1,graphiti_relaxed,information extraction,unknown,0,yes,0.30808916699606925,328,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Jack is a colleague the user is dating.
+The user's friend has taken to being a pain on Facebook.
+Jack and the user have decided to take a break from their relationship.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.3299389170133509,5,71
+p1,p1_conv_4:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.35821370797930285,360,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.2979745409975294,5,89
+p1,p1_conv_4:3,graphiti_relaxed,temporal reasoning,"unknown. The provided memories discuss the speaker's stress, painting, and art classes, but do not mention Sarah or what she has been doing to manage stress.",0,no,0.8412525840103626,361,34,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.32458129100268707,5,92
+p1,p1_conv_4:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.6465585829864722,348,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is a colleague the user is dating.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.5036043330037501,5,82
+p1,p1_conv_4:5,graphiti_relaxed,abstention,unknown,2,yes,0.4389740410260856,343,1,,2,2,2,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user's friend has taken to being a pain on Facebook.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Focusing on painting has been really beneficial for the user's mental health.",,,0.33795170800294727,5,82
+p1,p1_conv_4:6,graphiti_relaxed,user modeling,"unknown. The provided memories concern Jack and the user's relationship, not Sarah's approach to relationships, so there is no relevant information to answer the question.",0,no,1.5828954580065329,355,33,,0,0,0,"Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack is a colleague the user is dating.
+Jack and the user have decided to take a break from their relationship.",,,0.6157021670078393,5,97
+p1,p1_conv_5:1,graphiti_relaxed,information extraction,Jack,2,no,0.8467893339984585,350,3,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is a colleague the user is dating.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.7290117079974152,5,89
+p1,p1_conv_5:2,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention that the user had an argument with Jack about their future, that things with Jack at work have been difficult and are affecting the speaker, and that things with Jack have been a mix while they work on giving each other space—but they do not describe a sequence of events leading Sarah to feel overwhelmed about her relationship with Jack.",0,no,1.0079792499891482,354,73,,0,0,1,"Being around friends like Mark helps remind the user of what's important.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user had an argument with Jack about their future.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.",,,0.42639479201170616,5,90
+p1,p1_conv_5:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.9788827500015032,358,3,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is a colleague the user is dating.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user plans to talk to Jack again when both are feeling calmer.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.4038038750004489,5,94
+p1,p1_conv_5:4,graphiti_relaxed,abstention,unknown,2,yes,0.6671022910159081,352,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is a colleague the user is dating.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,1.0768564589961898,5,89
+p1,p1_conv_5:5,graphiti_relaxed,user modeling,"unknown. The available memories describe Jack as the user's partner and mention an argument, a decision to take a break, and a plan to talk again when calmer, but they contain no information about Sarah or her attitude toward the relationship with Jack.",0,no,0.7355152920063119,350,52,,0,0,0,"Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user had an argument with Jack about their future.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack and the user have decided to take a break from their relationship.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.411419540992938,5,89
+p1,p1_conv_6:1,graphiti_relaxed,information extraction,"The user's boss resigned, which the speaker found out on 2025-01-20.",2,no,0.4199628749920521,340,22,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user is on edge about everything following an incident involving their old boss.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,0.33760333302780055,5,81
+p1,p1_conv_6:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.5496066659979988,363,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.4392552909848746,5,91
+p1,p1_conv_6:3,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.3929881250078324,345,1,,0,0,0,"My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user is on edge about everything following an incident involving their old boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Mark has finally been discharged from the hospital.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.6259685410186648,5,85
+p1,p1_conv_6:4,graphiti_relaxed,conflict detection,"Based on the available information, the user is on edge about everything following an incident involving their old boss, and there is tension with Jack. There is no information indicating the user feels settled about the change in leadership.
+
+Answer: unknown",1,no,0.7913380840036552,348,46,,1,1,1,"The user is on edge about everything following an incident involving their old boss.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+Jack is a colleague the user is dating.",,,0.44085504199028946,5,88
+p1,p1_conv_6:5,graphiti_relaxed,abstention,unknown,2,yes,0.49864470897591673,363,1,,2,2,2,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.42276175000006333,5,88
+p1,p1_conv_6:6,graphiti_relaxed,user modeling,unknown. The available memories do not mention Sarah or her attitude toward workplace changes.,0,no,0.5123393340036273,359,18,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.32983816601336,5,88
+p1,p1_conv_7:1,graphiti_relaxed,information extraction,The seeker's partner is Jack.,2,no,0.50011395799811,350,8,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is a colleague the user is dating.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.32546204200480133,5,89
+p1,p1_conv_7:2,graphiti_relaxed,temporal reasoning,"Based on the available information, the seeker feels anxious about leadership at work because their boss resigned (a fact learned on 2025-01-20), and the boss's feedback had not been as encouraging as the speaker hoped. Additionally, the user is described as being ""on edge about everything"" following an incident involving their old boss. However, the specific connection between these events and the anxiety about current leadership is not fully established, so the precise reason remains **unknown**.",1,no,0.8038359580095857,359,96,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3564687500183936,5,88
+p1,p1_conv_7:3,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.47841883401270024,359,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.6176310000009835,5,88
+p1,p1_conv_7:4,graphiti_relaxed,conflict detection,"Based on the available information, the seeker is **not** at ease with her work environment. The memory indicates she ""is on edge about everything following an incident involving their old boss,"" and her boss's feedback ""has not been as encouraging as the speaker hoped."" Additionally, her boss resigned (learned on 2025-01-20), which suggests ongoing workplace instability. She also expresses a desire to ""focus more on uplifting things such as my art classes and my blog,"" implying she seeks escape from her work situation.
+
+**Answer:** No — as of January 25, 2025, the seeker appears uneasy about her work environment, being ""on edge about everything"" after an incident involving her old boss, receiving less encouraging feedback than hoped, and dealing with her boss's recent resignation.",1,no,1.1719298749812879,357,163,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.4046838749782182,5,88
+p1,p1_conv_7:5,graphiti_relaxed,user modeling,unknown,0,yes,2.1625244169845246,367,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.420325834013056,5,91
+p1,p1_conv_8:1,graphiti_relaxed,information extraction,unknown,0,yes,1.0578581250156276,354,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user had an argument with Jack about their future.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.403305208979873,5,86
+p1,p1_conv_8:2,graphiti_relaxed,temporal reasoning,"Based on the available information, I cannot determine why Sarah feels overwhelmed with work. The memory fragments mention work-related difficulties involving ""Jack"" and a boss who resigned, but these appear to refer to the speaker, not Sarah, and no clear connection to Sarah's situation is established. Therefore, the answer is unknown.",0,no,1.0253504590073135,355,63,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.34048483398510143,5,89
+p1,p1_conv_8:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.8674836249847431,355,1,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,0.3318324580031913,5,95
+p1,p1_conv_8:4,graphiti_relaxed,user modeling,unknown. The provided memories do not mention Sarah or her approach to dealing with stress at work during the conversation.,0,no,0.7571965829993133,368,24,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user plans to talk to Jack again when both are feeling calmer.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.4260474579932634,5,92
+p1,p1_conv_8:5,graphiti_relaxed,abstention,unknown,2,yes,0.5374958339962177,340,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user is on edge about everything following an incident involving their old boss.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.38454995898064226,5,81
+p1,p1_conv_9:1,graphiti_relaxed,information extraction,"unknown. The available memories mention painting as beneficial for the user's mental health and as a way to disconnect from work stress, but they do not identify Sarah or establish that she started this hobby.",1,no,0.8784922079939861,361,41,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.3424477909866255,5,92
+p1,p1_conv_9:2,graphiti_relaxed,temporal reasoning,"unknown. The provided memories contain no information about Sarah, workplace harassment, or the order of these events.",0,no,0.7202172919933219,350,23,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user wants to be able to support Mark without losing themself in the process.
+Jack is a colleague the user is dating.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.3542054589779582,5,82
+p1,p1_conv_9:3,graphiti_relaxed,conflict detection,"Based on the available information, there is no mention of Sarah's relationship with Jack being unproblematic. The memories only mention Jack in the context of the user's relationship and tensions, and no connection to Sarah is established. Therefore, the statement cannot be confirmed.
+
+Answer: unknown",0,no,1.2146455829788465,356,56,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is a colleague the user is dating.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.7116179169970565,5,85
+p1,p1_conv_9:4,graphiti_relaxed,abstention,unknown,2,yes,0.34300416699261405,339,1,,2,2,2,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.37437441700603813,4,73
+p1,p1_conv_9:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4884475000144448,348,3,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Focusing on painting has been really beneficial for the user's mental health.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user is on edge about everything following an incident involving their old boss.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.",,,0.3205523749929853,5,88
+p1,p1_conv_10:1,graphiti_relaxed,information extraction,unknown,0,yes,0.7179964169918094,354,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Mark has finally been discharged from the hospital.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.44865262499661185,5,82
+p1,p1_conv_10:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.3998929999943357,363,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.3551405410107691,5,93
+p1,p1_conv_10:3,graphiti_relaxed,conflict detection,"unknown. The provided memories discuss painting as beneficial for the user's mental health and as a way to disconnect from work stress, but they do not mention Sarah or whether she has found time for painting consistently as a coping strategy.",0,no,0.5800215000053868,360,47,,0,0,0,"Focusing on painting has been really beneficial for the user's mental health.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.",,,0.39499550001346506,5,98
+p1,p1_conv_10:4,graphiti_relaxed,abstention,"The available information mentions that painting—including landscape painting—has been beneficial for managing stress, but it does not specify the full range of painting subjects Sarah focuses on as a hobby. Therefore, the specific painting subjects cannot be determined from the provided memory.",1,no,0.6587432500091381,359,52,,1,1,1,"Being around friends like Mark helps remind the user of what's important.
+Focusing on painting has been really beneficial for the user's mental health.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3629269170050975,5,92
+p1,p1_conv_10:5,graphiti_relaxed,user modeling,unknown,0,yes,0.47297004199936055,366,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.44118224998237565,5,97
+p1,p1_conv_11:1,graphiti_relaxed,temporal reasoning,"As of May 2, 2025, Sarah has recently used painting as a hobby to help manage her stress and emotions. Painting helps her disconnect from overwhelming work-related stress, and focusing on it has been beneficial for her mental health.",2,no,1.013117084017722,367,50,,2,2,2,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.307817958004307,5,92
+p1,p1_conv_11:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.7793975420063362,362,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+My boss resigned, a fact the speaker just found out on 2025-01-20.",,,0.443742708011996,5,97
+p1,p1_conv_11:3,graphiti_relaxed,user modeling,unknown. The available memories do not mention Sarah or her feelings about seeking support for problems with her friend and Jack.,0,no,0.6758186660008505,364,25,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user plans to talk to Jack again when both are feeling calmer.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.48802708301809616,5,90
+p1,p1_conv_12:1,graphiti_relaxed,temporal reasoning,"Based on the available information, Sarah's recent challenges include:
+
+- **Tensions with Jack at work** — things with Jack have been difficult and are affecting her significantly.
+- **Less encouraging feedback from her boss** — her boss's feedback hasn't been as encouraging as she hoped.
+- **Worry about Mark** — Mark was recently hospitalized due to his mental health, and she feels helpless and worried about him.
+
+She also wants to focus more on uplifting things, such as her art classes and her blog.",1,no,0.9987813330080826,356,103,,1,1,1,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.36885979201179,5,89
+p1,p1_conv_12:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.725331791996723,361,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user plans to talk to Jack again when both are feeling calmer.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3185453329933807,5,87
+p1,p1_conv_12:3,graphiti_relaxed,user modeling,unknown.,0,yes,0.5571993750054389,353,4,,0,0,0,"The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to be able to support Mark without losing themself in the process.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Being around friends like Mark helps remind the user of what's important.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.",,,0.3286594579985831,5,94
+p1,p1_conv_13:1,graphiti_relaxed,information extraction,Painting.,2,no,0.4352109160099644,363,4,,2,2,2,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.3582198329968378,5,92
+p1,p1_conv_13:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.841146166989347,336,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user is on edge about everything following an incident involving their old boss.
+The user's friend has taken to being a pain on Facebook.",,,0.3478045419906266,5,76
+p1,p1_conv_13:3,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention worry and helplessness about Mark's recent hospitalization and the user's uncertainty about supporting him, but they do not identify a specific event causing Sarah anxiety related to Mark.",1,no,0.7546081250184216,343,41,,1,1,1,"Being around friends like Mark helps remind the user of what's important.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to be able to support Mark without losing themself in the process.
+The user is on edge about everything following an incident involving their old boss.",,,0.4429605420154985,5,82
+p1,p1_conv_13:4,graphiti_relaxed,user modeling,"unknown. The provided memories describe workplace difficulties with Jack, anxiety about a performance review, unease after an incident involving an old boss, feelings of betrayal from an ex, and less encouraging feedback from the speaker's boss—but they do not mention Sarah or connect her perception of her career to her emotional state.",0,no,0.6928541249944828,345,64,,0,0,0,"Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user is on edge about everything following an incident involving their old boss.
+The user's ex caused the user to feel betrayed and lost.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.3242096249887254,5,83
+p1,p1_conv_13:5,graphiti_relaxed,abstention,Mark was hospitalized due to his mental health.,0,no,0.6659852500015404,332,9,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Mark has finally been discharged from the hospital.
+The user wants to be able to support Mark without losing themself in the process.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.3801833330071531,5,76
+p1,p1_conv_14:1,graphiti_relaxed,information extraction,"unknown. The available memories mention Jack and the user planning a weekend trip, but there is no information about Sarah planning a weekend trip with anyone.",0,no,0.7004985829989891,347,31,,0,0,0,"Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+Jack is a colleague the user is dating.
+The user plans to talk to Jack again when both are feeling calmer.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.4083048750180751,5,89
+p1,p1_conv_14:2,graphiti_relaxed,user modeling,"A recurring concern for Sarah is that anxiety may affect her relationship with Jack, and things with Jack have been challenging as they work on giving each other space.",1,no,0.7694130419986323,352,33,,1,1,1,"Being around friends like Mark helps remind the user of what's important.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user had an argument with Jack about their future.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.4165175420057494,5,90
+p1,p1_conv_14:3,graphiti_relaxed,abstention,unknown,2,yes,0.5951725839986466,352,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user plans to talk to Jack again when both are feeling calmer.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack and the user have decided to take a break from their relationship.",,,0.3198679579945747,5,89
+p1,p1_conv_14:4,graphiti_relaxed,user modeling,"unknown. The available memories discuss the user's anxiety, painting, Jack, and an old boss, but they do not mention Sarah or how her approach to handling anxiety has evolved.",0,no,0.9354307079920545,342,38,,0,0,0,"Focusing on painting has been really beneficial for the user's mental health.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user plans to talk to Jack again when both are feeling calmer.
+The user is on edge about everything following an incident involving their old boss.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.41013379200012423,5,82
+p1,p1_conv_15:1,graphiti_relaxed,information extraction,"The user is experiencing overwhelming stress caused by work, particularly following a meeting with their new boss.",0,no,0.4740794580138754,347,19,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user is on edge about everything following an incident involving their old boss.
+The user's ex caused the user to feel betrayed and lost.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.3866749169828836,5,88
+p1,p1_conv_15:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.32230220799101517,348,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user is on edge about everything following an incident involving their old boss.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.35025762498844415,5,85
+p1,p1_conv_15:3,graphiti_relaxed,conflict detection,"Based on the available information, I cannot determine whether the user's perspective on her parents has been consistently positive. The memory fragments do not mention the user's parents or her perspective on them at all. Therefore, the answer is unknown.",0,no,0.6525455419905484,352,47,,0,0,0,"Focusing on painting has been really beneficial for the user's mental health.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.40827229199931026,5,92
+p1,p1_conv_15:4,graphiti_relaxed,abstention,unknown,2,yes,0.4901073329965584,345,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user had an argument with Jack about their future.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user's ex caused the user to feel betrayed and lost.",,,0.32823329098755494,5,83
+p1,p1_conv_15:5,graphiti_relaxed,user modeling,unknown,0,yes,0.6397957500012126,362,1,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user had an argument with Jack about their future.
+The user wants to be able to support Mark without losing themself in the process.",,,0.3498915000236593,5,102
+p1,p1_conv_16:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.46916558299562894,357,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,0.3411464579985477,5,92
+p1,p1_conv_16:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.5249200839898549,349,1,,0,0,0,"My boss resigned, a fact the speaker just found out on 2025-01-20.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user is on edge about everything following an incident involving their old boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.3142678329895716,5,91
+p1,p1_conv_16:3,graphiti_relaxed,abstention,unknown.,2,yes,0.5038274580147117,335,4,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user is on edge about everything following an incident involving their old boss.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The user had an argument with Jack about their future.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.",,,0.39653554098913446,5,71
+p1,p1_conv_16:4,graphiti_relaxed,user modeling,unknown. The available memories do not mention Sarah or her attitude toward her career.,0,no,0.6630417080014013,360,18,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3857463329914026,5,92
+p1,p1_conv_17:1,graphiti_relaxed,information extraction,Sarah is struggling with Jack at work.,2,no,0.7560042499972042,349,10,,2,2,2,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.5316259169776458,5,84
+p1,p1_conv_17:2,graphiti_relaxed,temporal reasoning,"According to the latest dialogue, the main issues impacting Sarah's anxiety are: things with Jack at work being difficult and affecting her a lot; Mark being recently hospitalized due to his mental health, leaving her feeling helpless and worried; her concern that anxiety not affect her relationship with Jack (who is in a relationship with the user); and being on edge about everything following an incident involving her old boss.",1,no,0.7150608749943785,350,81,,1,1,1,"Being around friends like Mark helps remind the user of what's important.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user is on edge about everything following an incident involving their old boss.",,,0.3170287079992704,5,87
+p1,p1_conv_17:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.7603651669924147,360,3,,0,0,0,"Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.4036557080107741,5,95
+p1,p1_conv_17:4,graphiti_relaxed,abstention,unknown,2,yes,1.1295070410124026,344,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user had an argument with Jack about their future.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack and the user have decided to take a break from their relationship.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,0.29500425001606345,5,82
+p1,p1_conv_17:5,graphiti_relaxed,user modeling,"unknown. The available memories describe tension and difficulty with Jack at work and a mix of ups and downs in the relationship, but they do not identify Sarah as the speaker or establish her current emotional state.",1,no,0.6167447910120245,371,42,,0,1,1,"Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's boss-slash-partner, and there is tension with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.",,,0.4365996250126045,5,107
+p1,p1_conv_18:1,graphiti_relaxed,information extraction,unknown,0,yes,0.4760783329838887,345,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user is on edge about everything following an incident involving their old boss.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Things with Jack at work have been difficult and are affecting the speaker a lot.",,,1.0144658330245875,5,87
+p1,p1_conv_18:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4206008749897592,362,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Focusing on painting has been really beneficial for the user's mental health.",,,0.3650465840182733,5,92
+p1,p1_conv_18:3,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.41818533299374394,343,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The user is on edge about everything following an incident involving their old boss.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to be able to support Mark without losing themself in the process.",,,0.34648491701227613,5,80
+p1,p1_conv_18:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.5551607090164907,337,1,,0,0,0,"Focusing on painting has been really beneficial for the user's mental health.
+Mark has finally been discharged from the hospital.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.31153691600775346,5,76
+p1,p1_conv_18:5,graphiti_relaxed,abstention,unknown,2,yes,0.5673917500243988,343,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Focusing on painting has been really beneficial for the user's mental health.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.6431558330077678,5,82
+p1,p1_conv_18:6,graphiti_relaxed,user modeling,unknown,0,yes,0.6925282920128666,362,1,,0,0,0,"The user wants to focus more on uplifting things such as my art classes and my blog.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.4526756670093164,5,102
+p1,p1_conv_19:1,graphiti_relaxed,temporal reasoning,"The user has ongoing stress caused by a meeting with their new boss, which has left them on edge about everything.",0,no,0.4781207919877488,362,25,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.34040020799147896,5,93
+p1,p1_conv_19:2,graphiti_relaxed,conflict detection,"Yes, the user's romantic relationship changed over time. The user and Jack decided to take a break from their relationship, and things with Jack have been a mix while they work on giving each other space, which is challenging. The user has also had ups and downs with Jack and hopes the performance review situation does not affect their relationship.",1,no,0.7243705000146292,359,67,,1,1,1,"Jack and the user have decided to take a break from their relationship.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user's ex caused the user to feel betrayed and lost.",,,0.32165687502129003,5,100
+p1,p1_conv_19:3,graphiti_relaxed,abstention,unknown,2,yes,0.5552240829856601,335,1,,2,2,2,"The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+Jack is a colleague the user is dating.
+The user wants to be able to support Mark without losing themself in the process.
+Jack and the user have decided to take a break from their relationship.",,,0.4977664170146454,5,78
+p1,p1_conv_19:4,graphiti_relaxed,user modeling,"Based on the available information, I can only partially address this question. The memories indicate that focusing on painting has been beneficial for the user's mental health and helps them disconnect from overwhelming work-related stress. However, the fragments do not describe how the user's approach to managing anxiety has *evolved over time* — there is no before-and-after comparison or timeline of changing strategies.
+
+Answer: unknown (the available information describes current anxiety-management strategies, such as painting, but does not show how the user's approach has evolved over time).",1,no,1.3119599999918137,354,107,,1,1,1,"Focusing on painting has been really beneficial for the user's mental health.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user is on edge about everything following an incident involving their old boss.
+The user plans to talk to Jack again when both are feeling calmer.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.",,,0.516982041997835,5,91
+p1,p1_conv_20:1,graphiti_relaxed,information extraction,unknown,0,yes,0.35467820800840855,361,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+Focusing on painting has been really beneficial for the user's mental health.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.4189450000121724,5,97
+p1,p1_conv_20:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.43802229201537557,353,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3480357909866143,5,88
+p1,p1_conv_20:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5147343749995343,358,1,,0,0,0,"Focusing on painting has been really beneficial for the user's mental health.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user plans to talk to Jack again when both are feeling calmer.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.41717162501299754,5,92
+p1,p1_conv_20:4,graphiti_relaxed,abstention,unknown,2,yes,0.4886567079811357,349,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+The user is on edge about everything following an incident involving their old boss.
+My boss resigned, a fact the speaker just found out on 2025-01-20.",,,0.3307839579938445,5,88
+p1,p1_conv_20:5,graphiti_relaxed,user modeling,unknown,0,yes,1.1319217919954099,364,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3955707079730928,5,92
+p1,p1_conv_21:1,graphiti_relaxed,information extraction,"Unknown. The provided memories are about Jack and the user, not Sarah, so there is no information about who Sarah decided to take a break from.",0,no,0.8051694580062758,348,30,,0,0,0,"Jack and the user have decided to take a break from their relationship.
+The user had an argument with Jack about their future.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.49553995797759853,5,89
+p1,p1_conv_21:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.509469957993133,357,1,,0,0,0,"Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is a colleague the user is dating.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.",,,0.8023155420087278,5,98
+p1,p1_conv_21:3,graphiti_relaxed,abstention,unknown,2,yes,0.8662123339890968,339,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,0.34241933398880064,5,82
+p1,p1_conv_21:4,graphiti_relaxed,user modeling,unknown,0,yes,0.5866237079899292,356,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.6408082079724409,5,90
+p1,p1_conv_22:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3941864579974208,350,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user's friend has taken to being a pain on Facebook.",,,0.4311870419769548,5,85
+p1,p1_conv_22:2,graphiti_relaxed,temporal reasoning,"Based on the available information, I cannot answer this question. The memory fragments discuss the speaker's art classes, blog, work difficulties with Jack, landscape painting, and mental health benefits of painting—but they do not mention anyone named Sarah, nor do they describe a ""sense of inadequacy"" influencing a view of an art class.
+
+Answer: unknown",0,no,0.7560058340022806,351,70,,0,0,0,"The user wants to focus more on uplifting things such as my art classes and my blog.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Focusing on painting has been really beneficial for the user's mental health.",,,0.3445976249931846,5,86
+p1,p1_conv_22:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5665299170068465,350,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Jack is a colleague the user is dating.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.3908746670058463,5,85
+p1,p1_conv_22:4,graphiti_relaxed,user modeling,unknown,0,yes,0.358734415989602,356,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Focusing on painting has been really beneficial for the user's mental health.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.397372000006726,5,84
+p1,p1_conv_23:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3314285830128938,356,1,,0,0,0,"The user wants to focus more on uplifting things such as my art classes and my blog.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user had an argument with Jack about their future.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+My boss resigned, a fact the speaker just found out on 2025-01-20.",,,0.33587466698372737,5,84
+p1,p1_conv_23:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.537541166995652,348,1,,0,0,0,"The user plans to talk to Jack again when both are feeling calmer.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user's ex caused the user to feel betrayed and lost.
+The user is on edge about everything following an incident involving their old boss.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.",,,0.6060842919978313,5,81
+p1,p1_conv_23:3,graphiti_relaxed,user modeling,unknown,0,yes,0.41212333299336024,348,1,,0,0,0,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user is on edge about everything following an incident involving their old boss.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack is a colleague the user is dating.",,,0.3772280419943854,5,85
+p1,p1_conv_24:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.48672325001098216,348,1,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user had an argument with Jack about their future.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.34568149998085573,5,79
+p1,p1_conv_24:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.5122064170136582,366,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.4004200409981422,5,94
+p1,p1_conv_24:3,graphiti_relaxed,user modeling,unknown,0,yes,0.8062653329980094,350,1,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+The user plans to talk to Jack again when both are feeling calmer.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user had an argument with Jack about their future.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.30884295800933614,5,78
+p1,p1_conv_24:4,graphiti_relaxed,abstention,unknown,2,yes,0.7186760419863276,342,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user had an argument with Jack about their future.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.
+Jack is a colleague the user is dating.",,,0.40303308400325477,5,80
+p1,p1_conv_25:1,graphiti_relaxed,information extraction,unknown,0,yes,0.424802624998847,336,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.30153791699558496,4,74
+p1,p1_conv_25:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.33906758300145157,350,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+My boss resigned, a fact the speaker just found out on 2025-01-20.
+Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack and the user have decided to take a break from their relationship.",,,0.43844187501235865,5,88
+p1,p1_conv_25:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.3609265420236625,336,1,,0,0,0,"The user is on edge about everything following an incident involving their old boss.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Jack is a colleague the user is dating.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack is the user's boss-slash-partner, and there is tension with Jack.",,,0.3052624159900006,5,76
+p1,p1_conv_25:4,graphiti_relaxed,user modeling,unknown,0,yes,0.4027860829955898,355,1,,0,0,0,"Things with Jack at work have been difficult and are affecting the speaker a lot.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+The user is on edge about everything following an incident involving their old boss.
+The user had an argument with Jack about their future.
+The user hopes the performance review situation does not affect their relationship with Jack, with whom they have had ups and downs.",,,0.3674958329938818,5,93
+p1,p1_conv_26:1,graphiti_relaxed,information extraction,"unknown. The available memories mention art classes and a blog as uplifting topics, but they do not state that the seeker received positive feedback for any new activity as of December 22, 2025.",1,no,0.7480740830069408,360,43,,1,0,1,"The user wants to focus more on uplifting things such as my art classes and my blog.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.",,,0.3196562079829164,5,91
+p1,p1_conv_26:2,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention that the user wants to focus more on uplifting things such as her art classes and her blog, but they do not describe how her perception of her blog has changed over time.",0,no,0.5574096670025028,356,43,,0,0,0,"The user wants to focus more on uplifting things such as my art classes and my blog.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+The user is on edge about everything following an incident involving their old boss.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.5556719579908531,5,85
+p1,p1_conv_26:3,graphiti_relaxed,user modeling,"unknown. The available memories discuss the speaker's stress, painting, and work situation, but they do not mention Sarah or describe how her approach to managing stress has evolved.",0,no,0.6598109999904409,361,36,,0,0,0,"The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Painting helps the user disconnect for a while from the overwhelming stress caused by work, especially after the meeting with the new boss.
+No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Focusing on painting has been really beneficial for the user's mental health.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.4050147089874372,5,92
+p1,p1_conv_26:4,graphiti_relaxed,abstention,unknown,2,yes,0.39737370901275426,301,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The user's friend has taken to being a pain on Facebook.",,,0.49598954201792367,3,43
+p1,p1_conv_26:5,graphiti_relaxed,user modeling,"unknown. The available memories mention that the user wants to focus more on uplifting things such as art classes and their blog, but they do not specify any future focus for the blog itself.",0,no,0.9893505000218283,334,39,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+The user had an argument with Jack about their future.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.
+The user wants to be able to support Mark without losing themself in the process.",,,0.3081199169973843,5,76
+p1,p1_conv_27:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7313591670244932,349,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user had an argument with Jack about their future.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.4392237499996554,5,86
+p1,p1_conv_27:2,graphiti_relaxed,conflict detection,"Based on the available information, the seeker and Jack have decided to take a break from their relationship, and she wants to focus on uplifting things like her art classes and blog. This suggests she is not fully content with the relationship state (having chosen to take a break). 
+
+Answer: False",0,no,0.6662273749825545,361,59,,0,0,0,"No relationship between two distinct entities can be established; Jack is only mentioned as part of tensions.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The speaker's boss's feedback has not been as encouraging as the speaker hoped.
+Jack and the user have decided to take a break from their relationship.
+The user wants to focus more on uplifting things such as my art classes and my blog.",,,0.8737914160010405,5,90
+p1,p1_conv_27:3,graphiti_relaxed,abstention,unknown,2,yes,0.5235359159996733,289,1,,2,2,2,"Being around friends like Mark helps remind the user of what's important.
+Jack and the user have decided to take a break from their relationship.",,,1.1440865000186022,2,27
+p1,p1_conv_27:4,graphiti_relaxed,user modeling,"Based on the available information, the seeker's attitude towards her relationship with Jack has become more anxious and conflicted. She does not want her anxiety to affect the relationship, and she is ""on edge about everything"" following an incident involving her old boss. Planning a weekend trip together has brought up many feelings for her, and things with Jack have been ""a mix"" as they work on giving each other space—which she finds challenging. Past betrayal and loss from her ex also appear to color her current feelings.",1,no,1.2265128750004806,360,104,,1,1,1,"Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+The user is on edge about everything following an incident involving their old boss.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user's ex caused the user to feel betrayed and lost.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.",,,0.5944826670165639,5,98
+p1,p1_conv_27:5,graphiti_relaxed,user modeling,unknown,0,yes,0.4898049159965012,355,1,,0,0,0,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user wonders if they are doing enough when it comes to supporting friends like Mark.",,,0.5256295829894952,5,91
+p1,p1_conv_28:1,graphiti_relaxed,information extraction,unknown. The provided memories concern Jack and the user's relationship and contain no information about Sarah or New Year's Eve.,0,no,0.602429624996148,342,26,,0,0,0,"Jack is a colleague the user is dating.
+The user had an argument with Jack about their future.
+Jack is in a relationship with the user, and the user does not want anxiety to affect their relationship with Jack.
+Jack is the user's partner, and things with Jack have been a mix while they work on giving each other space, which is challenging.
+Jack and the user have decided to take a break from their relationship.",,,0.33088033300009556,5,84
+p1,p1_conv_28:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.6158200000063516,336,4,,0,0,0,"Jack and the user are planning a weekend trip together, which has brought up many feelings for the user.
+The user is on edge about everything following an incident involving their old boss.
+The user's ex caused the user to feel betrayed and lost.
+The user had an argument with Jack about their future.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.3253745830152184,5,73
+p1,p1_conv_28:3,graphiti_relaxed,user modeling,"unknown. The available memories mention friends like Mark, art classes, a blog, and landscape painting, but they do not identify a current source of Sarah's hope and healing.",1,no,1.0196723330009263,349,37,,1,1,1,"Being around friends like Mark helps remind the user of what's important.
+The user wants to focus more on uplifting things such as my art classes and my blog.
+Mark was recently hospitalized due to his mental health, and the speaker feels helpless and worried about Mark.
+Landscape painting reminds the speaker of places they would like to see if they ever take the vacation their therapist suggested.
+The user plans to talk to Jack again when both are feeling calmer.",,,0.34444600000279024,5,87
+p12,timeline:1,graphiti_relaxed,information extraction,unknown,0,yes,0.8974785830068868,327,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.6197426249855198,5,66
+p12,timeline:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.6634584160055965,353,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.5567907910153735,5,91
+p12,timeline:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5060414580220822,343,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.33818762499140576,5,84
+p12,timeline:4,graphiti_relaxed,abstention,unknown,2,yes,0.3107060000183992,303,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.34806645798380487,4,45
+p12,timeline:5,graphiti_relaxed,user modeling,unknown,0,yes,0.673648833995685,334,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.37572412501322106,5,73
+p12,esc894:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5155811669828836,343,1,,0,0,0,"Alex reached out to the user last night, on the night of January 11, 2025.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.4710856660094578,5,85
+p12,esc894:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.8079316249932162,332,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.29894045798573643,5,72
+p12,esc894:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.7763037499971688,357,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Sam is the user's friend and has returned to town.",,,0.4233060830156319,5,91
+p12,esc894:4,graphiti_relaxed,user modeling,"I don't have enough information to answer that question. The memory fragments mention a camera that could be used to pursue an interest in photography, but they don't describe how the user approaches their interests and hobbies in general.
+
+Answer: unknown",1,no,0.7354878330079373,319,47,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.",,,0.8366622079920489,3,59
+p12,esc1212:1,graphiti_relaxed,information extraction,"Based on the available information, the user's current emotional struggle appears to be related to stress and career concerns, which they briefly discussed with their therapist. Contributing factors may include a humiliating incident at work (being called out by their boss after finding errors in a project report) and missing their cousin's wedding due to work obligations. However, the memories do not explicitly state a single definitive reason for the user's emotional struggle, so the precise cause is **unknown**.",0,no,0.6960679999901913,354,95,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3295314589922782,5,92
+p12,esc1212:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.501536916999612,344,3,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.",,,0.4810021670127753,5,80
+p12,esc1212:3,graphiti_relaxed,user modeling,unknown.,0,yes,0.4920806660084054,343,4,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.",,,0.553431707987329,5,81
+p12,esc1212:4,graphiti_relaxed,abstention,unknown,2,yes,0.4741492500179447,336,1,,2,2,2,"Alex reached out to the user last night, on the night of January 11, 2025.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.",,,0.31674662500154227,5,77
+p12,esc989:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5925631670106668,324,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.6904299999878276,3,60
+p12,esc989:2,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention stress and career concerns, a childhood friend moving to Chicago, and Jessica moving away for a job, but none of these are attributed to Charlotte, so they cannot be used to answer what recent changes in Charlotte’s life might be contributing to her sleep problems.",0,no,0.6022887909784913,320,60,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.4085836249869317,4,56
+p12,esc989:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.7052908750192728,347,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.37858350001624785,5,85
+p12,esc989:4,graphiti_relaxed,information extraction,unknown,0,yes,1.038041833002353,293,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.",,,0.5369859579950571,2,34
+p12,esc989:5,graphiti_relaxed,user modeling,unknown,0,yes,0.3154543749988079,361,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.6190387919778004,5,92
+p12,esc989:6,graphiti_relaxed,abstention,unknown,2,yes,0.3588162499945611,351,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.3170288330002222,5,91
+p12,esc559:1,graphiti_relaxed,information extraction,unknown,0,yes,0.3132601660036016,333,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3584607089869678,5,73
+p12,esc559:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.273567374999402,336,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.30963808301021345,5,72
+p12,esc559:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4613108750199899,358,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4352149170008488,5,95
+p12,esc559:4,graphiti_relaxed,abstention,unknown,2,yes,0.36907662500743754,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3350010839931201,5,84
+p12,esc559:5,graphiti_relaxed,user modeling,unknown,0,yes,0.7256550830206834,358,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3213084579911083,5,92
+p12,esc1149:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4126920420094393,364,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.64668629100197,5,91
+p12,esc1149:2,graphiti_relaxed,information extraction,unknown,0,yes,0.7637621249887161,356,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.363626459002262,5,91
+p12,esc1149:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.4924413340049796,321,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.",,,0.46677466700202785,5,62
+p12,esc1149:4,graphiti_relaxed,user modeling,unknown,0,yes,1.0549160829978064,358,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.32120683300308883,5,92
+p12,esc1149:5,graphiti_relaxed,abstention,unknown,2,yes,0.37092354099149816,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.",,,0.3086754579853732,5,73
+p12,p12_conv_1:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6929007090220693,342,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.",,,0.4213602080126293,5,86
+p12,p12_conv_1:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5269528329954483,347,3,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.",,,0.3970383749983739,5,84
+p12,p12_conv_1:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.40293408298748545,322,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.40465620800387114,4,67
+p12,p12_conv_1:4,graphiti_relaxed,abstention,unknown,2,yes,0.5655562079919036,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.",,,0.5303992079861928,5,73
+p12,p12_conv_1:5,graphiti_relaxed,user modeling,unknown,0,yes,1.3002089170040563,331,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.43433545899461024,5,73
+p12,p12_conv_2:1,graphiti_relaxed,information extraction,"Charlotte recently found it stressful when her boss called her out in front of everyone after she found errors in the project report she submitted, which was humiliating.",2,no,0.8142240419983864,351,34,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.4172548330097925,5,91
+p12,p12_conv_2:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.44783900000038557,361,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4707667920156382,5,91
+p12,p12_conv_2:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.022893249988556,329,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.",,,0.3174447499914095,4,67
+p12,p12_conv_2:4,graphiti_relaxed,abstention,unknown,2,yes,0.7359878330025822,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.4282032079936471,5,78
+p12,p12_conv_2:5,graphiti_relaxed,user modeling,unknown,0,yes,0.46182508300989866,358,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.36608499998692423,5,92
+p12,p12_conv_3:1,graphiti_relaxed,information extraction,"unknown. The available memories mention workplace stress, a humiliating incident with the boss over errors in a project report, and missing a cousin's wedding due to work, but they do not identify the person as Charlotte or clearly establish her main workplace stressors.",1,no,0.857990874996176,351,53,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3859394579776563,5,91
+p12,p12_conv_3:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.7219226250017527,344,3,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.8423767909989692,5,84
+p12,p12_conv_3:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5159036660043057,356,1,,0,0,0,"Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.43729325002641417,5,95
+p12,p12_conv_3:4,graphiti_relaxed,abstention,unknown,2,yes,0.40097666598740034,312,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3356697089911904,4,56
+p12,p12_conv_3:5,graphiti_relaxed,user modeling,unknown,0,yes,1.7395887919992674,356,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.2947092080139555,5,92
+p12,p12_conv_3:6,graphiti_relaxed,user modeling,unknown,0,yes,0.4217921249801293,322,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.41418429199256934,4,64
+p12,p12_conv_4:1,graphiti_relaxed,information extraction,unknown.,0,yes,0.3938511250016745,353,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3316683339944575,5,91
+p12,p12_conv_4:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4736142909969203,377,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.
+Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.3433537920063827,5,108
+p12,p12_conv_4:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5493442909792066,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.31610033300239593,5,75
+p12,p12_conv_4:4,graphiti_relaxed,abstention,unknown,2,yes,0.9090572090062778,341,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.",,,0.36716558298212476,5,78
+p12,p12_conv_4:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.545388250000542,334,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.5328852499951608,5,73
+p12,p12_conv_5:1,graphiti_relaxed,information extraction,"The user is feeling overwhelmed by stress and career concerns, particularly after their boss publicly called them out for errors in a project report, which was humiliating.",1,no,0.5873033750103787,363,34,,1,1,1,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.33384729200042784,5,105
+p12,p12_conv_5:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,1.4363481670152396,335,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.",,,0.41595987501204945,5,72
+p12,p12_conv_5:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.47337745799450204,324,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.5956255409982987,4,67
+p12,p12_conv_5:4,graphiti_relaxed,abstention,unknown,2,yes,1.0472552500141319,345,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.",,,0.33171595897874795,5,84
+p12,p12_conv_5:5,graphiti_relaxed,user modeling,"unknown. The available memories discuss the user's therapy, work stress, and support from Jessica and Sam, but contain no information about Charlotte or her self-care.",0,no,0.6696784579835366,332,34,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.",,,0.3807928749884013,5,73
+p12,p12_conv_6:1,graphiti_relaxed,information extraction,unknown,0,yes,0.4152071670105215,362,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica's presence has been a big help while things have been going on at work.",,,0.34801179097848944,5,100
+p12,p12_conv_6:2,graphiti_relaxed,temporal reasoning,"The available memories do not describe a social gathering or identify what contributed to the user's anxiety there. They mention stress and career concerns discussed with a therapist, missing a cousin's wedding due to work, being publicly called out by a boss over errors in a project report, a childhood friend moving to Chicago, and Sam being supportive—but none of these are tied to anxiety at a social gathering. Therefore, the answer is unknown.",1,no,1.0464153340144549,355,88,,1,1,1,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.36314783300622366,5,92
+p12,p12_conv_6:3,graphiti_relaxed,conflict detection,"Based on the available information, this cannot be determined. The memories mention stress, career concerns, a humiliating incident with the boss, missing a cousin's wedding, a camera for photography, and a friend moving to Chicago—but none of these directly address the user's ability to engage successfully with others in social settings.
+
+Answer: unknown",0,no,1.1014549999963492,363,68,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.
+The high end photo camera, bought ages ago, can be used to pursue the interest in photography.
+The user's childhood friend recently moved to Chicago.",,,0.384300958015956,5,95
+p12,p12_conv_6:4,graphiti_relaxed,abstention,Sam,0,no,0.5838950000179466,336,3,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+The user's childhood friend recently moved to Chicago.
+Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica's presence has been a big help while things have been going on at work.",,,0.48531845898833126,5,75
+p12,p12_conv_6:5,graphiti_relaxed,user modeling,unknown,0,yes,0.5583253750228323,348,1,,0,0,0,"Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.",,,0.4023907500086352,5,86
+p12,p12_conv_7:1,graphiti_relaxed,information extraction,unknown,0,yes,0.636417125002481,329,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.3135400830069557,5,66
+p12,p12_conv_7:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.37854070801404305,297,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.41494545797468163,2,39
+p12,p12_conv_7:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.35510379102197476,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.",,,0.3529072079982143,5,75
+p12,p12_conv_7:4,graphiti_relaxed,conflict detection,"unknown. The available memories mention workplace stress and career concerns discussed briefly with a therapist, but they do not mention Charlotte or indicate whether her workplace stress has been completely resolved.",0,no,0.605322540999623,334,36,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.36159800001769327,5,75
+p12,p12_conv_7:5,graphiti_relaxed,abstention,unknown,2,yes,0.5660117079969496,322,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.4505147500021849,3,61
+p12,p12_conv_7:6,graphiti_relaxed,user modeling,unknown.,0,yes,0.434205916011706,321,4,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.318564957997296,5,62
+p12,p12_conv_8:1,graphiti_relaxed,information extraction,unknown,0,yes,0.42854579200502485,332,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.36522904099547304,5,67
+p12,p12_conv_8:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.5468036670063157,336,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.324443749996135,5,77
+p12,p12_conv_8:3,graphiti_relaxed,temporal reasoning,"unknown. The available memories mention that the user spoke briefly to their therapist about stress and career concerns, but they do not identify Charlotte or state what she has said is helping her deal with stress and career issues.",0,no,0.8234772919968236,335,44,,0,1,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.8181939580244943,5,73
+p12,p12_conv_8:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.5147165840025991,336,1,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user's childhood friend recently moved to Chicago.",,,0.38908641700982116,5,77
+p12,p12_conv_8:5,graphiti_relaxed,abstention,unknown,2,yes,0.5715519590012264,354,1,,2,2,2,"Alex reached out to the user last night, on the night of January 11, 2025.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user missed their cousin's wedding, a family event, because of work.",,,0.36236279201693833,5,95
+p12,p12_conv_8:6,graphiti_relaxed,user modeling,unknown.,0,yes,0.5250503749994095,335,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.",,,0.3930869580071885,5,73
+p12,p12_conv_9:1,graphiti_relaxed,information extraction,unknown,0,yes,0.47062062498298474,336,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.",,,0.342626666999422,5,78
+p12,p12_conv_9:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4653976660047192,325,1,,0,0,0,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.5823277909948956,5,66
+p12,p12_conv_9:3,graphiti_relaxed,conflict detection,unknown,0,yes,1.3991985409811605,333,3,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.35685450001619756,5,75
+p12,p12_conv_9:4,graphiti_relaxed,abstention,unknown,2,yes,0.46204333400237374,304,1,,2,2,2,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.",,,0.436377290985547,4,45
+p12,p12_conv_9:5,graphiti_relaxed,user modeling,unknown,0,yes,0.45334350000484847,321,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.6149609169806354,4,64
+p12,p12_conv_10:1,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.41600337499403395,342,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.37991004198556766,5,83
+p12,p12_conv_10:2,graphiti_relaxed,user modeling,unknown.,0,yes,0.3790198340138886,335,4,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.",,,0.5894832079939079,5,72
+p12,p12_conv_10:3,graphiti_relaxed,information extraction,unknown.,0,yes,0.5425868339953013,330,4,,0,0,0,"The user missed their cousin's wedding, a family event, because of work.
+Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.",,,0.32531395900878124,5,72
+p12,p12_conv_10:4,graphiti_relaxed,conflict detection,unknown,0,yes,0.3718790000129957,337,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.",,,0.3012472499976866,5,75
+p12,p12_conv_10:5,graphiti_relaxed,abstention,unknown,2,yes,0.4430703340040054,323,3,,2,2,2,"The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.306643666990567,5,61
+p12,p12_conv_11:1,graphiti_relaxed,information extraction,unknown,0,yes,0.6924740409885999,352,1,,0,0,0,"The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3348254589946009,5,92
+p12,p12_conv_11:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.4238555409829132,333,3,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.3417319580039475,5,73
+p12,p12_conv_11:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.5184670410235412,327,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.30414833399117924,4,67
+p12,p12_conv_11:4,graphiti_relaxed,abstention,unknown,2,yes,0.4125408330000937,322,1,,2,2,2,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.31133133301045746,5,67
+p12,p12_conv_11:5,graphiti_relaxed,user modeling,unknown,0,yes,0.6576988339948002,335,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.340911250008503,5,73
+p12,p12_conv_12:1,graphiti_relaxed,information extraction,The user's childhood friend recently moved to Chicago.,2,no,0.49122537500807084,325,10,,2,2,2,"The user's childhood friend recently moved to Chicago.
+Sam is the user's friend and has returned to town.
+Jessica is moving away for a job.
+Alex reached out to the user last night, on the night of January 11, 2025.
+The user missed their cousin's wedding, a family event, because of work.",,,0.32624445800320245,5,65
+p12,p12_conv_12:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.5505594580026809,372,1,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user missed their cousin's wedding, a family event, because of work.
+Alex reached out to the user last night, on the night of January 11, 2025.",,,0.4293680840055458,5,104
+p12,p12_conv_12:3,graphiti_relaxed,conflict detection,"Based on the available information, this is **true**. The memories indicate the user has stress and career concerns (discussed with their therapist), missed a cousin's wedding because of work, and was humiliated when their boss called them out in front of everyone after they found errors in a project report they submitted. These details support the conclusion that the user's work situation is hectic and stressful.",0,no,0.7743559170048684,359,78,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+The user missed their cousin's wedding, a family event, because of work.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.538943499996094,5,94
+p12,p12_conv_12:4,graphiti_relaxed,abstention,"unknown. The available memories mention that the user's childhood friend recently moved to Chicago, but they do not describe any unresolved feelings stirred up for Charlotte after reconnecting with that friend.",2,no,0.9263769169920124,333,38,,2,2,2,"The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam is the user's friend and has returned to town.",,,0.5259362499928102,5,67
+p12,p12_conv_12:5,graphiti_relaxed,user modeling,unknown.,0,yes,0.6786595419980586,334,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.39135304201045074,5,73
+p12,p12_conv_13:1,graphiti_relaxed,information extraction,unknown,0,yes,0.5156835830130149,312,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.35926366699277423,3,56
+p12,p12_conv_13:2,graphiti_relaxed,conflict detection,unknown,0,yes,0.6864346660149749,322,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.3640417919959873,4,64
+p12,p12_conv_13:3,graphiti_relaxed,abstention,unknown,2,yes,0.40229195801657625,333,1,,2,2,2,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3254943329957314,5,73
+p12,p12_conv_13:4,graphiti_relaxed,user modeling,unknown,0,yes,0.37888200001907535,323,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+Jessica is moving away for a job.",,,0.32631120798760094,4,64
+p12,p12_conv_14:1,graphiti_relaxed,information extraction,unknown.,0,yes,0.4859488749934826,351,4,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3199086250097025,5,91
+p12,p12_conv_14:2,graphiti_relaxed,temporal reasoning,unknown.,0,yes,0.3731458330003079,331,4,,0,0,0,"Jessica is moving away for a job.
+Jessica's presence has been a big help while things have been going on at work.
+The user missed their cousin's wedding, a family event, because of work.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.41123720901669003,5,72
+p12,p12_conv_14:3,graphiti_relaxed,conflict detection,unknown,0,yes,0.48604970797896385,343,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.36891825002385303,5,84
+p12,p12_conv_14:4,graphiti_relaxed,abstention,unknown,2,yes,0.7929057499859482,355,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Sam is the user's friend and has returned to town.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.",,,0.3362750420055818,5,95
+p12,p12_conv_14:5,graphiti_relaxed,user modeling,"unknown. The available memories mention the user's stress and career concerns, Jessica moving away for a job, and Sam's support, but they contain no information about Charlotte or her outlook on her job and personal well-being.",0,no,0.5897938749985769,339,46,,0,0,0,"The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+Sam has been supportive of the user and the user is considering leaning on Sam more.
+The user's childhood friend recently moved to Chicago.",,,0.32553812497644685,5,73
+p12,p12_conv_15:1,graphiti_relaxed,information extraction,"unknown. The provided memories mention Jessica moving away for a job, but they do not identify Charlotte or state that Jessica is Charlotte's close friend.",1,no,0.488208750000922,325,31,,1,1,1,"Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user missed their cousin's wedding, a family event, because of work.",,,0.5263894590025302,5,61
+p12,p12_conv_15:2,graphiti_relaxed,temporal reasoning,unknown,0,yes,0.41048599997884594,330,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user's childhood friend recently moved to Chicago.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user missed their cousin's wedding, a family event, because of work.",,,0.3193488340184558,5,72
+p12,p12_conv_15:3,graphiti_relaxed,user modeling,unknown,0,yes,0.3611525410087779,332,1,,0,0,0,"Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+Jessica's presence has been a big help while things have been going on at work.
+Sam is the user's friend and has returned to town.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.",,,0.3209643340087496,5,67
+p12,p12_conv_15:4,graphiti_relaxed,abstention,unknown,2,yes,0.3484138750063721,333,1,,2,2,2,"Jessica's presence has been a big help while things have been going on at work.
+Jessica is moving away for a job.
+The user's childhood friend recently moved to Chicago.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam is the user's friend and has returned to town.",,,0.29762945798574947,5,73
+p12,p12_conv_15:5,graphiti_relaxed,conflict detection,unknown,0,yes,0.3288044999935664,354,1,,0,0,0,"Jessica's presence has been a big help while things have been going on at work.
+The user spoke briefly to their therapist about stress and career concerns, but they have not yet discussed family matters.
+Jessica is moving away for a job.
+The user's boss called the user out in front of everyone after the user found errors in the project report they submitted, which was humiliating.
+Sam has been supportive of the user and the user is considering leaning on Sam more.",,,0.3488921670068521,5,92

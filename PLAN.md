@@ -31,3 +31,14 @@ Ingestion time per seeker and recall latency per question are recorded.
 ## Added 16 Dec, after Mem0 results
 Secondary: mean score excluding abstention questions, because no_memory
 scores 2.0 on abstention and about 0 elsewhere.
+
+## Relaxed recall (added 16 Dec, after Mem0, ReMe and Cognee results)
+Exploratory. The Emobot-settings results above stay the primary result
+and the winner rule applies only to them.
+New conditions: mem0_relaxed, reme_relaxed, cognee_relaxed and
+graphiti_relaxed. They reuse the stores already built; nothing is
+re-ingested.
+Recall: request up to 30 results, no per-result character limit, then
+trim the memory text to the existing 2,000-token cap.
+Everything else is unchanged: same questions, answer model, prompt,
+judge and scoring.
